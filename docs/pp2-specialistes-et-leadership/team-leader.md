@@ -70,6 +70,12 @@ Au retour : ce qui a marché, ce qui n'a pas marché. Écoute les nouveaux en pr
 {% endstep %}
 {% endstepper %}
 
+## Commander plutôt que combattre
+
+Ton arme reste ton outil, mais ton vrai travail, c'est de **diriger le feu** de ton équipe : désigner les cibles, placer la MG, faire bouger les binômes. Un TL qui se bat seul dans son coin ne voit plus son équipe.
+
+Ce que le TL surveille en tout temps — position de l'ennemi, intervalles, distance d'appui avec l'autre fireteam, éléments clés — est détaillé dans [Conduite du Combat](../pp3-commandement/conduite-du-combat.md). C'est la même liste au niveau du fireteam.
+
 ## Donner des ordres
 
 * **Aux couleurs, pas aux individus** : *« Jaune, allez au muret au nord-est et couvrez l'est. »*
@@ -82,6 +88,8 @@ Ce n'est pas le rang qui compte, c'est le rôle. Au CGQC, on suit la chaîne de 
 
 ## Plus d'information
 
+* [Principes de Leadership](principes-de-leadership.md)
+* [Succession du Commandement](../pp3-commandement/succession-du-commandement.md)
 * [Rôles - TeamLeader](../informations-generales/roles.md)
 * [Commandement](../references/commandement.md)
 * [Briefing - OPORD](../game-masters/briefing/README.md)

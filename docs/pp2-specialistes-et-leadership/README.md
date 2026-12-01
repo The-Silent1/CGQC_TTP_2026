@@ -32,6 +32,7 @@ Des rôles qui opèrent souvent loin du reste de l'escouade, avec plus d'autonom
 
 La première étape du commandement : le second du fireteam, puis le Team Leader.
 
+* **Principes de leadership** — l'attitude avant les techniques
 * **2iC — Second en commandement**
 * **Small-Team Tactics II**
 * **Team Leader**

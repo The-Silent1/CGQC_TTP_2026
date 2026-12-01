@@ -15,6 +15,9 @@ La troisième période de perfectionnement s'adresse aux joueurs qui prennent le
 * **METT-TC** — analyser la mission avant de planifier
 * **TLP - Troop Leading Procedures** — la séquence de planification, de l'ordre reçu jusqu'à l'exécution
 * **Planifier un convoi** — route, ordre de marche, actions au contact
+* **Conduite du combat** — superviser, décider, consolider et réorganiser
+* **Succession du commandement** — prendre le relais à chaque niveau, fusionner des éléments
+* **Gestion du risque** — choisir le risque plutôt que le subir
 * **Small-Team Tactics III** — la manœuvre de l'escouade
 
 {% hint style="info" %}

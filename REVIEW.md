@@ -2,7 +2,7 @@
 
 Ce fichier est à la racine du repo (hors de `docs/`) : il ne se synchronise pas dans GitBook.
 
-**Total : 62 screenshots, 95 points à confirmer.**
+**Total : 62 screenshots, 99 points à confirmer.**
 
 Toutes les nouvelles pages ont `hidden: true`. Retire la ligne quand une page est prête à publier.
 
@@ -177,7 +177,7 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] ⚠️ Réparation sur le terrain dans Reforger avec notre setup : qui peut réparer, avec quel outil, et quelles pannes sont réparables? Est-ce que le remorquage existe?
 - [ ] ⚠️ Quels véhicules ennemis sont présents dans nos factions OPFOR actuelles? Ajuster la liste.
 
-## PP2 — Spécialistes et Leadership — 15 screenshots, 38 à confirmer
+## PP2 — Spécialistes et Leadership — 15 screenshots, 39 à confirmer
 
 ### `pp2-specialistes-et-leadership/2ic-second-en-commandement.md`
 
@@ -244,6 +244,10 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] ⚠️ Section à compléter pour Reforger : appareils disponibles dans nos missions, commandes de vol recommandées (souris/clavier, HOTAS), et notions de vol de base. La section pilote de la doc A3 (5.2) était marquée WIP.
 - [ ] ⚠️ Côté sûr pour sortir de chaque appareil du kit (rotor arrière).
 
+### `pp2-specialistes-et-leadership/principes-de-leadership.md`
+
+- [ ] ⚠️ Page adaptée des *Unit Leadership Principles* de UNITAF. Ajuster au ton et aux valeurs du CGQC.
+
 ### `pp2-specialistes-et-leadership/qualifications/README.md`
 
 - [ ] ⚠️ Une qualification par rôle (proposé ici) ou une seule qualification PP2? Codes Q-XX proposés.
@@ -292,11 +296,15 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] ⚠️ La section 5.1 de la doc OneNote était marquée WIP et n'a pas pu être extraite. Rang associé au TL (Adjudant selon la doc A3?).
 - [ ] ⚠️ Comment assigner une radio à une oreille dans Reforger avec `cgqc_radio` (le menu radio de Comms I a une option Gauche / Centre / Droite avec T).
 
-## PP3 — Commandement — 2 screenshots, 4 à confirmer
+## PP3 — Commandement — 2 screenshots, 7 à confirmer
 
 ### `pp3-commandement/README.md`
 
 - [ ] ⚠️ Rangs associés à PP3 (Adjudant-Maître et plus?), et les sections OneNote 5.3, 6.0, 6.1, 6.2 et « Planifier un Convois », qui n'ont pas pu être extraites : ces pages sont basées sur la doctrine générale et doivent être comparées à l'original.
+
+### `pp3-commandement/gestion-du-risque.md`
+
+- [ ] ⚠️ Page adaptée du *Risk Management* de UNITAF.
 
 ### `pp3-commandement/planifier-un-convoi.md`
 
@@ -310,4 +318,9 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 
 ### `pp3-commandement/squad-leader-et-hq.md`
 
-- [ ] ⚠️ Composition standard du HQ au CGQC, et le rôle exact du XO.
+- [ ] ⚠️ Composition standard du HQ au CGQC et rôle exact du XO. Le rôle décrit ici combine le *Platoon Sergeant* de UNITAF et de ShackTac.
+
+### `pp3-commandement/succession-du-commandement.md`
+
+- [ ] ⚠️ Ordre standard du CGQC. Proposition, d'après notre [Composition](../informations-generales/composition.md) :
+- [ ] ⚠️ Comment réassigner les joueurs à un autre groupe dans Reforger (menu de groupe, couleur, DUI) avec notre setup.

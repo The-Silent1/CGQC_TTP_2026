@@ -69,6 +69,38 @@ Pendant la préparation et l'exécution, vérifie que tout le monde est prêt et
 
 ***
 
+## Superviser : vérifications et répétitions
+
+L'étape 8 est celle qu'on saute le plus souvent — et celle qui évite le plus d'erreurs.
+
+### Vérifications pré-combat (PCC)
+
+Des vérifications finales, faites par chaque équipe **juste avant** le départ. Au CGQC, c'est surtout le travail des [2iC](../pp2-specialistes-et-leadership/2ic-second-en-commandement.md#checklist-pre-mission) :
+
+* [ ] Radios réglées sur les bons canaux, MicCheck fait
+* [ ] Médical et munitions complets
+* [ ] Loadouts cohérents et pas trop lourds
+* [ ] Équipement spécial distribué (antichar, explosifs, fumigènes de couleur)
+* [ ] Véhicules prêts : carburant, munitions, conducteur et gunner désignés
+* [ ] Chaque joueur connaît son binôme, son équipe et son leader
+
+### Inspection pré-combat (PCI)
+
+Le leader **vérifie que les PCC ont bien été faites**. Pas besoin de tout revérifier : un contrôle ponctuel de quelques joueurs suffit. Trop vérifier fait perdre du temps et montre un manque de confiance.
+
+### Les répétitions
+
+Une répétition sert à pratiquer les tâches essentielles, à révéler les faiblesses du plan, et à s'assurer que tout le monde comprend le concept de l'opération.
+
+* **Répétition des leaders** — Sur la carte, chaque leader explique **ses actions dans l'ordre** : *« Au point de contrôle 2, Spartan-2 prend la crête et devient base de feu… »* Les conflits et les trous du plan apparaissent tout de suite.
+* **Répétition des drills** — Si le temps le permet, pratique rapidement à la base les actions au contact prévues : réaction au contact, débarquement, entrée dans un bâtiment.
+
+{% hint style="info" %}
+Dans nos missions, la répétition des leaders sur la carte prend 3 minutes et vaut largement son temps. Demande à un TL de répéter le plan : s'il hésite, ton ordre n'était pas clair.
+{% endhint %}
+
+***
+
 ## La version rapide
 
 Quand le temps manque (contact imprévu, changement de mission en cours de route) :
@@ -83,3 +115,5 @@ Quand le temps manque (contact imprévu, changement de mission en cours de route
 * [METT-TC](mett-tc.md)
 * [Commandement - Troop Leading Procedures](../references/commandement.md) (vidéo)
 * [Template OPORD](../game-masters/briefing/template-opord.md)
+* [Army Study Guide - Troop Leading Procedures (étape 8 : Supervise)](https://www.armystudyguide.com/content/army_board_study_guide_topics/leadership/troop-leading-procedures-nco.shtml)
+* [US Army - The First 100 Days of Platoon Leadership](https://api.army.mil/e2/c/downloads/2023/01/19/135a0dad/18-24-the-first-100-days-of-platoon-leadership-handbook-may-18-public.pdf)

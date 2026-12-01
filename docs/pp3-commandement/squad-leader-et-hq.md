@@ -5,81 +5,106 @@ hidden: true
 
 # Squad Leader et HQ
 
-Le **Squad Leader** est responsable de l'aspect tactique de la mission. Il reçoit les ordres du commandement (le Zeus / GM), bâtit son plan de manœuvre, et transmet ses directives aux Team Leaders et aux éléments de soutien.
+Le **HQ** commande l'opération. Il reçoit l'ordre du Zeus, en tire un plan, et le fait exécuter **à travers ses leaders subordonnés** : les TL de Spartan, et les leaders des éléments attachés (recon, armes lourdes, véhicules, aviation).
 
-Il garde une **vue d'ensemble** constante du champ de bataille, gère les priorités de feu et coordonne les appuis. Ses outils : une communication claire, la capacité de gérer plusieurs tâches à la fois, et une prise de décision rapide.
-
-## L'équipe HQ
-
-Le SL ne travaille pas seul. Selon la taille de la mission, le HQ comprend :
-
-| Rôle                      | Responsabilités                                                                 |
-| ------------------------- | ------------------------------------------------------------------------------- |
-| **Squad Leader**          | Le plan, les décisions, la coordination des fireteams et des appuis.            |
-| **XO / 2iC du HQ**        | Prend le relais du SL, gère la logistique et les communications secondaires.    |
-| **Medic**                 | Soins avancés, coordination des évacuations (MEDEVAC) avec le SL.               |
-| **Spécialiste**           | Drone, JTAC, radio : donne au SL l'information et les appuis dont il a besoin.  |
+<mark style="color:$primary;">**Au HQ, tu ne diriges plus des soldats. Tu diriges des leaders.**</mark>
 
 Voir aussi [Composition](../informations-generales/composition.md) et [Rôles](../informations-generales/roles.md).
 
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Composition standard du HQ au CGQC, et le rôle exact du XO.
+## L'équipe HQ
+
+| Rôle                      | Responsabilités                                                                                   |
+| ------------------------- | ------------------------------------------------------------------------------------------------- |
+| **Squad Leader / Commandant** | Le plan, l'intention, les décisions. Coordonne les fireteams et les appuis. Autorité finale. |
+| **XO / 2iC du HQ**        | Le bras droit du commandant. Voir ci-dessous.                                                     |
+| **Medic**                 | Soins avancés, point de soins, coordination des évacuations. Renforce une équipe qui a perdu son CLS. Assure la sécurité du HQ quand il ne soigne pas. |
+| **Spécialiste**           | Drone, JTAC, radio : donne au commandant l'information et les appuis dont il a besoin.             |
+
+### Le XO / 2iC du HQ
+
+Il soutient le commandant en gardant l'organisation, la logistique et la capacité de combat de l'élément :
+
+* **Consolide les rapports** des éléments subordonnés.
+* **Suit** les blessés, les munitions, l'équipement et l'état des véhicules.
+* **Coordonne** le soutien médical, le ravitaillement et la récupération.
+* **Tient le compte** de tout le monde.
+* **Gère l'arrière** pendant que le commandant gère la bataille.
+* **Couvre les angles morts** du commandant : quand l'escouade se divise entre base de feu et assaut, il va avec l'élément où le commandant n'est pas.
+* Peut prendre en charge les **appuis** : véhicules, mortiers, aviation, ravitaillement, insertions et extractions.
+* **Reste assez informé pour prendre le commandement** à tout moment.
+
+<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Composition standard du HQ au CGQC et rôle exact du XO. Le rôle décrit ici combine le *Platoon Sergeant* de UNITAF et de ShackTac.
 
 ***
 
-## Les principes du SL
+## Les responsabilités du commandant
 
-{% stepper %}
-{% step %}
+{% tabs %}
+{% tab title="Avant" %}
 
-### Commande par l'intention
+* **Planifier** la mission avec les [TLP](tlp-troop-leading-procedures.md) et [METT-TC](mett-tc.md).
+* **Donner l'intention** : le but, la méthode générale, et l'état final recherché.
+* **Briefer** les leaders et **confirmer** qu'ils ont compris.
+* **Fixer les règles d'engagement**, et les mettre à jour au besoin.
+* **Organiser les fréquences radio** de chaque élément.
+* **Répartir les moyens** : attacher la MG ou l'antichar à une équipe, assigner les véhicules et les transports.
+* **Annoncer l'ordre de succession** du commandement.
+  {% endtab %}
 
-Donne aux TL **quoi** faire et **pourquoi**, pas **comment**. Un TL qui comprend ton intention peut s'adapter quand le plan ne tient plus. Voir [Briefing - L'intention du commandant](../game-masters/briefing/README.md).
-{% endstep %}
+{% tab title="Pendant" %}
 
-{% step %}
+* **Superviser** l'exécution et donner des ordres à jour selon la situation. Voir [Conduite du Combat](conduite-du-combat.md).
+* **Se positionner** là où il peut le mieux commander, en restant en sécurité.
+* **Garder les éléments à distance d'appui** mutuel, sauf si la mission demande de détacher une équipe.
+* **Ne pas faire de micro-gestion** : faire confiance aux TL pour adapter le plan.
+* **Intégrer les appuis** : mortiers, artillerie, aviation, à travers le JTAC si disponible.
+* **Suivre la capacité de combat** : blessés, munitions, équipement.
+* **Organiser le ravitaillement**. S'il est impossible, décider : armes ennemies, ou redistribution des munitions.
+* **Décider** quand continuer, ajuster, faire une pause ou mettre fin à l'opération.
+* **Partager la charge** avec le XO.
+  {% endtab %}
 
-### Reste à ta place
+{% tab title="Après" %}
 
-Le SL n'est pas le premier dans le bâtiment. Positionne-toi là où tu **vois** et **entends** le plus : en arrière des éléments de tête, avec une vue sur la manœuvre.
-{% endstep %}
+* **ACE reports** après chaque engagement.
+* **Réorganiser** selon les pertes. Voir [Conduite du Combat - Consolider et réorganiser](conduite-du-combat.md#apres-le-contact-consolider-et-reorganiser).
+* **Organiser le ravitaillement.**
+* **Debrief** : le commandant, les TL, puis les nouveaux, puis ouvert à tous.
+  {% endtab %}
+  {% endtabs %}
 
-{% step %}
+## Le Squad Leader
 
-### Délègue
+Quand le commandant de l'opération commande plusieurs éléments, le **Squad Leader** dirige l'infanterie (Spartan) sous lui.
 
-Le Medic gère les blessés, le XO gère la logistique, les TL gèrent leurs fireteams. Toi, tu gères la bataille.
-{% endstep %}
+* **Traduit les objectifs** reçus en plan pour ses TL : règles d'engagement, formations, points de passage, points de ralliement, vitesse de déplacement.
+* **Partage le plan et l'intention**, pour que tout le monde puisse continuer vers l'objectif même après des pertes.
+* **Ajuste la posture** — formation, règles d'engagement — rapidement selon la situation.
+* **Suit les positions** amies et ennemies, et **dit à son équipe où sont les alliés** pour éviter les tirs fratricides.
+* **Commande plutôt que combattre** : il dirige le feu et manœuvre ses fireteams.
+* **Reste lié** aux éléments voisins pendant les déplacements et surveille les trous dangereux.
+* **Transmet** au commandement : pertes, contacts, munitions, tout ce qui aide la vue d'ensemble.
 
-{% step %}
+### Où se placer
 
-### Décide
-
-Une décision correcte maintenant vaut mieux qu'une décision parfaite trop tard. Si tu hésites, l'ennemi décide pour toi.
-{% endstep %}
-{% endstepper %}
-
-## Les communications du SL
-
-Le SL est sur la **longue portée** en permanence, avec :
-
-* Les **TL** de ses fireteams
-* Le **commandement** (Zeus / GM)
-* Les **éléments de soutien** : véhicules, aviation, recon
-
-**Discipline radio stricte** : callsigns, messages courts, *« Break »* pour les priorités. Voir [Comms II](../pp1-linfanterie/caporal/comms-ii-procedures-radio.md).
+Le Squad Leader **mène de l'avant** : juste derrière la ligne de front, là où il voit le plus possible de son escouade. Un leader qui ne voit pas la manœuvre de ses fireteams ne peut pas bien les diriger. Le commandant de l'opération, lui, se place là où il voit la **manœuvre d'ensemble**.
 
 ***
 
-## Le cycle d'une mission
+## Les relations de commandement
 
-1. **Recevoir l'OPORD** du Zeus et poser ses questions.
-2. **Analyser** avec [METT-TC](mett-tc.md).
-3. **Planifier** avec les [TLP](tlp-troop-leading-procedures.md), avec les TL.
-4. **Briefer** l'escouade : l'ordre d'opération du SL.
-5. **Exécuter et ajuster** : suivre la manœuvre, gérer les imprévus, demander des appuis.
-6. **Debrief** : commandant, TL, puis les nouveaux, puis ouvert à tous.
+* Le commandant commande **à travers** ses leaders subordonnés. Il ne dirige pas directement les soldats ou les fireteams quand un leader est disponible.
+* On peut **sauter un niveau** seulement en cas d'urgence, de comms coupées, ou si un leader est hors de combat.
+* Quand on saute un niveau, le leader contourné **est informé dès que possible**.
+* Voir aussi [Principes de Leadership](../pp2-specialistes-et-leadership/principes-de-leadership.md) et [Succession du Commandement](succession-du-commandement.md).
+
+## Les communications du commandant
+
+Le commandant est sur la **longue portée** en permanence, avec ses leaders, le commandement (Zeus) et les éléments de soutien. **Discipline radio stricte** : callsigns, messages courts, *« Break »* pour les priorités. Voir [Comms II](../pp1-linfanterie/caporal/comms-ii-procedures-radio.md).
 
 ## Plus d'information
 
+* [UNITAF Force Manual - Leadership of field elements](https://future.unitedtaskforce.net/force-manual/sections/192/leading-a-field-element)
+* [ShackTac TTP2 - The Platoon](https://wikiwiki.jp/arma2/ShackTac%20ArmA2%20TTP2%20Guide/The%20ShackTac%20Platoon/The%20Platoon)
+* [ShackTac TTP2 - The Squad](https://wikiwiki.jp/arma2/ShackTac%20ArmA2%20TTP2%20Guide/The%20ShackTac%20Platoon/The%20Squad)
 * [Template OPORD](../game-masters/briefing/template-opord.md)
-* [Commandement](../references/commandement.md)
