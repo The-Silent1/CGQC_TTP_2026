@@ -197,6 +197,37 @@ Quand un petit élément doit se replier sous le feu, il tire rapidement sur tou
 
 ***
 
+## Traverser une zone dangereuse
+
+Une **zone dangereuse linéaire** est un espace ouvert et exposé qu'on doit traverser : route, piste, clairière, rivière, gué. C'est là qu'une équipe est la plus vulnérable. Le leader choisit la méthode selon le risque.
+
+{% tabs %}
+{% tab title="Délibérée" %}
+**La plus lente, la plus sûre.** Pour un contact probable.
+
+1. Une équipe établit la sécurité **du côté proche**, de chaque côté du point de passage.
+2. Un premier élément traverse et établit la sécurité **du côté éloigné**, puis l'annonce par radio.
+3. Le reste traverse entre les deux sécurités.
+4. La sécurité du côté proche traverse en dernier et devient l'arrière de la formation.
+{% endtab %}
+
+{% tab title="Rapide" %}
+**Pour un risque faible.** L'équipe se place en file face à la zone, chaque soldat orienté en alternance vers la gauche et la droite. Elle traverse **un soldat à la fois** : chacun part quand le précédent est rendu de l'autre côté, puis se met à couvert et reprend la sécurité.
+{% endtab %}
+
+{% tab title="En force" %}
+**Quand la vitesse prime** et que le contact est improbable : on traverse directement, sans dispositif de sécurité particulier.
+{% endtab %}
+{% endtabs %}
+
+{% hint style="danger" %}
+📸 **SCREENSHOT REQUIS** — Schéma vu du dessus d'une traversée délibérée de route : sécurités côté proche et côté éloigné.
+{% endhint %}
+
+<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Section ajoutée d'après le manuel du 1st RRF (*Linear Danger Areas*). Valider les méthodes et les termes à utiliser au CGQC.
+
+***
+
 ## Les formations
 
 On utilise rarement des formations complexes : on s'en tient aux bases, adaptées au terrain.
@@ -220,3 +251,7 @@ On utilise rarement des formations complexes : on s'en tient aux bases, adaptée
 {% hint style="danger" %}
 📸 **SCREENSHOT REQUIS** — Vue du dessus d'un fireteam dans chaque formation : colonne, colonne décalée, wedge, en ligne.
 {% endhint %}
+
+## Plus d'information
+
+* [1st RRF - Infantry Battle Drills](https://joint-task-force-fatal.readthedocs.io/en/latest/infantry/battle_drills.html)

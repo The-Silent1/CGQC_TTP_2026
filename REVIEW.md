@@ -2,7 +2,7 @@
 
 Ce fichier est à la racine du repo (hors de `docs/`) : il ne se synchronise pas dans GitBook.
 
-**Total : 60 screenshots, 91 points à confirmer.**
+**Total : 62 screenshots, 95 points à confirmer.**
 
 Toutes les nouvelles pages ont `hidden: true`. Retire la ligne quand une page est prête à publier.
 
@@ -90,7 +90,7 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] ⚠️ Keybind *Rest weapon / Deploy bipod* par défaut dans Reforger, et si l'équivalent du Ctrl+C de A3 (appui partiel) existe avec notre setup.
 - [ ] ⚠️ Reforger de base n'a **pas** de bouton pour retenir son souffle (des mods l'ajoutent). Est-ce que notre modpack en a un? Sinon, retirer cette étape.
 
-## PP1 — Caporal — 24 screenshots, 26 à confirmer
+## PP1 — Caporal — 26 screenshots, 29 à confirmer
 
 ### `pp1-linfanterie/caporal/anti-char-mat-hat.md`
 
@@ -106,6 +106,7 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] 📸 Interface de la radio longue portée (152 ou équivalent) dans Reforger, avec le canal et la fréquence visibles.
 - [ ] ⚠️ Radios longue portée disponibles dans le kit Moderne (`cgqc_radio` / RHS), leur portée réelle sur nos maps, et comment changer de fréquence/canal dans Reforger. La doc A3 décrivait l'interface ACRE (boutons de volume/canal), qui ne s'applique plus.
 - [ ] ⚠️ Plan de fréquences repris de la doc A3. Valider qu'il est toujours utilisé avec notre setup Reforger.
+- [ ] ⚠️ Ajouté d'après le manuel de communication du 1st RRF (ordre voix → radio → messager → signal visuel). Valider l'ordre standard du CGQC.
 - [ ] ⚠️ Est-ce qu'on peut ajuster la portée de la voix dans Reforger avec notre setup (la doc A3 utilisait Tab + molette avec ACRE)? Sinon, adapter cette section : la seule option serait de couper le vive-voix (T) et de passer à la 343.
 
 ### `pp1-linfanterie/caporal/cqb-combat-en-milieu-clos.md`
@@ -113,10 +114,12 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] 📸 Un stack de 4 joueurs le long d'un mur à côté d'une porte, numérotés 1 à 4.
 - [ ] 📸 Séquence de 3 images : le slice à 30°, 60° et 90° vu de la position du 1-man (ou un schéma vu du dessus).
 - [ ] 📸 Schémas vus du dessus : single stack et split stack, avec les directions d'entrée de chaque joueur.
+- [ ] 📸 Schémas vus du dessus : corridor en T, coin en L, intersection en T.
 - [ ] ⚠️ Signal non verbal par interaction (tape sur l'épaule) : existe-t-il dans Reforger avec notre setup?
 - [ ] ⚠️ Méthodes de breach disponibles dans Reforger (portes verrouillées? crochetage? charges de breach?).
 - [ ] ⚠️ Comment marquer une pièce clear dans Reforger (chemlight? autre?).
 - [ ] ⚠️ Est-ce que les flashbangs sont disponibles dans le kit Moderne? Sinon, retirer ou adapter les étapes qui en parlent.
+- [ ] ⚠️ Sections et tableau ajoutés d'après le manuel MOUT du 1st RRF. Valider ce qui est disponible dans Reforger (chemlights? IR?) et les conventions de couleur du groupe. Le 1st RRF utilise aussi un « status check » à rebours (*« 4 up, 3 up, 2 up, 1 up »*) avant l'entrée — à comparer avec notre signal du 2-man.
 
 ### `pp1-linfanterie/caporal/landnav-i-navigation-terrestre.md`
 
@@ -156,7 +159,9 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] 📸 Vue du dessus d'un fireteam en sécurité 360, avec les secteurs de chacun et la MG sur l'axe principal.
 - [ ] 📸 Schémas du bounding successif et en alternance (vue du dessus).
 - [ ] 📸 Schémas du center peel et du side peel.
+- [ ] 📸 Schéma vu du dessus d'une traversée délibérée de route : sécurités côté proche et côté éloigné.
 - [ ] 📸 Vue du dessus d'un fireteam dans chaque formation : colonne, colonne décalée, wedge, en ligne.
+- [ ] ⚠️ Section ajoutée d'après le manuel du 1st RRF (*Linear Danger Areas*). Valider les méthodes et les termes à utiliser au CGQC.
 - [ ] ⚠️ Modes de déplacement de Reforger et leur vitesse (marche, jogging, sprint, arme baissée). La doc A3 avait un tableau des vitesses avec ses keybinds (Ctrl+C, double C…), qui ne s'appliquent plus.
 
 ### `pp1-linfanterie/caporal/vehicules-et-convois.md`
@@ -172,7 +177,7 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 - [ ] ⚠️ Réparation sur le terrain dans Reforger avec notre setup : qui peut réparer, avec quel outil, et quelles pannes sont réparables? Est-ce que le remorquage existe?
 - [ ] ⚠️ Quels véhicules ennemis sont présents dans nos factions OPFOR actuelles? Ajuster la liste.
 
-## PP2 — Spécialistes et Leadership — 15 screenshots, 37 à confirmer
+## PP2 — Spécialistes et Leadership — 15 screenshots, 38 à confirmer
 
 ### `pp2-specialistes-et-leadership/2ic-second-en-commandement.md`
 
@@ -271,6 +276,7 @@ Le lecteur OneNote web a arrêté de charger les sections en cours de route. Ces
 
 - [ ] 📸 Schéma vu du dessus du drill 2 : base de feu, élément de manœuvre, direction de l'assaut et déplacement du feu.
 - [ ] ⚠️ La section 4.2 de la doc OneNote (12 pages) n'a pas pu être extraite. Ce brouillon est basé sur les principes de base des drills d'infanterie : à comparer avec l'original et à compléter.
+- [ ] ⚠️ Ajouté d'après les *battle drills* du 1st RRF. Valider les termes (anglais ou français) à utiliser au CGQC.
 - [ ] ⚠️ Drills et terminologie standard du groupe (numérotation, calls exacts). Voir aussi [Objectifs Typiques](../references/objectifs-typiques.md).
 
 ### `pp2-specialistes-et-leadership/sniper-spotter.md`

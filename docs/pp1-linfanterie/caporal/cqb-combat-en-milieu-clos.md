@@ -293,3 +293,52 @@ La procédure est la même qu'en single stack, sauf que le breacher ouvre au sig
 {% endhint %}
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Est-ce que les flashbangs sont disponibles dans le kit Moderne? Sinon, retirer ou adapter les étapes qui en parlent.
+
+***
+
+## Dans la pièce
+
+* **Le seuil est la zone la plus dangereuse** (*fatal funnel*). Ne t'y arrête jamais : traverse-le vite et dégage-le pour le suivant.
+* **Longe les murs.** Ne traverse pas le centre de la pièce.
+* Va vers un **point de domination** : une position avec de bons angles de tir dégagés sur la pièce.
+* **Petite pièce** — Si toute l'équipe ne peut pas entrer, seulement deux joueurs entrent. Les autres gardent la sécurité à l'extérieur.
+* **Besoin de recharger ou de soigner?** Annonce-le, mets-toi à genoux, et un coéquipier prend ton secteur.
+
+## Corridors, intersections et escaliers
+
+{% tabs %}
+{% tab title="Corridor" %}
+**Formation en T** — Deux joueurs en tête couvrent l'avant, le leader au centre, et un joueur (souvent la MG) couvre l'arrière.
+{% endtab %}
+
+{% tab title="Coin en L" %}
+Les deux joueurs de tête passent le coin ensemble, **un haut, un bas** (un debout, un accroupi), puis la formation se reforme.
+{% endtab %}
+
+{% tab title="Intersection en T" %}
+Les deux joueurs de tête couvrent chacun un côté. Le leader et la sécurité arrière traversent et prennent position, puis la formation repart dans la direction choisie par le leader.
+{% endtab %}
+
+{% tab title="Escaliers" %}
+En stack serré. Le premier couvre vers l'avant, le deuxième couvre **en haut vers l'arrière** (le palier au-dessus). On se reforme à l'étage suivant.
+{% endtab %}
+{% endtabs %}
+
+{% hint style="danger" %}
+📸 **SCREENSHOT REQUIS** — Schémas vus du dessus : corridor en T, coin en L, intersection en T.
+{% endhint %}
+
+## Marquer les positions
+
+| Quoi                  | Jour                      | Nuit                 |
+| --------------------- | ------------------------- | -------------------- |
+| Position alliée       | Fumée verte               | Stroboscope IR       |
+| Position ennemie      | Fumée rouge               | Laser IR             |
+| Bâtiment clear        | Marqueur sur la carte     | Chemlight verte      |
+| Explosif / piège      | Marqueur sur la carte     | Chemlight rouge      |
+
+<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Sections et tableau ajoutés d'après le manuel MOUT du 1st RRF. Valider ce qui est disponible dans Reforger (chemlights? IR?) et les conventions de couleur du groupe. Le 1st RRF utilise aussi un « status check » à rebours (*« 4 up, 3 up, 2 up, 1 up »*) avant l'entrée — à comparer avec notre signal du 2-man.
+
+## Plus d'information
+
+* [1st RRF - MOUT](https://joint-task-force-fatal.readthedocs.io/en/latest/infantry/mout.html)

@@ -70,6 +70,21 @@ Quand l'ennemi est trop fort, le fireteam se replie par bonds, sous le couvert d
 
 ***
 
+### Les termes de l'assaut
+
+* **« Lift fire! »** / **« Shift fire! »** — La base de feu cesse ou déplace son tir pour laisser passer l'élément d'assaut.
+* **Limite d'avance** — Le point (souvent le bord opposé de l'objectif) où l'élément d'assaut s'arrête après avoir traversé. On l'annonce **avant** l'assaut.
+* **Engagé de façon décisive** — Une équipe sous un feu tel qu'elle ne peut plus se retirer sans subir des pertes. Elle doit être appuyée par une autre.
+
+### Rompre le contact vers l'arrière
+
+1. Le leader désigne la première équipe à reculer.
+2. Elle lance de la **fumée** entre elle et l'ennemi — en tenant compte du vent pour ne pas aveugler l'équipe qui couvre.
+3. Elle recule vers un couvert (**pas plus d'une minute de course**), s'installe, et signale au leader.
+4. La deuxième équipe fait la même chose. Les équipes ne se dépassent jamais.
+
+<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Ajouté d'après les *battle drills* du 1st RRF. Valider les termes (anglais ou français) à utiliser au CGQC.
+
 ## Coordonner deux fireteams
 
 À l'échelle de l'escouade, chaque fireteam devient un « binôme » : l'un sert de base de feu, l'autre manœuvre. Les TL se coordonnent sur la radio longue portée avec les mêmes calls : *« Spartan-2, en position, je couvre. »* — *« Spartan-1, on bouge. »*
@@ -80,3 +95,7 @@ Quand l'ennemi est trop fort, le fireteam se replie par bonds, sous le couvert d
 * Le TL les désigne **avant** le mouvement et les met à jour en route.
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Drills et terminologie standard du groupe (numérotation, calls exacts). Voir aussi [Objectifs Typiques](../references/objectifs-typiques.md).
+
+## Plus d'information
+
+* [1st RRF - Infantry Battle Drills](https://joint-task-force-fatal.readthedocs.io/en/latest/infantry/battle_drills.html)

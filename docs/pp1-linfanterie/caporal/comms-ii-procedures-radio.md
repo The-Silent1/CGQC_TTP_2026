@@ -173,6 +173,23 @@ Elle sert à la coordination entre les leaders, entre les sections, et entre le 
 
 ***
 
+## Le plan PACE
+
+Au début de chaque mission, chaque équipe devrait connaître son plan **PACE** : l'ordre des moyens de communication à utiliser si le précédent ne fonctionne plus.
+
+| | Moyen | Exemple |
+| --- | --- | --- |
+| **P** — Primaire | Vive-voix | Le moyen normal au sein du fireteam |
+| **A** — Alternatif | Radio 343 / longue portée | Hors de portée de voix |
+| **C** — Contingence | Messager | Un soldat va porter le message |
+| **E** — Urgence | Signal visuel | Fumée, lumière, signal à la main |
+
+On passe au moyen suivant **seulement** quand le précédent ne fonctionne plus. Le leader peut changer l'ordre selon la mission.
+
+<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Ajouté d'après le manuel de communication du 1st RRF (ordre voix → radio → messager → signal visuel). Valider l'ordre standard du CGQC.
+
+***
+
 ## Termes communs
 
 | Terme                         | Signification                                                                                              |
