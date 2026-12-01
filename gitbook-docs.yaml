@@ -1,0 +1,12 @@
+$schema: https://api.gitbook.com/gitbook-docs.yaml
+site:
+  title: CGQC - Tactiques, Techniques et Procédues - 2026
+  structure:
+    - type: space
+      key: space-1
+      title: TTP 2026
+      path: docs
+      default: true
+      content:
+        directory: ./docs
+        language: fr
