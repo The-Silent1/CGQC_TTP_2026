@@ -32,11 +32,11 @@ Engage les cibles à haute valeur à longue distance — chefs de section advers
 
 ### Hades- JTAC
 
-Coordonne les feux extérieurs au dispositif — appui aérien de Pégase, feux indirects de Kronos. Il traduit les besoins du terrain en demandes d'appui précises et assure la déconfliction pour éviter les tirs fratricides. Sans Hermès, les appuis lourds sont aveugles.
+Coordonne les feux extérieurs au dispositif — appui aérien de Pégase, feux indirects de Kronos. Il traduit les besoins du terrain en demandes d'appui précises et assure la déconfliction pour éviter les tirs fratricides. Sans Hades, les appuis lourds sont aveugles.
 
 ### Cyclope - Opérateur de Drone
 
-Fournit une image aérienne persistante au profit de l'ensemble du dispositif. Il surveille les zones mortes, détecte les mouvements adverses et confirme ou infirme le renseignement avant l'engagement. Ses données alimentent directement Spartan, Orion et Hermès.
+Fournit une image aérienne persistante au profit de l'ensemble du dispositif. Il surveille les zones mortes, détecte les mouvements adverses et confirme ou infirme le renseignement avant l'engagement. Ses données alimentent directement Spartan, Orion et Hades.
 
 ## Arès - Armes Lourdes
 
@@ -52,7 +52,7 @@ Achille fournit une suppression dense et soutenue sur des axes ou des positions 
 
 ### Kronos - Mortier
 
-Kronos assure l'appui indirect de la section. Il frappe les positions défilées inaccessibles au tir direct, pose des écrans de fumée pour couvrir la manœuvre et interdit les zones de regroupement ennemi. Son efficacité dépend d'un bon observateur avancé — Argos et Hermès sont ses yeux.
+Kronos assure l'appui indirect de la section. Il frappe les positions défilées inaccessibles au tir direct, pose des écrans de fumée pour couvrir la manœuvre et interdit les zones de regroupement ennemi. Son efficacité dépend d'un bon observateur avancé — Argos et Hades sont ses yeux.
 
 ## Titan - Véhicules Blindés
 
@@ -76,4 +76,4 @@ Griffon est le lien vital entre l'arrière et le front. Ses appareils insèrent 
 
 ### Pégase - Attaque
 
-Pégase est la réponse rapide aux situations qui dépassent la capacité de l'infanterie. Ses appareils d'attaque patrouillent les axes, escortent les convois de Griffon et répondent aux demandes d'appui feu aérien rapproché transmises par Hermès ou Spartan. Antichar, antipersonnel, suppression — Pégase choisit l'armement selon la cible.
+Pégase est la réponse rapide aux situations qui dépassent la capacité de l'infanterie. Ses appareils d'attaque patrouillent les axes, escortent les convois de Griffon et répondent aux demandes d'appui feu aérien rapproché transmises par Hades ou Spartan. Antichar, antipersonnel, suppression — Pégase choisit l'armement selon la cible.
