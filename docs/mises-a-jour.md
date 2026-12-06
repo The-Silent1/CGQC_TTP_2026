@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [Rangs](informations-generales/rangs.md) : nouvelle présentation (bérets illustrés, onglets par catégorie).
 * [Époques](informations-generales/epoques.md) : ligne du temps des époques.
 * [Composition](informations-generales/composition.md) : nouvel organigramme (JTAC : Hadès), coquilles.
 * [Rôles](informations-generales/roles.md) : orthographe de Hadès.
