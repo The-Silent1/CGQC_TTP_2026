@@ -42,4 +42,4 @@ Certaines mission de training viendrons avec des qualifications qui vont permett
 
 ## Diagramme de Progression
 
-<figure><img src="../.gitbook/assets/image.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/progression.svg" alt="Diagramme de progression du CGQC : rangs, qualifications et certifications"><figcaption></figcaption></figure>
