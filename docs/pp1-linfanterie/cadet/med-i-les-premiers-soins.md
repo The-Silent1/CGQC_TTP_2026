@@ -10,21 +10,21 @@ Le système médical que nous utilisons est beaucoup plus complexe que le systè
 
 Dans le but de garder ça simple, on va se concentrer principalement sur les premiers soins pour commencer.
 
-### Les rôles&#x20;
+### Les rôles
 
 Tout le monde peut faire les premiers soins de base — tourniquet, bandage, chest seal, gérer la position du blessé. C'est suffisant pour stabiliser quelqu'un en attendant.
 
-Comme simple soldat c'est la que ton rôle se termine. Te faire les premier soin sur toi-même ou sur un autre joueur pour le stabiliser: le medic se chargera du reste.&#x20;
+Comme simple soldat c'est la que ton rôle se termine. Te faire les premier soin sur toi-même ou sur un autre joueur pour le stabiliser: le medic se chargera du reste.
 
 ### Menu Médical - Ctrl + H
 
 {% columns %}
 {% column %}
-Une façon rapide de choisir le bon traitement sans gosser avec la hotbar qui n’est pas fiable.&#x20;
+Une façon rapide de choisir le bon traitement sans gosser avec la hotbar qui n’est pas fiable.
 
 Ctrl-H, choisissez l’option désirée et vous allez avoir le bon item dans vos mains.
 
-&#x20;Suffit d’appuyer sur “R” pour vous soigner vous même, ou d’appliquer sur un blessé.
+Suffit d’appuyer sur “R” pour vous soigner vous même, ou d’appliquer sur un blessé.
 {% endcolumn %}
 
 {% column %}
@@ -52,7 +52,7 @@ Les options ont chacunes des avantages et des inconvénients selon la situation.
 
 #### Recovery position - Left/Right
 
-Place le patient sur le côté.&#x20;
+Place le patient sur le côté.
 
 <table data-header-hidden><thead><tr><th width="138">Type</th><th></th></tr></thead><tbody><tr><td>Avantages</td><td>Empêche le patient de s’étouffer. Parfait pour un patient stabilisé mais en attente d’un medic.</td></tr><tr><td>Inconvénient</td><td>Impossible de faire un CPR et certains traitements avancés.</td></tr></tbody></table>
 
@@ -60,29 +60,27 @@ Place le patient sur le côté.&#x20;
 
 Dans tous les cas, tu communiques ton état. Ton binôme doit savoir que tu es touché pour pouvoir te couvrir pendant que tu te patches. Ton TL doit être au courant pour ajuster sa stratégie, mobiliser l'autre binôme et contacter le medic si nécessaire.
 
-### **Vocal**&#x20;
+### **Vocal**
 
 Au minimum un "Je suis touché, j'me patch !" crié à ton binôme pour une blessure mineure. Le reste peut attendre après le combat immédiat.
 
 ### **Radio**
 
-Dès que quelqu'un est au sol ou hors combat pendant plus que quelques secondes, tu avises ton supérieur sur le 343.&#x20;
+Dès que quelqu'un est au sol ou hors combat pendant plus que quelques secondes, tu avises ton supérieur sur le 343.
 
 ## Soins Individuels
 
-Si tu reçois une blessure, tu es probablement en combat actif. Si tu es encore conscient, tes blessures sont relativement mineures. Que de bonnes nouvelles!&#x20;
+Si tu reçois une blessure, tu es probablement en combat actif. Si tu es encore conscient, tes blessures sont relativement mineures. Que de bonnes nouvelles!
 
 Ta priorité est de te donner le minimum de soins pour ne pas mourir dans l'immédiat et de <mark style="color:$primary;">**gagner le combat**</mark>. Les soins supplémentaires peuvent attendre un calme dans la tempête.
 
 En gros il y a 3 variations, selon l'intensité des contacts:
 
-<figure><img src="../../.gitbook/assets/image (28).png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/image (27).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (29).png" alt=""><figcaption></figcaption></figure>
 
 <figure><img src="../../.gitbook/assets/image (30).png" alt=""><figcaption></figcaption></figure>
-
-
 
 ## Secours au Blessé
 
@@ -98,7 +96,7 @@ Ton binôme est au sol. Ton premier réflexe va être de te précipiter sur lui 
 
 ### Position
 
-Commence par ranger ton arme (Tab+Z) et place la victime sur le dos pour voir l'accès nécessaire pour travailler.&#x20;
+Commence par ranger ton arme (Tab+Z) et place la victime sur le dos pour voir l'accès nécessaire pour travailler.
 
 ## M-A-R-C (h)
 
@@ -113,14 +111,14 @@ Stoppe le sang en premier. Tourniquet sur les membres, bandage sur la tête et l
 <figure><img src="../../.gitbook/assets/image (32).png" alt=""><figcaption></figcaption></figure>
 
 {% hint style="info" %}
-Tip: Si tu maintiens ALT en regardant la victime tu vas non-seulement voir chacun des points d'intéraction, mais tu vas aussi voir rapidement ou se trouve les blessures.&#x20;
+Tip: Si tu maintiens ALT en regardant la victime tu vas non-seulement voir chacun des points d'intéraction, mais tu vas aussi voir rapidement ou se trouve les blessures.
 {% endhint %}
 {% endstep %}
 
 {% step %}
 ### Voies Respiratoires
 
-* Vérifie les voies respiratoires du blessé et dégage au besoin (Clear vomit).&#x20;
+* Vérifie les voies respiratoires du blessé et dégage au besoin (Clear vomit).
 * Met la tête en position arrière (lift chin).
 {% endstep %}
 
@@ -163,7 +161,7 @@ Compte 30 compressions
 {% step %}
 ### Check Pulse
 
-Check pulse -> Si c'est 0, recommence.&#x20;
+Check pulse -> Si c'est 0, recommence.
 {% endstep %}
 {% endstepper %}
 
@@ -171,11 +169,11 @@ Check pulse -> Si c'est 0, recommence.&#x20;
 
 ### Recovery
 
-Une fois que check pulse retourne plus que 0, tu peux arrêter le CPR. Place la victime en "Recovery position" gauche ou droite pour éviter que la victime avale sa langue en attendant le medic.&#x20;
+Une fois que check pulse retourne plus que 0, tu peux arrêter le CPR. Place la victime en "Recovery position" gauche ou droite pour éviter que la victime avale sa langue en attendant le medic.
 
 ## Plus d'information
 
-WIP \
+WIP\
 Liens vers Medical-II et Reference
 
 [https://anvil.acemod.org/dev/components/medical/#ace-medical-core](https://anvil.acemod.org/dev/components/medical/#ace-medical-core)

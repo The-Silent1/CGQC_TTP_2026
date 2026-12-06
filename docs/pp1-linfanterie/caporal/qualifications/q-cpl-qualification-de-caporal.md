@@ -2,11 +2,11 @@
 description: >-
   La Q-CPL confirme que le joueur maîtrise les compétences du Caporal :
   communication, convois, CQB, navigation et small-team tactics. Elle ouvre la
-  porte au rang de Caporal-Chef et aux spécialistes de PP2.
+  porte au rang de Caporal-Chef et aux spécialistes de
+hidden: true
 tags:
   - qualification
   - caporal
-hidden: true
 ---
 
 # Q-CPL - Qualification de Caporal

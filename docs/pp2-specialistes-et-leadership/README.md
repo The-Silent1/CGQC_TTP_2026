@@ -1,5 +1,4 @@
 ---
-description: Période de Perfectionnement 2
 hidden: true
 ---
 

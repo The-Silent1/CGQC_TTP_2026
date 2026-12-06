@@ -1,5 +1,4 @@
 ---
-description: Période de Perfectionnement 3
 hidden: true
 ---
 
@@ -21,7 +20,7 @@ La troisième période de perfectionnement s'adresse aux joueurs qui prennent le
 * **Small-Team Tactics III** — la manœuvre de l'escouade
 
 {% hint style="info" %}
-PP3 s'appuie directement sur le [Briefing / OPORD](../game-masters/briefing/README.md) des Game Masters et sur les [Objectifs Typiques](../references/objectifs-typiques.md). Lis-les en parallèle.
+PP3 s'appuie directement sur le [Briefing / OPORD](../game-masters/briefing/) des Game Masters et sur les [Objectifs Typiques](../references/objectifs-typiques.md). Lis-les en parallèle.
 {% endhint %}
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Rangs associés à PP3 (Adjudant-Maître et plus?), et les sections OneNote 5.3, 6.0, 6.1, 6.2 et « Planifier un Convois », qui n'ont pas pu être extraites : ces pages sont basées sur la doctrine générale et doivent être comparées à l'original.

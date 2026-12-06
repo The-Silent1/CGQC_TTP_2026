@@ -86,6 +86,8 @@
     * [Q-DM - Marksman](pp2-specialistes-et-leadership/qualifications/q-dm-marksman.md)
     * [Q-2IC - 2iC](pp2-specialistes-et-leadership/qualifications/q-2ic-2ic.md)
     * [Q-TL - Team Leader](pp2-specialistes-et-leadership/qualifications/q-tl-team-leader.md)
+  * [Plongeur de Combat](pp2-specialistes-et-leadership/plongeur-de-combat.md)
+  * [Parachute](pp2-specialistes-et-leadership/parachute.md)
 * [PP3 - Commandement](pp3-commandement/README.md)
   * [Squad Leader et HQ](pp3-commandement/squad-leader-et-hq.md)
   * [METT-TC](pp3-commandement/mett-tc.md)
@@ -130,3 +132,4 @@
   * [Objectifs Typiques](references/objectifs-typiques.md)
   * [Commandement](references/commandement.md)
   * [Divers](references/divers.md)
+  * [PACE et Confirmations](references/pace-et-confirmations.md)

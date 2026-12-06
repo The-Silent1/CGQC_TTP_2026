@@ -2,11 +2,11 @@
 description: >-
   La Q-SDT confirme que le joueur maîtrise les bases de l'infanterie : le
   travail en binôme, la sécurité, le tir de combat et l'utilisation des grenades
-  et du LAT. Elle ouvre la porte au rang de Caporal.
+  et du LAT. Elle ouvre la porte au rang de Caporal
+hidden: true
 tags:
   - qualification
   - soldat
-hidden: true
 ---
 
 # Q-SDT - Qualification de Soldat
