@@ -8,35 +8,28 @@ tags:
   - cadet
 ---
 
-# Militaire de base · Q-MB
+# Qualification Militaire de Base · Q-MB
 
-## Critères
+## Exigences
 
-* [ ] Avoir 16 ans+
+### Critères
+
+* [ ] Avoir 16 ans ou plus
 * [ ] Setup fonctionnel : capable de se connecter sur le serveur
 * [ ] Keybinds obligatoires configurés
 * [ ] Nom en jeu et sur Discord au format standard : <mark style="color:$primary;">**Cdt. NomDeFamille**</mark>
 
-## Certifications
+### Certifications
 
-### Médical I · C-MED-1
+* [ ] Médical I · C-MED-1
+* [ ] Communication I · C-COM-1
 
-Deux exercices requis : se soigner et stabiliser un blessé.
-
-{% content-ref url="../exercices/c-med-1-e1-soins-individuels.md" %}
-[c-med-1-e1-soins-individuels.md](../exercices/c-med-1-e1-soins-individuels.md)
+{% content-ref url="../certifications/c-med-1-medical-i/" %}
+[c-med-1-medical-i](../certifications/c-med-1-medical-i/)
 {% endcontent-ref %}
 
-{% content-ref url="../exercices/c-med-1-e2-secours-au-blesse.md" %}
-[c-med-1-e2-secours-au-blesse.md](../exercices/c-med-1-e2-secours-au-blesse.md)
-{% endcontent-ref %}
-
-### Communication I · C-COM-1
-
-Parler en jeu, en vive-voix et sur la 343.
-
-{% content-ref url="../exercices/c-com-1-e1-communication.md" %}
-[c-com-1-e1-communication.md](../exercices/c-com-1-e1-communication.md)
+{% content-ref url="../certifications/c-com-1-communication-i/" %}
+[c-com-1-communication-i](../certifications/c-com-1-communication-i/)
 {% endcontent-ref %}
 
 ## Réussite
@@ -44,11 +37,11 @@ Parler en jeu, en vive-voix et sur la 343.
 1. Promotion automatique → Soldat
 2. Faire changer le nom du joueur in-game pour: **Sdt. NomDeFamille**
 3. Entrée de la qualification dans la fiche personnelle
-4. Changement du nom sur Discord + ajouter dans “Soldats” pour l’accès aux channels Discord
+4. Changement du nom sur Discord + ajouter dans "Soldats" pour l'accès aux channels Discord
 
 ## Échec
 
-Reprise à une date ultérieure lorsque les critères seront remplis. Les certifications réussies restent acquises.
+Reprise de l'évaluation à une date ultérieure. Les certifications réussies restent acquises.
 
-Assistance pour troubleshooting si l’instructeur n’a pas réussi à faire fonctionner le micro ou le jeu du joueur.
+Assistance pour troubleshooting si l'instructeur n'a pas réussi à faire fonctionner le micro ou le jeu du joueur.
 

@@ -4,6 +4,8 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [Certifications](pp1-linfanterie/cadet/certifications/README.md) (Cadet) : nouvelles pages [Médical I · C-MED-1](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](pp1-linfanterie/cadet/certifications/c-com-1-communication-i/README.md), avec leurs exercices. La [Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) liste toutes ses exigences (critères et certifications) et renvoie à ces pages.
+* [Certifications](instructeurs/certifications/README.md) (instructeurs) : nouvelle section de référence, entre Exercices et Qualifications.
 * [PP1 · L'infanterie](pp1-linfanterie/README.md) : texte revu, diagramme de progression de la PP1.
 * [Rôles](informations-generales/roles.md) : tableau récapitulatif, rôles regroupés par élément comme la Composition, entrées Cerbère, Achille et Kronos, Centaure décrit comme char, rôles des ingénieurs clarifiés, Squad Leader, coquilles.
 * [Progression](informations-generales/progression.md) et [Exercices](instructeurs/exercices/README.md) (instructeurs) : les exercices servent à pratiquer; l'évaluation se fait à la certification. Certifications et exemple de qualification reformulés.
@@ -19,7 +21,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 * [Reforger et Info Serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md) : serveur Training ajouté, setname avec espace, section installation retirée.
 * [Comms I - Direct et Radio de base](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md) : transmission 343 sur Capslock.
 * [Med-I - Les premiers soins](pp1-linfanterie/cadet/med-i-les-premiers-soins.md) : diagramme des soins individuels, retrait des tourniquets, CPR précisé.
-* [Militaire de base · Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) : critères revus. Les exercices deviennent [C-MED-1-E1](pp1-linfanterie/cadet/exercices/c-med-1-e1-soins-individuels.md), [C-MED-1-E2](pp1-linfanterie/cadet/exercices/c-med-1-e2-secours-au-blesse.md) et [C-COM-1-E1](pp1-linfanterie/cadet/exercices/c-com-1-e1-communication.md).
+* [Qualification Militaire de Base · Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) : critères revus. Les exercices deviennent [C-MED-1-E1](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/c-med-1-e1-soins-individuels.md), [C-MED-1-E2](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/c-med-1-e2-secours-au-blesse.md) et [C-COM-1-E1](pp1-linfanterie/cadet/certifications/c-com-1-communication-i/c-com-1-e1-communication.md).
 * [Optionnel - Profil Custom](pp1-linfanterie/cadet/optionel-profil-custom.md) : chemins de profil et de raccourci corrigés.
 * [Rangs](informations-generales/rangs.md) : retrait des unlocks d'items (Arma 3).
 * [PP1 - L'Infanterie](pp1-linfanterie/README.md) : couvre Cadet à Caporal, mène à Caporal-Chef.
