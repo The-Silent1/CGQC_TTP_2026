@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [Progression](informations-generales/progression.md) et [Exercices](instructeurs/exercices/README.md) (instructeurs) : les exercices servent à pratiquer; l'évaluation se fait à la certification. Certifications et exemple de qualification reformulés.
 * [Progression](informations-generales/progression.md) : explication des certifications (prérequis, expiration de 6 mois), cycle de progression revu.
 * [Progression](informations-generales/progression.md) : nouveau diagramme de progression (qualifications et certifications).
 * [Rangs](informations-generales/rangs.md) : nouvelle présentation (bérets illustrés, onglets par catégorie).

@@ -14,22 +14,22 @@ La progression repose sur quatre niveaux. Chacun est fait du précédent.
 
 | Niveau        | Ce que c'est                                                        | Exemple                        |
 | ------------- | ------------------------------------------------------------------- | ------------------------------ |
-| Exercice      | Une épreuve pratique, réussie ou échouée.                           | Soins individuels · C-MED-1-E1 |
-| Certification | Une compétence. Elle regroupe un ou plusieurs exercices.            | Médical I · C-MED-1            |
+| Exercice      | Une tâche précise, pour pratiquer ou se préparer.                   | Soins individuels · C-MED-1-E1 |
+| Certification | Une compétence, évaluée par un instructeur. Elle regroupe un ou plusieurs exercices. | Médical I · C-MED-1 |
 | Qualification | Des certifications et des critères. Elle débloque un rang.          | Militaire de base · Q-MB       |
 | Rang          | Le résultat de la qualification.                                    | Soldat                         |
 
 ### Exercices
 
-Un exercice est une tâche précise, évaluée par un instructeur : réussi ou échoué. Les exercices sont publics. Tu sais donc à l'avance ce qu'on attend de toi, et tu peux pratiquer de ton côté ou avec l'aide d'un autre joueur avant de te présenter.
+Un exercice est une tâche précise, que tu pratiques avec un instructeur ou seul. Il sert à t'entraîner et à te préparer à une certification. Un exercice n'est pas évalué seul : c'est la certification qui l'est. Les exercices sont publics. Tu sais donc à l'avance ce qu'on attend de toi, et tu peux pratiquer de ton côté ou avec l'aide d'un autre joueur avant de te présenter.
 
 ### Certifications
 
-Une certification atteste que tu maîtrises une compétence : premiers soins, radio, CQB, navigation, etc. Tu l'obtiens quand tu as réussi tous ses exercices.
+Une certification atteste que tu maîtrises une compétence : premiers soins, radio, CQB, navigation, etc. Tu l'obtiens en réussissant son évaluation devant un instructeur : réussie ou échouée. L'évaluation porte sur ce que ses exercices t'ont préparé à faire.
 
-* **Elle se passe seule.** Tu peux obtenir une certification à n'importe quel moment, et elle reste acquise même si tu n'as pas encore la qualification qui la contient.
-* **Elle peut ouvrir un rôle.** Certaines certifications correspondent à un rôle de spécialiste : Combat Lifesaver, Marksman, Combat Engineer, pilote, etc.
-* **Elle a des niveaux.** Plusieurs compétences se suivent en niveaux : Médical I, II, III et IV, Communication I, II et III, Navigation terrestre I à III. Le seul prérequis d'une certification est le niveau précédent de la même compétence, s'il y en a un. Sinon, elle est ouverte à tous : Plongeur de combat et Parachute, par exemple.
+* **La plupart sont ouvertes à tous.** Tu peux obtenir une certification à n'importe quel moment, et elle reste acquise même si tu n'as pas encore la qualification qui la contient.
+* **Certaines sont requises pour une qualification.** Médical I et Communication I, par exemple, font partie de la qualification Militaire de base.
+* **Certaines ont des niveaux.** Plusieurs compétences se suivent en niveaux : Médical I, II, III et IV, Communication I, II et III, Navigation terrestre I à III. Le seul prérequis d'une certification est alors le niveau précédent de la même compétence.
 
 {% hint style="warning" %}
 **Expiration**\
@@ -38,11 +38,16 @@ Les certifications médicales, Plongeur de combat et Parachute expirent après 6
 
 ### Qualifications
 
-Une qualification regroupe les certifications et les critères nécessaires pour passer au rang suivant. Les critères sont ce qui ne s'évalue pas en exercice : l'âge, le setup, l'ancienneté, la décision des officiers.
+Une qualification regroupe les certifications et les critères nécessaires pour passer au rang suivant. Les critères sont ce qui ne s'évalue pas en certification : l'âge, le setup, l'ancienneté, la décision des officiers.
 
 {% hint style="info" %}
-**Exemple : Militaire de base · Q-MB**\
-Médical I · C-MED-1 (2 exercices) + Communication I · C-COM-1 (1 exercice) + critères (16 ans et plus, setup fonctionnel, nom Cdt.) = promotion au rang de Soldat.
+**Exemple : Militaire de base · Q-MB**
+
+* Médical I · C-MED-1 (2 exercices)
+* Communication I · C-COM-1 (1 exercice)
+* Critères : 16 ans et plus, setup fonctionnel, nom Cdt.
+
+Résultat : promotion au rang de Soldat.
 {% endhint %}
 
 À partir du Caporal-Chef, certaines étapes demandent aussi des certifications au choix. Pour passer Sergent, par exemple, il faut au moins une certification de spécialiste parmi quatre : Combat Lifesaver, Marksman, Combat Engineer ou Anti-char MAT. Tu choisis selon tes intérêts.
@@ -79,7 +84,7 @@ Formations où tout le monde participe, souvent données le mercredi. Elles port
 {% step %}
 ### Évaluation
 
-Tu passes les exercices de la certification devant un instructeur. Les instructeurs sont aussi les évaluateurs. Quand tous les exercices sont réussis, la certification est à toi.
+Tu passes l'évaluation de la certification devant un instructeur. Les instructeurs sont aussi les évaluateurs. Quand l'évaluation est réussie, la certification est à toi.
 {% endstep %}
 
 {% step %}
@@ -91,7 +96,7 @@ Quand tu as toutes les certifications d'une qualification et que tu remplis ses 
 
 {% hint style="info" %}
 **Évaluation directe**\
-Si tu as déjà l'expérience, tu peux demander à passer les exercices d'une certification sans suivre la formation.
+Si tu as déjà l'expérience, tu peux demander à passer le test pour la certification sans suivre la formation.
 {% endhint %}
 
 Certaines missions de training permettent de passer des certifications, ou de renouveler celles qui expirent. Les formations collectives qui ne font pas partie du parcours (FTX) sont notées à ton dossier, sans certification.
