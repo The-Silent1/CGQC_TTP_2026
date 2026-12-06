@@ -4,17 +4,21 @@ icon: '2'
 
 # Keybinds
 
+Cette page couvre seulement les keybinds à changer ou à ajouter. Tout le reste garde les touches par défaut.
+
 ## Obligatoire
+
+Ces keybinds sont vérifiés à l'évaluation de la [Q-MB](qualifications/q-mb-qualification-militaire-de-base.md).
 
 ### Melee
 
 {% columns %}
 {% column width="50%" %}
-J’enlève ça du “middle mouse” … trop facile de s’accrocher en essayant de changer de mode d’optique. Perso j’utilise un bouton sur ma souris; il faudrait trouver un keybind clavier qui fait du sens si tu n'as pas de bouton de souris libre…
+Par défaut, le melee est sur le bouton du milieu de la souris : trop facile de l'activer par accident en voulant changer de mode d'optique.
 
-**Weapon-> Melee**
+**Weapon › Melee**
 
-#### <mark style="color:$primary;">**Change pour: Bouton de souris alternatif**</mark>
+<mark style="color:$primary;">**Change pour : un bouton de souris supplémentaire**</mark>
 {% endcolumn %}
 
 {% column width="50%" %}
@@ -26,11 +30,11 @@ J’enlève ça du “middle mouse” … trop facile de s’accrocher en essaya
 
 {% columns %}
 {% column %}
-Essentiel à partir du moment où tu auras plus qu’une radio/qu’un channel.
+Essentiel dès que tu as plus d'une radio ou d'un channel.
 
-**Enhanced Radio-> Transmit Alternate**&#x20;
+**Enhanced Radio › Transmit Alternate**
 
-#### <mark style="color:$primary;">Change pour: Alt+Capslock</mark>
+<mark style="color:$primary;">**Change pour : Alt+Capslock**</mark>
 {% endcolumn %}
 
 {% column %}
@@ -40,11 +44,11 @@ Essentiel à partir du moment où tu auras plus qu’une radio/qu’un channel.
 
 ## Facultatif
 
-### Boussole et Map
+### Boussole et map
 
 {% columns %}
 {% column %}
-C’est utile d’avoir un keybind un peu plus rapide que K et M, qui demandent de bouger tes mains et parfois de regarder le clavier. Perso j’aime utiliser:
+K et M demandent de bouger la main et parfois de regarder le clavier. Des raccourcis plus proches sont plus rapides :
 
 * <mark style="color:$primary;">**Alt+Q = Map**</mark>
 * <mark style="color:$primary;">**Alt+E = Boussole**</mark>
@@ -55,35 +59,27 @@ C’est utile d’avoir un keybind un peu plus rapide que K et M, qui demandent 
 {% endcolumn %}
 {% endcolumns %}
 
-
-
-<mark style="color:$primary;">**MAIS … ne change pas les keybinds de base**</mark> (à moins que tu le veuilles vraiment pour libérer K/M…). Perso je rajoute plutôt mes keybinds en plus de ceux par défaut. Va dans “Advanced keybinding”.
+<mark style="color:$primary;">**Ne remplace pas les keybinds de base**</mark> (à moins de vouloir libérer K et M) : ajoute plutôt les nouveaux en plus de ceux par défaut. Va dans "Advanced keybinding".
 
 <figure><img src="../../.gitbook/assets/image (13).png" alt=""><figcaption></figcaption></figure>
 
-Première option en haut: “Add bind” … et fais Alt+E. Voilà. In game c’est super facile de mettre ton pouce sur Alt puis d’appuyer sur E… mais si tu as encore tes vieux réflexes, K marche encore quand tu as le temps.
+Première option en haut : "Add bind", puis fais Alt+E. En jeu, il suffit de mettre le pouce sur Alt et d'appuyer sur E, et K fonctionne toujours.
 
-Fais la même chose avec la Map et Alt+Q.
+Fais la même chose pour la map avec Alt+Q.
 
-### Momentané VS toggle
+{% hint style="info" %}
+**Momentané ou toggle**\
+Certaines options peuvent s'activer de deux manières.
 
-Certaines options peuvent être activées de 2 manières.&#x20;
-
-#### Momentané
-
-L'option est active pendant que tu maintiens la touche correspondante. Si tu lâches: ça se désactive.
-
-#### Toggle
-
-L'option s'active quand tu appuies sur la touche. Appuie une deuxième fois pour désactiver.
+* **Momentané :** l'option est active tant que tu maintiens la touche, et se désactive quand tu la relâches.
+* **Toggle :** l'option s'active quand tu appuies sur la touche; appuie une deuxième fois pour la désactiver.
+{% endhint %}
 
 ### Optique
 
 {% columns %}
 {% column %}
-J’aime pouvoir regarder dans mon optique temporairement et rapidement revenir à ma vue normale. Par défaut le keybind d’optique switch quand tu right-click:
-
-
+Par défaut, le right-click fait un toggle vers l'optique :
 {% endcolumn %}
 
 {% column %}
@@ -93,9 +89,7 @@ J’aime pouvoir regarder dans mon optique temporairement et rapidement revenir 
 
 {% columns %}
 {% column %}
-Rajoute un “advanced keybind” sur Aiming down sights (hold):
-
-
+Ajoute un "advanced keybind" sur Aiming down sights (hold) :
 {% endcolumn %}
 
 {% column %}
@@ -105,9 +99,7 @@ Rajoute un “advanced keybind” sur Aiming down sights (hold):
 
 {% columns %}
 {% column %}
-Ajoute un bind pour right-click, mais assure-toi de choisir le modifier “Add Action prefix: HOLD”
-
-
+Ajoute un bind pour right-click, en choisissant le modifier "Add Action prefix: HOLD".
 {% endcolumn %}
 
 {% column %}
@@ -115,15 +107,13 @@ Ajoute un bind pour right-click, mais assure-toi de choisir le modifier “Add A
 {% endcolumn %}
 {% endcolumns %}
 
-Comme ça, si tu cliques right-click, ça switch vers l’optique et ça reste, comme avant. Mais si tu maintiens le right-click, ça va rester dans l’optique jusqu’à ce que tu relâches le right-click. C’est beaucoup plus rapide pour faire un quick check en tournant un coin, mettons.
+Un clic simple passe à l'optique et y reste, comme avant. Un right-click maintenu reste dans l'optique jusqu'à ce que tu relâches : beaucoup plus rapide pour un coup d'œil en tournant un coin.
 
 #### Jumelles
 
 {% columns %}
 {% column %}
-Je fais la même chose avec les jumelles, dans la catégorie “Equipment”
-
-
+Même chose pour les jumelles, dans la catégorie "Equipment".
 {% endcolumn %}
 
 {% column %}
@@ -133,16 +123,16 @@ Je fais la même chose avec les jumelles, dans la catégorie “Equipment”
 
 #### Turrets
 
-Encore une fois, même chose. Rajoute le hold right-click.
+Même chose : ajoute le right-click maintenu.
 
-#### Laser/Flashlight
+#### Laser et lampe
 
-Dans ce cas-ci, ça fonctionne déjà comme ça. “=” toggle on/off .. et si tu maintiens “=” ça va momentanément ouvrir ton laser/flashlight. Le problème c’est que “=” … c’est très loin.
+Ça fonctionne déjà comme ça : "=" fait un toggle, et maintenir "=" allume momentanément le laser ou la lampe. Mais "=" est très loin de la main : mets plutôt ce keybind sur un bouton supplémentaire de la souris.
 
-Perso je te suggère de mettre ce keybind-là sur un des boutons supplémentaires de ta souris. C’est pas super utile, un keybind momentané qui demande de bouger ta main.
+### Pistolet et lanceur
 
-### Pistolet et arme secondaire
+Dans Reforger, les slots 1 et 2 sont les armes principales (fusil ou lanceur) et le slot 3 est le pistolet. On met généralement le lanceur dans la deuxième arme principale.
 
-Dans Arma 3 le pistolet était sur la touche 2, et le lanceur sur la touche 3. Pour garder ce comportement: dans l’onglet “Equipment”, inverse les keybinds pour les slots 2 et 3. Comme ça le pistolet sera sur 2, et le secondaire sur 3, comme dans Arma 3.
+Pour retrouver le comportement d'Arma 3 (1 = arme principale, 2 = pistolet, 3 = lanceur), inverse les keybinds des slots 2 et 3 dans l'onglet "Equipment".
 
 <figure><img src="../../.gitbook/assets/image (18).png" alt=""><figcaption></figcaption></figure>
