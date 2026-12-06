@@ -4,7 +4,9 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
-* [Tactiques, Techniques et Procédures](README.md) : nouvelle présentation (titres en majuscules, boutons Discord et YouTube, lien Discord permanent).
+* [Composition](informations-generales/composition.md) : nouvel organigramme (JTAC : Hadès), coquilles.
+* [Rôles](informations-generales/roles.md) : orthographe de Hadès.
+* [Tactiques, Techniques et Procédures](README.md) : nouvelle présentation (boutons Discord et YouTube, lien Discord permanent).
 * [Arsenal et Loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md) : chest seals ajoutés à l'IFAK.
 * [Spécificités CGQC](pp1-linfanterie/cadet/specificites-cgqc.md) : tableau de poids complété (sweet spot, 35-40 kg).
 * [Reforger et Info Serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md) : serveur Training ajouté, setname avec espace, section installation retirée.

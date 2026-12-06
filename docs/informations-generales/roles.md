@@ -58,7 +58,7 @@ Expert en génie de combat au niveau de la squad, il est responsable de la répa
 
 ## Recon
 
-### JTAC - Hades
+### JTAC - Hadès
 
 Souvent déployé en binôme avec un Sniper, le JTAC est le spécialiste de la coordination des appuis aériens et indirects. Il utilise des drones de désignation et un laser pour marquer des cibles, puis communique avec les pilotes et les l'artillerie via sa radio longue portée. Il est responsable de diriger, corriger et confirmer les tirs selon les règles d'engagement et les contraintes de la mission. Il travaille en étroite collaboration avec le SL pour l'intégration des appuis dans la manœuvre, et doit être rigoureux dans ses procédures pour éviter les tirs fratricides.
 

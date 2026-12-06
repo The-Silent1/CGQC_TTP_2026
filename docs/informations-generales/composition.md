@@ -4,7 +4,7 @@ Le CGQC est une force interarmes structurée pour opérer en autonomie complète
 
 ## Organigramme du groupe CGQC&#x20;
 
-<figure><img src="../.gitbook/assets/CGQC_2026.png" alt=""><figcaption></figcaption></figure>
+<figure><img src="../.gitbook/assets/organigramme-cgqc.svg" alt="Organigramme du CGQC"><figcaption></figcaption></figure>
 
 ## Zeus / GM
 
@@ -30,13 +30,13 @@ Argos opère en avant et en marge du dispositif principal. Il fournit du renseig
 
 Engage les cibles à haute valeur à longue distance — chefs de section adverses, opérateurs d'armes lourdes, observateurs. Il fournit également de l'observation continue sur les objectifs et les axes d'approche avant l'engagement de Hoplite. Positionné tôt, il renseigne et neutralise avant que la section ne soit au contact.
 
-### Hades- JTAC
+### Hadès - JTAC
 
-Coordonne les feux extérieurs au dispositif — appui aérien de Pégase, feux indirects de Kronos. Il traduit les besoins du terrain en demandes d'appui précises et assure la déconfliction pour éviter les tirs fratricides. Sans Hades, les appuis lourds sont aveugles.
+Coordonne les feux extérieurs au dispositif — appui aérien de Pégase, feux indirects de Kronos. Il traduit les besoins du terrain en demandes d'appui précises et assure la déconfliction pour éviter les tirs fratricides. Sans Hadès, les appuis lourds sont aveugles.
 
 ### Cyclope - Opérateur de Drone
 
-Fournit une image aérienne persistante au profit de l'ensemble du dispositif. Il surveille les zones mortes, détecte les mouvements adverses et confirme ou infirme le renseignement avant l'engagement. Ses données alimentent directement Spartan, Orion et Hades.
+Fournit une image aérienne persistante au profit de l'ensemble du dispositif. Il surveille les zones mortes, détecte les mouvements adverses et confirme ou infirme le renseignement avant l'engagement. Ses données alimentent directement Spartan, Orion et Hadès.
 
 ## Arès - Armes Lourdes
 
@@ -44,7 +44,7 @@ Arès regroupe les capacités de feu lourd organique du CGQC. Il n'opère pas de
 
 ### Atlas - MAT/HAT Anti-Tank
 
-tlas est la réponse organique à la menace blindée. Positionné en surplomb ou en embuscade sur les axes d'approche, il engage les véhicules blindés adverses avant qu'ils n'atteignent l'infanterie. En coordination avec Cerbère et Pégase, Atlas forme le réseau antichar du CGQC.
+Atlas est la réponse organique à la menace blindée. Positionné en surplomb ou en embuscade sur les axes d'approche, il engage les véhicules blindés adverses avant qu'ils n'atteignent l'infanterie. En coordination avec Cerbère et Pégase, Atlas forme le réseau antichar du CGQC.
 
 ### Achille - HMG Heavy machine gun
 
@@ -52,7 +52,7 @@ Achille fournit une suppression dense et soutenue sur des axes ou des positions 
 
 ### Kronos - Mortier
 
-Kronos assure l'appui indirect de la section. Il frappe les positions défilées inaccessibles au tir direct, pose des écrans de fumée pour couvrir la manœuvre et interdit les zones de regroupement ennemi. Son efficacité dépend d'un bon observateur avancé — Argos et Hades sont ses yeux.
+Kronos assure l'appui indirect de la section. Il frappe les positions défilées inaccessibles au tir direct, pose des écrans de fumée pour couvrir la manœuvre et interdit les zones de regroupement ennemi. Son efficacité dépend d'un bon observateur avancé — Argos et Hadès sont ses yeux.
 
 ## Titan - Véhicules Blindés
 
@@ -76,4 +76,4 @@ Griffon est le lien vital entre l'arrière et le front. Ses appareils insèrent 
 
 ### Pégase - Attaque
 
-Pégase est la réponse rapide aux situations qui dépassent la capacité de l'infanterie. Ses appareils d'attaque patrouillent les axes, escortent les convois de Griffon et répondent aux demandes d'appui feu aérien rapproché transmises par Hades ou Spartan. Antichar, antipersonnel, suppression — Pégase choisit l'armement selon la cible.
+Pégase est la réponse rapide aux situations qui dépassent la capacité de l'infanterie. Ses appareils d'attaque patrouillent les axes, escortent les convois de Griffon et répondent aux demandes d'appui feu aérien rapproché transmises par Hadès ou Spartan. Antichar, antipersonnel, suppression — Pégase choisit l'armement selon la cible.

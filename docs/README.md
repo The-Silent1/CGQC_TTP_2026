@@ -34,7 +34,7 @@ layout:
 {% hint style="info" %}
 
 
-### AU REPOS, SOLDAT!
+### Au repos, Soldat!
 
 Bienvenue chez Coop Gaming Québec! Nous sommes contents de t'accueillir dans notre communauté. Que tu sois vétéran du milsim ou nouveau venu, notre objectif est de t'offrir une expérience immersive et enrichissante à travers des missions coopératives.
 
@@ -46,13 +46,13 @@ On se voit sur le terrain!
 
 {% columns %}
 {% column width="33.33333333333333%" %}
-#### ENRÔLE-TOI
+#### Enrôle-toi
 
 <a href="https://discord.gg/DY3MDghPQ7" class="button primary">Discord</a> <a href="https://www.youtube.com/@cgqc-coopgamingquebec" class="button secondary">YouTube</a>
 {% endcolumn %}
 
 {% column width="66.66666666666667%" %}
-#### AUTRES LIENS
+#### Autres liens
 
 [Milsim Units](https://milsimunits.com/unit/cgqc)
 
@@ -66,29 +66,29 @@ On se voit sur le terrain!
 La section suivante s'adresse principalement aux nouveaux membres. Si tu es déjà familiarisé avec ces informations, passe directement aux sections qui correspondent à ton rang ou qui t'intéressent.
 {% endhint %}
 
-## QUELQUES INFORMATIONS SUR NOTRE GROUPE
+## Quelques informations sur notre groupe
 
-### TYPES DE MISSIONS
+### Types de missions
 
 Les missions officielles sont des opérations COOP PvE présentées et encadrées par un GameMaster/Zeus. Le focus est principalement sur le squad d'infanterie, mais on intègre aussi des éléments variés allant du sniper/spotter aux blindés et aux hélicoptères. Les objectifs, les équipements disponibles et le thème des missions varient beaucoup. Notre setting standard est celui d'une PMC moderne, mais on dispose aussi de modpacks pour le Vietnam, la Seconde Guerre mondiale, etc.&#x20;
 
-### HORAIRE
+### Horaire
 
 Les missions officielles ont lieu tous les <mark style="color:$primary;">**mercredis de 19h à 22h.**</mark>
 
-### SERVEUR
+### Serveur
 
 Nous avons nos propres serveurs dédiés, hébergés sur une connexion internet haute vitesse.
 
-### COMMUNICATION VOCALE
+### Communication vocale
 
 Un micro est <mark style="color:$primary;">**obligatoire**</mark>. La communication vocale est un prérequis pour participer aux missions.
 
-### MODS
+### Mods
 
 On utilise des modpacks très spécifiques : une combinaison de mods du Workshop Steam et de nos propres mods personnalisés, qui incluent des textures et des équipements, mais aussi des fonctionnalités uniques à notre groupe.
 
-### ROLEPLAY
+### Roleplay
 
 On pratique ce qu'on appelle le light roleplay / semi-RP : pas besoin d'inventer un personnage ou de jouer un accent — mais on s'attend à ce que chacun se comporte selon sa fonction. Tu es soldat? Tu agis en soldat. Tu es chef d'équipe? Tu diriges. C'est moins une question de performance que d'attitude : rester dans son rôle, respecter la chaîne de commandement, et contribuer à l'immersion collective. Une fois sur le terrain c'est la chaîne de commande imposée par les rôles qui prime et non les rangs des différents membres. Un officier qui joue un rôle de simple soldat va donc suivre les ordres d'un sous-officier, par exemple.&#x20;
 
