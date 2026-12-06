@@ -54,7 +54,7 @@ Tous les rôles sont des soldats d'abord! Pour la majorité de la mission tes re
 {% tab title="Subalternes" %}
 ### Soldat - Sdt.
 
-**Béret :** jaune
+<div align="left"><figure><img src="../.gitbook/assets/beret-jaune.svg" alt="Béret jaune" width="96"><figcaption></figcaption></figure></div>
 
 Le rôle initial d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es prêt à participer aux missions officielles. Ton focus est sur les bases de l'infanterie, ton rôle dans le fireteam et d'apprendre à connaître tes coéquipiers.
 
@@ -63,7 +63,8 @@ Le rôle initial d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es p
 
 ### Caporal - Cpl.
 
-**Béret :** noir\
+<div align="left"><figure><img src="../.gitbook/assets/beret-noir.svg" alt="Béret noir" width="96"><figcaption></figcaption></figure></div>
+
 **Requis :** \~2 mois / 8 missions + décision des officiers.
 
 Indique une compréhension solide de l'infanterie de base et une bonne intégration dans le groupe. Le soldat devient un membre fiable sur qui l'équipe peut commencer à compter.
@@ -73,7 +74,7 @@ Indique une compréhension solide de l'infanterie de base et une bonne intégrat
 
 ### Caporal-Chef - CplC.
 
-**Béret :** vert
+<div align="left"><figure><img src="../.gitbook/assets/beret-vert.svg" alt="Béret vert" width="96"><figcaption></figcaption></figure></div>
 
 Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste et commence à développer des réflexes de leadership naturel.
 
@@ -86,7 +87,7 @@ Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste e
 {% endtab %}
 
 {% tab title="Sous-officiers" %}
-**Béret :** gris
+<div align="left"><figure><img src="../.gitbook/assets/beret-gris.svg" alt="Béret gris" width="96"><figcaption></figcaption></figure></div>
 
 ### Sergent - Sgt.
 
@@ -113,7 +114,7 @@ Occupe généralement les rôles de leadership. Exige une bonne connaissance de 
 {% endtab %}
 
 {% tab title="Officiers" %}
-**Béret :** bleu
+<div align="left"><figure><img src="../.gitbook/assets/beret-bleu.svg" alt="Béret bleu" width="96"><figcaption></figcaption></figure></div>
 
 {% hint style="info" %}
 Les rangs d'officier indiquent surtout qu'un joueur s'implique en dehors des missions dans l'organisation et la production de ce qui nous permet de jouer tous les mercredis. Il est possible de passer officier sans avoir fait systématiquement tous les rangs précédents, mais ça implique un joueur démontrant des capacités globales plus que satisfaisantes. Vois ça comme un Sergent minimum avec un « rang administratif » en plus — inclut les admins, modérateurs, zeus, moddeurs, etc.
@@ -133,7 +134,7 @@ Modérateur, instructeur et/ou Zeus en chef. Responsable du bon fonctionnement d
 {% endtab %}
 
 {% tab title="État-major" %}
-**Béret :** rouge
+<div align="left"><figure><img src="../.gitbook/assets/beret-rouge.svg" alt="Béret rouge" width="96"><figcaption></figcaption></figure></div>
 
 ### Major - Maj.
 
