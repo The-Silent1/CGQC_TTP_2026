@@ -52,11 +52,17 @@ Tous les rôles sont des soldats d'abord! Pour la majorité de la mission tes re
 
 {% tabs %}
 {% tab title="Subalternes" %}
+### Cadet - Cdt.
+
+Le statut initial de toute nouvelle recrue : un pré-membre, pas encore membre du groupe. Pas de béret. Tu lis le chapitre Cadet, tu pratiques sur le serveur Training et tu passes ta Q-MB. Il faut atteindre le rang de Soldat pour participer aux missions officielles.
+
+* **Skills :** Connexion au serveur, keybinds, communications de base, premiers soins
+
 ### Soldat - Sdt.
 
 <div align="left"><figure><img src="../.gitbook/assets/beret-jaune.svg" alt="Béret jaune" width="96"><figcaption></figcaption></figure></div>
 
-Le rôle initial d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es prêt à participer aux missions officielles. Ton focus est sur les bases de l'infanterie, ton rôle dans le fireteam et d'apprendre à connaître tes coéquipiers.
+Le premier rang d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es prêt à participer aux missions officielles. Ton focus est sur les bases de l'infanterie, ton rôle dans le fireteam et d'apprendre à connaître tes coéquipiers.
 
 * **Rôles typiques :** Rifleman, LAT
 * **Skills :** Skills individuels et travail en binôme, lance-roquettes jetables

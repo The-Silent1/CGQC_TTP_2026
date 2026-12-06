@@ -46,7 +46,7 @@ Les critères pour devenir Soldat sont sur la page [Promotion: Soldat](promotion
 
 Lis les pages dans l'ordre :
 
-1. [Reforger et Info Serveur](reforger-et-info-serveur.md)
+1. [Reforger et info serveur](reforger-et-info-serveur.md)
 2. [Keybinds](keybinds.md)
 3. [Spécificités CGQC](specificites-cgqc.md)
 4. [Arsenal et Loadouts](arsenal-et-loadouts.md)

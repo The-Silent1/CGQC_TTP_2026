@@ -4,6 +4,9 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [Rangs](informations-generales/rangs.md) : Cadet ajouté (statut initial, Soldat requis pour les missions).
+* [Reforger et info serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md) : mot de passe retiré (sur Discord), sections Ton rang et Ton nom de famille, exemples de noms, lien vers les exercices.
+* [Optionnel - Profil Custom](pp1-linfanterie/cadet/optionel-profil-custom.md) : création du raccourci vers le jeu expliquée, pourquoi un profil séparé, noms de dossiers.
 * [Qualification Militaire de Base · Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) : nom complet partout (pages, sommaire, [Progression](informations-generales/progression.md), diagrammes).
 * [Cadet](pp1-linfanterie/cadet/README.md) : texte revu, ordre de lecture du chapitre, diagramme de progression Cadet → Soldat. Les critères passent à [Promotion: Soldat](pp1-linfanterie/cadet/promotion-soldat.md).
 * [Certifications](pp1-linfanterie/cadet/certifications/README.md) (Cadet) : nouvelles pages [Médical I · C-MED-1](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](pp1-linfanterie/cadet/certifications/c-com-1-communication-i/README.md), avec leurs exercices. La [Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) liste toutes ses exigences (critères et certifications) et renvoie à ces pages.
