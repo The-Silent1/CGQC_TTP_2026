@@ -58,7 +58,6 @@ Le rôle initial d'une recrue qui rejoint le groupe. Tu as reçu ton QMB et es p
 
 * **Rôles typiques :** Rifleman, LAT
 * **Skills :** Skills individuels et travail en binome, lance-roquettes jetables
-* **Unlock :** Tout les items électroniques et médicaux, armes 5.56mm
 
 ***
 
@@ -70,7 +69,6 @@ Indique une compréhension solide de l'infanterie de base et une bonne intégrat
 
 * **Rôles typiques :** Rifleman, Grenadier, LAT, MAT, Gunner, Driver
 * **Skills :** Communications, CQB, Véhicules et Convois, LandNav
-* **Unlock :** Variantes de pistolets, DMR, MG et 7.62mm, variantes de 5.56, variantes de casques
 
 ***
 
@@ -80,7 +78,6 @@ Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste e
 
 * **Rôles typiques :** Combat LifeSaver, Combat Engineer, Sharpshooter, HAT
 * **Skills :** Capacités spécifiques aux spécialités, leadership de base
-* **Unlock :** Toolbox, déminage et explosifs, items médicaux avancés, outils de sniping
 
 {% hint style="info" %}
 À partir du Cpl., les promotions dépendent de vous : maîtrise des principes documentés, implication sur le terrain, training in-game et hors-game, et évaluation des officiers. Vous pouvez poser des questions sur la progression, mais quêter des rangs est inutile.
@@ -96,7 +93,6 @@ Les rôles associés au Sgt. impliquent souvent une autonomie importante. Ce gra
 
 * **Rôles typiques :** Squad Medic, Squad Engineer, 2iC MG, Recon, Tankiste
 * **Skills :** Radios longue-portée, médical avancé, déminage, junior leadership, small-team tactics, sniping, véhicules blindés, opération de drone
-* **Unlock :** Radiobags, jammers/détecteurs de drone, drones portables, désignateurs laser, meilleures NVG, sniper rifles, mortiers
 
 ***
 
@@ -106,7 +102,6 @@ Occupe généralement les rôles de leadership. Exige une bonne connaissance de 
 
 * **Rôles typiques :** TL, Pilote, XO
 * **Skills :** Leadership, stratégie, pilotage
-* **Unlock :** Tout le reste
 
 ***
 
