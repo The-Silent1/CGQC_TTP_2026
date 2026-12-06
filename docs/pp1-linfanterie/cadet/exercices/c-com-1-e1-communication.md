@@ -9,7 +9,7 @@ tags:
   - cadet
 ---
 
-# Q-MB-E3 - Communication
+# Communication · C-COM-1-E1
 
 ## **Lieu**
 
@@ -18,7 +18,7 @@ tags:
 ## **Format**
 
 * Binôme
-* Nécessite nécessairement un interlocuteur
+* Nécessite un interlocuteur
 
 ## **Requis**
 
@@ -58,7 +58,7 @@ Le joueur décide lui-même quel canal utiliser selon le contexte simulé. L'ins
 * Savoir ouvrir le menu radio et changer de canal
 * Transmettre un message bref et clair
 * Choisir le bon canal selon la situation
-*   Savoir couper le vive-voix en cas de hotmic et le réactiver
+* Savoir couper le vive-voix en cas de hotmic et le réactiver
 
 
 

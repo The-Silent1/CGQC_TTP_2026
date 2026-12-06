@@ -3,7 +3,7 @@ description: Recommandé surtout si tu joues aussi en dehors du groupe
 icon: '0'
 ---
 
-# Optionel - Profil Custom
+# Optionnel - Profil Custom
 
 Pour éviter les problèmes de conflits de keybinds, je te suggère fortement de suivre la procédure suivante qui va te permettre de sortir ton profil de ton dossier documents. Ça permet aussi d'installer les mods sur un disque de ton choix au lieu de directement dans le dossier documents de ton C:
 
@@ -15,13 +15,13 @@ Il va falloir copier ton profil existant ailleurs si tu ne veux pas perdre tes k
 
 Tu vas trouver ton profil dans :
 
-<mark style="color:$primary;">**`%user%\Documents\My Games\ArmaReforger\`**</mark>
+<mark style="color:$primary;">**`C:\Users\TonNom\Documents\My Games\ArmaReforger\`**</mark>
 
 Trouve un endroit où tu as un peu d'espace disque car ça va contenir les mods aussi. Crée un dossier CGQC à cet endroit. Idéalement un disque secondaire, autre que ton C:.
 
 Coupe (Ctrl+X) les trois dossiers qui se trouvent dans ton dossier Reforger (addons/logs/profile) et déplace-les dans le nouveau dossier CGQC. Prends note de l'endroit où tu as mis ton dossier CGQC.
 
-Assure-toi d'avoir bougé Addons/Logs/Profile et que ton dossier <mark style="color:$primary;">**`%user%\Documents\My Games\ArmaReforger\`**</mark> est donc vide.
+Assure-toi d'avoir bougé Addons/Logs/Profile et que ton dossier <mark style="color:$primary;">**`C:\Users\TonNom\Documents\My Games\ArmaReforger\`**</mark> est donc vide.
 
 Dans mon cas j'ai déplacé le tout dans un dossier "CGQC" directement sur mon D:.
 
@@ -39,13 +39,13 @@ Donc mon path : <mark style="color:$primary;">**`D:\CGQC\`**</mark> — le tien 
 
 {% columns %}
 {% column width="50%" %}
-## **Ajouter le lien à ton raccourcis**
+## **Ajouter le lien à ton raccourci**
 
 Fais une copie de ton raccourci pour Reforger et renomme-le "CGQC Reforger". C'est avec ça que tu vas partir le jeu pour joindre notre serveur. Utilise le raccourci normal ou directement Steam si tu vas jouer sur un autre serveur.
 
 Fais un right-click sur le raccourci CGQC et ajoute la ligne suivante à la fin de la section Target :
 
-<mark style="color:$primary;">**`-profile "X:\\ton\\path\\"`**</mark>
+<mark style="color:$primary;">**`-profile "X:\ton\path"`**</mark>
 
 Donc dans mon exemple, j'ajoute :
 
@@ -62,8 +62,6 @@ That's it. Tant que tu démarres le jeu avec le bon raccourci tu vas avoir ton s
 ***
 
 <figure><img src="../../.gitbook/assets/image (9).png" alt=""><figcaption></figcaption></figure>
-
-\--
 {% endcolumn %}
 {% endcolumns %}
 

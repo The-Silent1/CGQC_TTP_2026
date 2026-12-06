@@ -22,49 +22,51 @@ La communication est primordiale pour permettre à notre unité d'agir de maniè
 * **Radio Courte-Portée (SR- 343)**
 * **Radio Longue-Portée (LR- 152/117/Rack)**
 
-Dans votre cas vous allez fort probablement commencer par utiliser le Vive-voix et la radio courte-portée.
+Dans ton cas, tu vas fort probablement commencer par utiliser le vive-voix et la radio courte-portée.
 
 ***
 
 ## Vive-Voix
 
-La communication vocale est toujours active et directionnelle, avec une portée limitée. Vous pouvez confirmer si votre communication est active si l’icone de haut parleur jaune est actif, avec un petit cadenas pour indiquer qu’il est toujours on.
+La communication vocale est toujours active et directionnelle, avec une portée limitée. Tu peux confirmer que ta communication est active si l’icône de haut-parleur jaune est affichée, avec un petit cadenas pour indiquer qu’elle est toujours on.
 
-Il est quand même possible de stopper la transmission automatique en appuyant sur T. L’icone va disparaître. Très utile lors des briefing, ou si quelq’un vous signale que vous avez un problème de “hotmic”. Les options de sensibilité du microphone sont malheureusement très limitées, c’est donc la façon que nous avons pour gérer ça. Vous pouvez ensuite parler en appuyant sur T, remettre en mode actif en appuyant 2x sur T.
+Il est quand même possible de stopper la transmission automatique en appuyant sur T. L’icône va disparaître. Très utile lors des briefings, ou si quelqu'un te signale que tu as un problème de “hotmic”. Les options de sensibilité du microphone sont malheureusement très limitées, c’est donc la façon que nous avons pour gérer ça. Tu peux ensuite parler en appuyant sur T, et remettre en mode actif en appuyant 2x sur T.
 
-Par défaut la communication va se réactiver quand vous allez sortir de l’arsenal, respawn etc.
+Par défaut la communication va se réactiver quand tu vas sortir de l’arsenal, respawn, etc.
 
 ### **Quand utiliser ? Quoi dire ?**
 
-Utilisez la voix pour parler avec les soldats à proximité immédiate. Assurez-vous de communiquer principalement ce qui est pertinent pour votre environnement direct.
+Utilise la voix pour parler avec les soldats à proximité immédiate. Assure-toi de communiquer principalement ce qui est pertinent pour ton environnement direct.
 
 **Exemples:**
 
-* **Signaler un contact :**_"Contact, Nord-Ouest. Véhicule derrière la maison jaune !"_
-* **Avant de lancer une grenade :**_"Frag out !"_
-* **Si vous recevez une grenade :**_"Grenade !"_
-* **Coordonner les mouvements :**_"On y va !", "Attendez ici !"_
-* **Avant d'entrer ou de sortir d'un bâtiment :**_"Je sors !", "Je rentre dans le bâtiment jaune !"_
+* **Signaler un contact :** _"Contact, Nord-Ouest. Véhicule derrière la maison jaune !"_
+* **Avant de lancer une grenade :** _"Frag out !"_
+* **Si tu reçois une grenade :** _"Grenade !"_
+* **Coordonner les mouvements :** _"On y va !", "Attendez ici !"_
+* **Avant d'entrer ou de sortir d'un bâtiment :** _"Je sors !", "Je rentre dans le bâtiment jaune !"_
 
 ### **Détails**
 
-Il n'est pas interdit de discuter lors des moments moins intenses, mais veillez à minimiser ces échanges lorsque vous êtes en position de combat. **Réduisez le volume de votre voix** si vous discutez de sujets non-urgents avec votre binome (ex. votre weekend) afin de ne pas déranger les leaders, qui peuvent recevoir des communications critiques via la radio longue portée.
+Il n'est pas interdit de discuter lors des moments moins intenses, mais veille à minimiser ces échanges lorsque tu es en position de combat. **Réduis le volume de ta voix** si tu discutes de sujets non urgents avec ton binôme (ex. ton weekend) afin de ne pas déranger les leaders, qui peuvent recevoir des communications critiques via la radio longue portée.
 
 ## **Radio Courte-Portée - 343**
 
-Souvent aussi appellée **Short Range, SR** ou juste **343** en référence au modèle de la radio elle-même.
+Souvent aussi appelée **Short Range, SR** ou juste **343** en référence au modèle de la radio elle-même.
 
 {% columns %}
 {% column %}
-La 343 est utilisée pour la communication claire au sein de votre section immédiate. C’est la que vous allez généralement recevoir les ordres de votre TeamLeader et c’est aussi la que vous allez généralement confirmer la réception des ordres. Un seul channel courte-portée pour les communication intra-fireteam. La fréquence exacte va varier selon votre équipe et devrait se régler automatiquement.
+La 343 est utilisée pour la communication claire au sein de ta section immédiate. C’est là que tu vas généralement recevoir les ordres de ton Team Leader et c’est aussi là que tu vas généralement confirmer la réception des ordres. Un seul channel courte-portée pour les communications intra-fireteam. La fréquence exacte va varier selon ton équipe et devrait se régler automatiquement.
 
-Gardez en tête que vous pouvez changer de fréquence en cas d’urgence pour communiquer avec une autre équipe que la vôtre.
+Pour transmettre sur la 343, maintiens <mark style="color:$primary;">**Capslock**</mark> (PTT-1).
+
+Garde en tête que tu peux changer de fréquence en cas d’urgence pour communiquer avec une autre équipe que la tienne.
 {% endcolumn %}
 
 {% column %}
 <figure><img src="../../.gitbook/assets/image (19).png" alt=""><figcaption></figcaption></figure>
 
-**Poid**: 1 kg
+**Poids**: 1 kg
 
 **Ch.1**- Portée: 600m&#x20;
 
@@ -76,8 +78,8 @@ Gardez en tête que vous pouvez changer de fréquence en cas d’urgence pour co
 
 {% columns %}
 {% column width="58.333333333333336%" %}
-G pour ouvrir le menu radio. \
-Ensutie mouse-over sur un channel pour le sélectionner.
+G pour ouvrir le menu radio.\
+Ensuite mouse-over sur un channel pour le sélectionner.
 
 | Keybind | Effet                           |
 | ------- | ------------------------------- |
@@ -95,24 +97,18 @@ Ensutie mouse-over sur un channel pour le sélectionner.
 
 ### **Quand utiliser ? Quoi dire ?**
 
-Votre leader assignera un canal radio en début de mission en fonction de votre Fireteam. La 343 permet de s'assurer que tous les membres entendent bien les ordres peut importe la distance ou le bruit ambiant. Il est crucial de **confirmer ou de communiquer votre situation** lorsque vous êtes interpellé, ou si vous voyez un danger imminent qui pourrait affecter votre section. Toutes les communications qu’on pourrait qualifier de “critique” devraient se retrouver sur la radio afin d’être certain que tout le monde l’entend clairement.
+Ton leader assignera un canal radio en début de mission en fonction de ton fireteam. La 343 permet de s'assurer que tous les membres entendent bien les ordres peu importe la distance ou le bruit ambiant. Il est crucial de **confirmer ou de communiquer ta situation** lorsque tu es interpellé, ou si tu vois un danger imminent qui pourrait affecter ta section. Toutes les communications qu’on pourrait qualifier de “critiques” devraient se retrouver sur la radio afin d’être certain que tout le monde les entend clairement.
 
 **Exemples:**
 
 * _"J'ai un contact à 50 mètres derrière les rochers, Nord-Est !"_
 * _"Ma position est claire, prêt à avancer."_
-* “Beaulieu, copy!”
+* _"Beaulieu, copy!"_
 
 ### **Détails**
 
-Les communications sur la 343 sont un compromis. Limitez les communications via radio à l'essentiel et évitez les discussions hors-sujets. Gardez en tête que votre leader gère plusieurs radios à la fois et doit trier de nombreuses informations provenant de différentes sources qui lui arrivent dans les oreilles toutes en même temps.
+Les communications sur la 343 sont un compromis. Limite les communications radio à l'essentiel et évite les discussions hors sujet. Garde en tête que ton leader gère plusieurs radios à la fois et doit trier de nombreuses informations provenant de différentes sources qui lui arrivent dans les oreilles en même temps.
 
-Avant de parler sur la radio, demandez-vous si l'information est **pertinente pour toute la section** ou uniquement pour vous et votre binome.
+Avant de parler sur la radio, demande-toi si l'information est **pertinente pour toute la section** ou uniquement pour toi et ton binôme.
 
-Gardez en tête que vous pouvez **changer la fréquence** de votre radio si jamais vous avez besoin de communiquer avec une autre section en cas d’urgence.
-
-## Plus d’information?
-
-Consultez WIP link
-
-***
+Garde en tête que tu peux **changer la fréquence** de ta radio si jamais tu as besoin de communiquer avec une autre section en cas d’urgence.

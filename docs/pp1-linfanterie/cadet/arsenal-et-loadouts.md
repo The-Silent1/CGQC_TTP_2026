@@ -7,7 +7,7 @@ icon: '4'
 ## Équipement Réglementaire
 
 Voici une checklist rapide des outils essentiels.\
-À moisn d'avis contraire de ton supérieur, tu devrais toujours avoir ces objets sur toi.&#x20;
+À moins d'avis contraire de ton supérieur, tu devrais toujours avoir ces objets sur toi.&#x20;
 
 ### Admin
 
@@ -17,12 +17,13 @@ Voici une checklist rapide des outils essentiels.\
 * Radio
 * Beret
 
-### Medical&#x20;
+### Médical&#x20;
 
-Un IFAK. Ça contient tout ça, mais si il n'y en a pas:&#x20;
+Un IFAK. Ça contient tout ça, mais s'il n'y en a pas:&#x20;
 
 * 5 bandages
 * 2 tourniquets
+* Chest seals
 
 ### Combat
 
@@ -34,7 +35,7 @@ Un IFAK. Ça contient tout ça, mais si il n'y en a pas:&#x20;
 
 
 
-## Poid maximal: 40kg
+## Poids maximal: 40kg
 
-À moins d'avoir des équipements spécialisés. Le poid va ralentir grandement tes mouvement quand tu dépasses ce point.&#x20;
+À moins d'avoir des équipements spécialisés. Le poids va ralentir grandement tes mouvements quand tu dépasses ce point.&#x20;
 

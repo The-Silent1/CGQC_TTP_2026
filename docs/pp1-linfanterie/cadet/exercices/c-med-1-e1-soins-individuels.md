@@ -10,11 +10,11 @@ tags:
   - cadet
 ---
 
-# Q-MB-E1 - Soins Individuels
+# Soins individuels · C-MED-1-E1
 
 ## **Format**
 
-* Solo/Binome
+* Solo/Binôme
 
 ## **Lieu**
 
@@ -22,7 +22,7 @@ tags:
 
 ## **Requis**
 
-* 2e joueur pour blesser volontairement le joueur en formation
+* Un instructeur pour blesser volontairement le joueur en formation, ou l'outil de simulation de blessures de la map de training pour pratiquer seul
 * IFAK de base dans le loadout du joueur — tourniquets, bandages, chest seals
 
 ## **Déroulement**

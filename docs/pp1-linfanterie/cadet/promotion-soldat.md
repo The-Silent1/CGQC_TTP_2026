@@ -32,23 +32,23 @@ layout:
 
 ## Critères
 
-* Avoir passé avec succès le Q-MB
+* Avoir réussi la Q-MB
 
-Si tu as fait le QMB avec l’assistance d’un instructeur il va s’occuper de te promouvoir de Cadet→Soldat. Si tu as fait le QMB par toi-même communique avec un instructeur pour qu’il vérifie quelques trucs avec toi et procède à la promotion.
+L’instructeur qui valide ta Q-MB s’occupe de ta promotion Cadet → Soldat. Si tu as fait le parcours par toi-même, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord pour passer la qualification.
 
 ## Good job Viper!
 
 Tu as désormais acquis les compétences de base pour rejoindre les missions officielles en tant que Soldat. Cela te donne principalement accès au rôle de Rifleman, mais il est possible que tu sois appelé à jouer un autre rôle selon les besoins de la mission.
 
-Tu peux te renommer in-game en suivant le format standard: “Std. TonNom” si ce n’est pas déja fait.
+Tu peux te renommer in-game en suivant le format standard: “Sdt. TonNom” si ce n’est pas déjà fait.
 
 {% hint style="info" %}
 ## La suite?
 
 C’est le moment de faire la lecture du prochain chapitre <mark style="color:$primary;">**dès maintenant.**</mark>
 
-Le prochain chapitre vous expliquera les base de ce qu’on attend de vous comme soldat dans un fireteam pendant une de nos missions. Ça couvre un peu plus large que le QMB qui se concentrait vraiment sur le minimum.
+Le prochain chapitre t’explique les bases de ce qu’on attend de toi comme soldat dans un fireteam pendant une de nos missions. Ça couvre un peu plus large que la Q-MB, qui se concentrait vraiment sur le minimum.
 
-C’est très important de prendre le temps de bien lire et absorber la théorie. Des formations pratiques seront présentées de façon récurrentes mais aussi sur demande. Si vous avez des questions n’hésitez pas à écrire à un instructeur.
+C’est très important de prendre le temps de bien lire et absorber la théorie. Des formations pratiques seront présentées de façon récurrente, mais aussi sur demande. Si tu as des questions, n’hésite pas à écrire à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
 {% endhint %}
 

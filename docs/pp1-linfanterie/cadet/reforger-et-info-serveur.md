@@ -4,26 +4,21 @@ icon: '1'
 
 # Reforger et Info Serveur
 
-## First thing first: Installe le jeu 🎯
-
-Ça commence facile! Installe le jeu, idéalement sur un solid-state drive (SSD) avec minimum 100go d'espace libre.
-
-***
-
 ## Info Serveur
 
 Super simple de ce côté-là. Il suffit de rechercher "CGQC" dans le server browser de Reforger. Tu y trouveras généralement plusieurs serveurs :
 
 * **Main** - Serveur pour les missions du mercredi
 * **Casual** - Serveur pour les sessions plus ludiques, généralement disponible en tout temps. L'occasion parfaite de s'amuser un peu entre amis et d'acquérir rapidement de l'expérience de combat. Ça implique généralement un scénario PvE qui ne nécessite pas la présence d'un GameMaster. Tu peux te connecter et jouer. Simple comme ça.
+* **Training** - Map de training, toujours disponible : arsenaux, champs de tir, outil pour spawner des victimes, véhicules, mortiers. C'est là que tu pratiques les exercices.
 
 ### <mark style="color:$primary;">**Password: 879**</mark>
 
-Les serveurs sont verrouillés par un mot de passe très simple pour éviter d'être envahis par des bots et autres. Il va arriver que le password va être différent pour plusieurs raisons mais celui-ci est le standard.
+Les serveurs sont verrouillés par un mot de passe très simple pour éviter d'être envahis par des bots et autres. Il peut arriver que le password soit différent pour plusieurs raisons, mais celui-ci est le standard.
 
 ***
 
-## Ton nom dans le jeux
+## Ton nom dans le jeu
 
 Une fois connecté tu vas constater que ton nom de joueur correspond à ton username Steam.&#x20;
 
@@ -56,10 +51,10 @@ On te recommande donc fortement d'utiliser ton vrai nom.
 
 ### Change ton nom in-game
 
-Dans le chat tu vas taper les fonctions et informations suivantes :
+Dans le chat, tape :
 
 ```
-setname TonRang.TonNomDeFamille
+setname TonRang. TonNomDeFamille
 ```
 
 ### Nom sur Discord
