@@ -10,7 +10,7 @@
   * [Époques](informations-generales/epoques.md)
 * [PP1 - L'Infanterie](pp1-linfanterie/README.md)
   * [Cadet](pp1-linfanterie/cadet/README.md)
-    * [Optionel - Profil Custom](pp1-linfanterie/cadet/optionel-profil-custom.md)
+    * [Optionnel - Profil Custom](pp1-linfanterie/cadet/optionel-profil-custom.md)
     * [Reforger et Info Serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md)
     * [Keybinds](pp1-linfanterie/cadet/keybinds.md)
     * [Spécificités CGQC](pp1-linfanterie/cadet/specificites-cgqc.md)
