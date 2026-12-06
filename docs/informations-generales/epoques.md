@@ -4,6 +4,8 @@ Le CGQC opère à travers plusieurs époques historiques, chacune représentant 
 
 Ce document présente les époques supportées par nos modpacks, les conflits et théâtres d'opérations qui les définissent, ainsi que les grandes lignes de l'équipement attendu pour chacune.
 
+<figure><img src="../.gitbook/assets/epoques-ligne-du-temps.svg" alt="Ligne du temps des époques du CGQC"><figcaption></figcaption></figure>
+
 ***
 
 ## Vietnam/Corée | 1950-1975
