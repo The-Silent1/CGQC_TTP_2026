@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [PP1 · L'infanterie](pp1-linfanterie/README.md) : texte revu, diagramme de progression de la PP1.
 * [Rôles](informations-generales/roles.md) : tableau récapitulatif, rôles regroupés par élément comme la Composition, entrées Cerbère, Achille et Kronos, Centaure décrit comme char, rôles des ingénieurs clarifiés, Squad Leader, coquilles.
 * [Progression](informations-generales/progression.md) et [Exercices](instructeurs/exercices/README.md) (instructeurs) : les exercices servent à pratiquer; l'évaluation se fait à la certification. Certifications et exemple de qualification reformulés.
 * [Progression](informations-generales/progression.md) : explication des certifications (prérequis, expiration de 6 mois), cycle de progression revu.

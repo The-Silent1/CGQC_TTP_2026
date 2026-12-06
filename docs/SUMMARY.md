@@ -8,7 +8,7 @@
   * [Progression](informations-generales/progression.md)
   * [Divisions Spéciales](informations-generales/divisions-speciales.md)
   * [Époques](informations-generales/epoques.md)
-* [PP1 - L'Infanterie](pp1-linfanterie/README.md)
+* [PP1 · L'infanterie](pp1-linfanterie/README.md)
   * [Cadet](pp1-linfanterie/cadet/README.md)
     * [Optionnel - Profil Custom](pp1-linfanterie/cadet/optionel-profil-custom.md)
     * [Reforger et Info Serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md)
