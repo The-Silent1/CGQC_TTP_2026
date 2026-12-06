@@ -2,12 +2,12 @@
 icon: '4'
 ---
 
-# Arsenal et Loadouts
+# Arsenal et loadouts
 
-## Équipement Réglementaire
+## Équipement réglementaire
 
-Voici une checklist rapide des outils essentiels.\
-À moins d'avis contraire de ton supérieur, tu devrais toujours avoir ces objets sur toi.&#x20;
+Voici le loadout de base, ce que tout le monde porte en tout temps, comme un EDC.\
+À moins d'avis contraire de ton supérieur, tu devrais toujours avoir ces objets sur toi.
 
 ### Admin
 
@@ -17,25 +17,26 @@ Voici une checklist rapide des outils essentiels.\
 * Radio
 * Beret
 
-### Médical&#x20;
+### Médical
 
-Un IFAK. Ça contient tout ça, mais s'il n'y en a pas:&#x20;
+Un IFAK. Il contient :
 
-* 5 bandages
 * 2 tourniquets
-* Chest seals
+* 5 field dressings
+* 2 ammonium carbonate
+* 2 chest seals
+* 2 splints
+
+S'il n'y a pas d'IFAK, prends ces objets séparément.
 
 ### Combat
 
-* 2x mags handgun
-* 6x mags main gun
-* 2 grenades
-* 2 smoke grenades (de couleur idéalement)
+* 2 mags handgun
+* 6 mags main gun
+* 2 grenades à fragmentation
+* 2 smoke grenades, de couleur selon le plan de signaux
 * Entrenching Tool
 
+## Poids
 
-
-## Poids maximal: 40kg
-
-À moins d'avoir des équipements spécialisés. Le poids va ralentir grandement tes mouvements quand tu dépasses ce point.&#x20;
-
+Vise 30-35 kg et ne dépasse jamais 40 kg, à moins d'avoir des équipements spécialisés. Au-delà, le poids ralentit grandement tes mouvements. Les effets sont détaillés dans [Spécificités CGQC](specificites-cgqc.md#stamina-et-poids).

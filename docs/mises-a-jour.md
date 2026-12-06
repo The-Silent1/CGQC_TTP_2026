@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [Arsenal et loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md) : contenu complet de l'IFAK, smokes selon le plan de signaux, poids visé 30-35 kg (maximum 40 kg).
 * [Spécificités CGQC](pp1-linfanterie/cadet/specificites-cgqc.md) : bruit selon la charge, tableau de poids reformulé, lien vers le contenu de l'IFAK.
 * [Keybinds](pp1-linfanterie/cadet/keybinds.md) : ton neutre, keybinds obligatoires liés à la Q-MB, momentané ou toggle en encadré, slots d'armes expliqués (lanceur en deuxième arme principale).
 * [Rangs](informations-generales/rangs.md) : Cadet ajouté (statut initial, Soldat requis pour les missions).

@@ -14,7 +14,7 @@
     * [Reforger et info serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md)
     * [Keybinds](pp1-linfanterie/cadet/keybinds.md)
     * [Spécificités CGQC](pp1-linfanterie/cadet/specificites-cgqc.md)
-    * [Arsenal et Loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md)
+    * [Arsenal et loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md)
     * [Comms I - Direct et Radio de base](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md)
     * [Med-I - Les premiers soins](pp1-linfanterie/cadet/med-i-les-premiers-soins.md)
     * [Exercices](pp1-linfanterie/cadet/exercices/README.md)

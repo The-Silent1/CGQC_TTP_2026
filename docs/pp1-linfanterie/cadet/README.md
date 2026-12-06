@@ -49,7 +49,7 @@ Lis les pages dans l'ordre :
 1. [Reforger et info serveur](reforger-et-info-serveur.md)
 2. [Keybinds](keybinds.md)
 3. [Spécificités CGQC](specificites-cgqc.md)
-4. [Arsenal et Loadouts](arsenal-et-loadouts.md)
+4. [Arsenal et loadouts](arsenal-et-loadouts.md)
 5. [Comms I - Direct et Radio de base](comms-i-direct-et-radio-de-base.md)
 6. [Med-I - Les premiers soins](med-i-les-premiers-soins.md)
 7. [Exercices](exercices/README.md)
