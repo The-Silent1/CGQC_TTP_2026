@@ -8,7 +8,7 @@ La communication est primordiale pour permettre à notre unité d'agir de maniè
 
 ## Une communication efficace doit être
 
-<figure><img src="../../.gitbook/assets/communication-efficace.svg" alt="Une communication efficace est brève, claire et pertinente. Brève : le maximum d'informations avec un minimum de mots; libère les ondes rapidement et réduit les risques de confusion. Claire : précise et facile à comprendre; tout le monde réagit vite et correctement, sans demander de répéter. Pertinente : seulement ce qui sert à ceux qui t'entendent; ce qui concerne seulement toi et ton binôme reste hors de la radio."><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/communication-efficace.svg" alt="Brève : il est crucial de transmettre le maximum d'informations avec un minimum de mots. Cela permet de libérer les ondes rapidement et de réduire les risques de confusion. Claire : les informations doivent être précises et faciles à comprendre. Un message clair permet à tous de réagir rapidement et correctement à la situation sans avoir à demander une répétition ou l'ajout de détails. Pertinente : dis seulement ce qui sert à ceux qui t'entendent. Une information utile pour toi et ton binôme n'a pas sa place sur la radio de toute la section."><figcaption></figcaption></figure>
 
 ## Canaux de communication
 
