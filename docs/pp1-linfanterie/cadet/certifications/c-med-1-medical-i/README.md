@@ -11,7 +11,7 @@ tags:
 
 ## Matière
 
-[Med-I - Les premiers soins](../../med-i-les-premiers-soins.md)
+[Med I - Les premiers soins](../../med-i-les-premiers-soins.md)
 
 ## Exercices
 

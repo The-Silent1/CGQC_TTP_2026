@@ -5,7 +5,7 @@ hidden: true
 
 # Med-II - Soins et Évacuation
 
-[Med-I](../cadet/med-i-les-premiers-soins.md) t'a appris à te soigner et à stabiliser un blessé. Med-II ajoute le **jugement** : quand se soigner, comment demander un medic, et comment déplacer un blessé sous le feu.
+[Med I](../cadet/med-i-les-premiers-soins.md) t'a appris à te soigner et à stabiliser un blessé. Med-II ajoute le **jugement** : quand se soigner, comment demander un medic, et comment déplacer un blessé sous le feu.
 
 ## Gérer tes propres blessures
 
@@ -113,5 +113,5 @@ Pour déplacer un blessé **plus loin et plus vite**, d'une position sûre vers 
 
 ## Plus d'information
 
-* [Med-I - Les premiers soins](../cadet/med-i-les-premiers-soins.md)
+* [Med I - Les premiers soins](../cadet/med-i-les-premiers-soins.md)
 * <https://anvil.acemod.org/components/carrying/>

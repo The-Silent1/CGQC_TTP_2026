@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [Med I - Les premiers soins](pp1-linfanterie/cadet/med-i-les-premiers-soins.md) : sections alignées sur la C-MED-1 (bases, communication, soins individuels, secours au blessé), usage de chaque item de l'IFAK, nouveau visuel MARCH, diagramme des scénarios refait, CPR clarifié, lien vers la C-MED-1. Titre « Med I » partout.
 * [Comms I - Direct et Radio de base](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md) : brève, claire et pertinente en un visuel, touche T du vive-voix en tableau, fréquence de la 343 réglée selon le fireteam, menu radio clarifié, exemples alignés sur Comms II, lien vers la C-COM-1.
 * [Arsenal et loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md) : équipement réglementaire et poids en un seul visuel; béret correspondant à ton rang.
 * [Arsenal et loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md) : contenu complet de l'IFAK, smokes selon le plan de signaux, poids visé 30-35 kg (maximum 40 kg).

@@ -58,7 +58,7 @@ S'il est touché ou au sol, c'est ta job de le sortir de là. Il va faire la mê
 
 * Signale immédiatement son état sur la 343.
 * Si c'est trop corsé : fumigène, puis tire-le ou porte-le à couvert.
-* Donne-lui les premiers soins (voir [Med-I - Les premiers soins](../cadet/med-i-les-premiers-soins.md)) et appelle le medic si nécessaire.
+* Donne-lui les premiers soins (voir [Med I - Les premiers soins](../cadet/med-i-les-premiers-soins.md)) et appelle le medic si nécessaire.
   {% endstep %}
   {% endstepper %}
 
