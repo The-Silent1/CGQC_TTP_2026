@@ -8,5 +8,5 @@ La première période de perfectionnement constitue le fondement de tout le rest
 
 PP1 progresse du soldat individuel vers l'élément de groupe : on commence par s'assurer que chaque joueur est autonome et fonctionnel sur le terrain, avant d'introduire le travail en binôme, puis en équipe de feu. C'est ici qu'on établit les réflexes de base — communications, mouvements, discipline de feu, navigation — qui sont le langage commun de tous les membres du CGQC.
 
-La complétion de PP1 marque la transition du statut de **Cadet** à celui de **Caporal**, et ouvre la porte aux formations spécialisées de PP2.
+PP1 couvre les rangs de **Cadet** à **Caporal**. Sa complétion mène au rang de **Caporal-Chef** et ouvre la porte aux formations spécialisées de PP2.
 
