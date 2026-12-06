@@ -5,7 +5,7 @@ icon: '0'
 
 # Optionnel - Profil Custom
 
-Pour éviter les problèmes de conflits de keybinds, je te suggère fortement de suivre la procédure suivante qui va te permettre de sortir ton profil de ton dossier documents. Ça permet aussi d'installer les mods sur un disque de ton choix au lieu de directement dans le dossier documents de ton C:
+Pour éviter les problèmes de conflits de keybinds, je te suggère fortement de suivre la procédure suivante qui va te permettre de sortir ton profil de ton dossier documents. Un profil séparé garde tes keybinds et tes mods CGQC sans toucher à ceux que tu utilises sur les autres serveurs. Ça permet aussi d'installer les mods sur un disque de ton choix au lieu de directement dans le dossier documents de ton C:
 
 {% columns %}
 {% column width="58.333333333333336%" %}
@@ -19,9 +19,9 @@ Tu vas trouver ton profil dans :
 
 Trouve un endroit où tu as un peu d'espace disque car ça va contenir les mods aussi. Crée un dossier CGQC à cet endroit. Idéalement un disque secondaire, autre que ton C:.
 
-Coupe (Ctrl+X) les trois dossiers qui se trouvent dans ton dossier Reforger (addons/logs/profile) et déplace-les dans le nouveau dossier CGQC. Prends note de l'endroit où tu as mis ton dossier CGQC.
+Coupe (Ctrl+X) les trois dossiers qui se trouvent dans ton dossier Reforger (`addons`, `logs`, `profile`) et déplace-les dans le nouveau dossier CGQC. Prends note de l'endroit où tu as mis ton dossier CGQC.
 
-Assure-toi d'avoir bougé Addons/Logs/Profile et que ton dossier <mark style="color:$primary;">**`C:\Users\TonNom\Documents\My Games\ArmaReforger\`**</mark> est donc vide.
+Assure-toi d'avoir bougé `addons`, `logs` et `profile` et que ton dossier <mark style="color:$primary;">**`C:\Users\TonNom\Documents\My Games\ArmaReforger\`**</mark> est donc vide.
 
 Dans mon cas j'ai déplacé le tout dans un dossier "CGQC" directement sur mon D:.
 
@@ -39,9 +39,9 @@ Donc mon path : <mark style="color:$primary;">**`D:\CGQC\`**</mark> — le tien 
 
 {% columns %}
 {% column width="50%" %}
-## **Ajouter le lien à ton raccourci**
+## Ajouter le lien à ton raccourci
 
-Fais une copie de ton raccourci pour Reforger et renomme-le "CGQC Reforger". C'est avec ça que tu vas partir le jeu pour joindre notre serveur. Utilise le raccourci normal ou directement Steam si tu vas jouer sur un autre serveur.
+Le raccourci que Steam met sur ton bureau ne permet pas d'ajouter d'option, il faut donc en créer un vers le jeu lui-même. Dans Steam, fais un right-click sur Arma Reforger › Gérer › Parcourir les fichiers locaux, puis right-click sur `ArmaReforgerSteam.exe` › Créer un raccourci. Mets ce raccourci sur ton bureau et renomme-le "CGQC Reforger". C'est avec ça que tu vas partir le jeu pour joindre notre serveur. Utilise le raccourci normal ou directement Steam si tu vas jouer sur un autre serveur.
 
 Fais un right-click sur le raccourci CGQC et ajoute la ligne suivante à la fin de la section Target :
 
@@ -65,7 +65,7 @@ That's it. Tant que tu démarres le jeu avec le bon raccourci tu vas avoir ton s
 {% endcolumn %}
 {% endcolumns %}
 
-## **Tester et Confirmer que ça fonctionne**
+## Tester et confirmer que ça fonctionne
 
 * Démarre Reforger avec le nouveau raccourci. Tu devrais avoir tes mods et tes contrôles. Ton setup CGQC est fonctionnel.
 * Démarre Reforger directement de Steam, ou avec un raccourci "normal" → Tu devrais avoir un popup comme si c'était la première fois que tu démarres le jeu. C'est ton profil "normal" que tu peux utiliser pour jouer ailleurs. Assure-toi d'ajuster tes settings car c'est littéralement comme si tu venais d'installer le jeu.
