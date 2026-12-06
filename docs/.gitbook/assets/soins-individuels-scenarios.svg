@@ -1,0 +1,86 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1010" height="508" viewBox="0 0 1010 508" role="img" aria-label="Soins individuels : trois scénarios selon l'intensité du contact">
+  <style>
+    .lbl { font: 700 13px 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif; letter-spacing: .04em; }
+    .ttl { font: 700 16px 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif; fill: #f2f4f7; letter-spacing: .02em; }
+    .stp { font: 700 14px 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif; fill: #f2f4f7; letter-spacing: .02em; }
+    .num { font: 700 12px 'Roboto Condensed', 'Arial Narrow', Arial, sans-serif; fill: #f2f4f7; }
+    .txt { font: 400 13px Roboto, Arial, sans-serif; fill: #9aa3ad; }
+    .card { fill: #23272d; stroke: #3a4048; stroke-width: 1; }
+    .box { fill: #2f343b; }
+    .arw { stroke: #6b747e; stroke-width: 2; }
+    .arh { fill: #6b747e; }
+  </style>
+  <rect width="1010" height="508" fill="#14181d"/>
+
+  <!-- Scénario 1 -->
+  <rect x="24" y="24" width="310" height="84" fill="#23272d"/>
+  <rect x="24" y="24" width="310" height="4" fill="#ef6a5f"/>
+  <text x="40" y="52" class="lbl" fill="#ef6a5f">SCÉNARIO 1</text>
+  <text x="40" y="74" class="ttl">CONTACT DIRECT</text>
+  <text x="40" y="94" class="ttl">ET LÉTAL</text>
+
+  <rect x="24.5" y="124.5" width="309" height="103" class="card"/>
+  <rect x="36" y="138" width="28" height="28" class="box"/>
+  <text x="50" y="157" class="num" text-anchor="middle">01</text>
+  <text x="76" y="157" class="stp">CONTINUE DE TE BATTRE</text>
+  <text x="76" y="184" class="txt">Ignore la douleur, tu gères ça après.</text>
+  <text x="76" y="204" class="txt">Gagne le combat d'abord.</text>
+
+  <!-- Scénario 2 -->
+  <rect x="350" y="24" width="310" height="84" fill="#23272d"/>
+  <rect x="350" y="24" width="310" height="4" fill="#e2a63b"/>
+  <text x="366" y="52" class="lbl" fill="#e2a63b">SCÉNARIO 2</text>
+  <text x="366" y="74" class="ttl">CONTACT DIRECT, QUELQUES</text>
+  <text x="366" y="94" class="ttl">SECONDES DE COUVERTURE</text>
+
+  <rect x="350.5" y="124.5" width="309" height="103" class="card"/>
+  <rect x="362" y="138" width="28" height="28" class="box"/>
+  <text x="376" y="157" class="num" text-anchor="middle">01</text>
+  <text x="402" y="157" class="stp">TOURNIQUET SUR LE MEMBRE</text>
+  <text x="402" y="184" class="txt">Stoppe le saignement, 10 s max.</text>
+  <text x="402" y="204" class="txt">Tête ou torse : bandage direct.</text>
+
+  <line x1="376" y1="228" x2="376" y2="244" class="arw"/>
+  <polygon points="371,243 381,243 376,250" class="arh"/>
+
+  <rect x="350.5" y="252.5" width="309" height="103" class="card"/>
+  <rect x="362" y="266" width="28" height="28" class="box"/>
+  <text x="376" y="285" class="num" text-anchor="middle">02</text>
+  <text x="402" y="285" class="stp">RETOURNE AU COMBAT</text>
+  <text x="402" y="312" class="txt">Le tourniquet tient. Bandage dès</text>
+  <text x="402" y="332" class="txt">que possible. Appelle un medic.</text>
+
+  <!-- Scénario 3 -->
+  <rect x="676" y="24" width="310" height="84" fill="#23272d"/>
+  <rect x="676" y="24" width="310" height="4" fill="#4cb07a"/>
+  <text x="692" y="52" class="lbl" fill="#4cb07a">SCÉNARIO 3</text>
+  <text x="692" y="74" class="ttl">CONTACT INDIRECT,</text>
+  <text x="692" y="94" class="ttl">UNE MINUTE OU DEUX</text>
+
+  <rect x="676.5" y="124.5" width="309" height="103" class="card"/>
+  <rect x="688" y="138" width="28" height="28" class="box"/>
+  <text x="702" y="157" class="num" text-anchor="middle">01</text>
+  <text x="728" y="157" class="stp">TOURNIQUET SUR LE MEMBRE</text>
+  <text x="728" y="184" class="txt">Si pas déjà fait.</text>
+  <text x="728" y="204" class="txt">Tête ou torse : bandage direct.</text>
+
+  <line x1="702" y1="228" x2="702" y2="244" class="arw"/>
+  <polygon points="697,243 707,243 702,250" class="arh"/>
+
+  <rect x="676.5" y="252.5" width="309" height="103" class="card"/>
+  <rect x="688" y="266" width="28" height="28" class="box"/>
+  <text x="702" y="285" class="num" text-anchor="middle">02</text>
+  <text x="728" y="285" class="stp">BANDAGE PERMANENT</text>
+  <text x="728" y="312" class="txt">Remplace le tourniquet par un</text>
+  <text x="728" y="332" class="txt">bandage, puis retire-le.</text>
+
+  <line x1="702" y1="356" x2="702" y2="372" class="arw"/>
+  <polygon points="697,371 707,371 702,378" class="arh"/>
+
+  <rect x="676.5" y="380.5" width="309" height="103" class="card"/>
+  <rect x="688" y="394" width="28" height="28" class="box"/>
+  <text x="702" y="413" class="num" text-anchor="middle">03</text>
+  <text x="728" y="413" class="stp">CHECK INJURY</text>
+  <text x="728" y="440" class="txt">Confirme l'arrêt du saignement.</text>
+  <text x="728" y="460" class="txt">Pas de « bleeding » : bon signe.</text>
+</svg>
