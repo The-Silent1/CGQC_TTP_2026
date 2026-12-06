@@ -1,0 +1,20 @@
+# Mises à jour
+
+Les changements récents au TTP, du plus récent au plus ancien.
+
+## 261206
+
+* [Arsenal et Loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md) : chest seals ajoutés à l'IFAK.
+* [Spécificités CGQC](pp1-linfanterie/cadet/specificites-cgqc.md) : tableau de poids complété (sweet spot, 35-40 kg).
+* [Reforger et Info Serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md) : serveur Training ajouté, setname avec espace, section installation retirée.
+* [Comms I - Direct et Radio de base](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md) : transmission 343 sur Capslock.
+* [Med-I - Les premiers soins](pp1-linfanterie/cadet/med-i-les-premiers-soins.md) : diagramme des soins individuels, retrait des tourniquets, CPR précisé.
+* [Militaire de base · Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) : critères revus. Les exercices deviennent [C-MED-1-E1](pp1-linfanterie/cadet/exercices/c-med-1-e1-soins-individuels.md), [C-MED-1-E2](pp1-linfanterie/cadet/exercices/c-med-1-e2-secours-au-blesse.md) et [C-COM-1-E1](pp1-linfanterie/cadet/exercices/c-com-1-e1-communication.md).
+* [Optionnel - Profil Custom](pp1-linfanterie/cadet/optionel-profil-custom.md) : chemins de profil et de raccourci corrigés.
+* [Rangs](informations-generales/rangs.md) : retrait des unlocks d'items (Arma 3).
+* [PP1 - L'Infanterie](pp1-linfanterie/README.md) : couvre Cadet à Caporal, mène à Caporal-Chef.
+* [Keybinds](pp1-linfanterie/cadet/keybinds.md), [Exercices](pp1-linfanterie/cadet/exercices/README.md), [Qualifications](pp1-linfanterie/cadet/qualifications/README.md) : corrections de texte.
+
+## 261203
+
+* [Composition](informations-generales/composition.md) : l'indicatif du JTAC est Hadès.

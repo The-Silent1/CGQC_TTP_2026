@@ -1,6 +1,7 @@
 # Table of contents
 
 * [Tactiques, Techniques et Procédures](README.md)
+* [Mises à jour](mises-a-jour.md)
 * [Informations Générales](informations-generales/README.md)
   * [Composition](informations-generales/composition.md)
   * [Rôles](informations-generales/roles.md)
