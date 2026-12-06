@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* [Spécificités CGQC](pp1-linfanterie/cadet/specificites-cgqc.md) : bruit selon la charge, tableau de poids reformulé, lien vers le contenu de l'IFAK.
 * [Keybinds](pp1-linfanterie/cadet/keybinds.md) : ton neutre, keybinds obligatoires liés à la Q-MB, momentané ou toggle en encadré, slots d'armes expliqués (lanceur en deuxième arme principale).
 * [Rangs](informations-generales/rangs.md) : Cadet ajouté (statut initial, Soldat requis pour les missions).
 * [Reforger et info serveur](pp1-linfanterie/cadet/reforger-et-info-serveur.md) : mot de passe retiré (sur Discord), sections Ton rang et Ton nom de famille, exemples de noms, lien vers les exercices.
