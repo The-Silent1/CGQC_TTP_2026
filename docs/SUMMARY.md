@@ -1,7 +1,6 @@
 # Table of contents
 
 * [Tactiques, Techniques et Procédures](README.md)
-* [Mises à jour](mises-a-jour.md)
 * [Informations Générales](informations-generales/README.md)
   * [Composition](informations-generales/composition.md)
   * [Rôles](informations-generales/roles.md)
@@ -134,3 +133,4 @@
   * [Commandement](references/commandement.md)
   * [Divers](references/divers.md)
   * [PACE et Confirmations](references/pace-et-confirmations.md)
+* [Mises à jour](mises-a-jour.md)
