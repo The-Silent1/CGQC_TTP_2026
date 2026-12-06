@@ -16,7 +16,7 @@ La progression repose sur quatre niveaux. Chacun est fait du précédent.
 | ------------- | ------------------------------------------------------------------- | ------------------------------ |
 | Exercice      | Une tâche précise, pour pratiquer ou se préparer.                   | Soins individuels · C-MED-1-E1 |
 | Certification | Une compétence, évaluée par un instructeur. Elle regroupe un ou plusieurs exercices. | Médical I · C-MED-1 |
-| Qualification | Des certifications et des critères. Elle débloque un rang.          | Militaire de base · Q-MB       |
+| Qualification | Des certifications et des critères. Elle débloque un rang.          | Qualification Militaire de Base · Q-MB       |
 | Rang          | Le résultat de la qualification.                                    | Soldat                         |
 
 ### Exercices
@@ -28,7 +28,7 @@ Un exercice est une tâche précise, que tu pratiques avec un instructeur ou seu
 Une certification atteste que tu maîtrises une compétence : premiers soins, radio, CQB, navigation, etc. Tu l'obtiens en réussissant son évaluation devant un instructeur : réussie ou échouée. L'évaluation porte sur ce que ses exercices t'ont préparé à faire.
 
 * **La plupart sont ouvertes à tous.** Tu peux obtenir une certification à n'importe quel moment, et elle reste acquise même si tu n'as pas encore la qualification qui la contient.
-* **Certaines sont requises pour une qualification.** Médical I et Communication I, par exemple, font partie de la qualification Militaire de base.
+* **Certaines sont requises pour une qualification.** Médical I et Communication I, par exemple, font partie de la Qualification Militaire de Base.
 * **Certaines ont des niveaux.** Plusieurs compétences se suivent en niveaux : Médical I, II, III et IV, Communication I, II et III, Navigation terrestre I à III. Le seul prérequis d'une certification est alors le niveau précédent de la même compétence.
 
 {% hint style="warning" %}
@@ -41,7 +41,7 @@ Les certifications médicales, Plongeur de combat et Parachute expirent après 6
 Une qualification regroupe les certifications et les critères nécessaires pour passer au rang suivant. Les critères sont ce qui ne s'évalue pas en certification : l'âge, le setup, l'ancienneté, la décision des officiers.
 
 {% hint style="info" %}
-**Exemple : Militaire de base · Q-MB**
+**Exemple : Qualification Militaire de Base · Q-MB**
 
 * Médical I · C-MED-1 (2 exercices)
 * Communication I · C-COM-1 (1 exercice)
