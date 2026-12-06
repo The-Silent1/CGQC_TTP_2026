@@ -10,11 +10,11 @@ tags:
   - cadet
 ---
 
-# Q-MB-E2 - Secours au Blessé
+# Secours au blessé · C-MED-1-E2
 
 ## **Format**
 
-* Solo/Binome
+* Solo/Binôme
 
 ## **Lieu**
 

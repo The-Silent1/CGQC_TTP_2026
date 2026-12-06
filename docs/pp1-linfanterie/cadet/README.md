@@ -32,19 +32,24 @@ tags:
 
 # Cadet
 
-## Bievenue chez CGQC
+## Bienvenue chez CGQC
 
-À ce stade, tu es nouveau dans le groupe. Cette première étape servira surtout à confirmer la bonne fonctionalité du jeux et des divers outils qui te seront nécessaire pour rejoindre une mission.&#x20;
+À ce stade, tu es nouveau dans le groupe. Cette première étape servira surtout à confirmer le bon fonctionnement du jeu et des divers outils qui te seront nécessaires pour rejoindre une mission.&#x20;
 
 Ton seul objectif en tant que Cadet est de lire ce chapitre et de compléter la <mark style="color:$primary;">**Qualification Militaire de Base (Q-MB)**</mark> — une courte session individuelle avec un instructeur. Pas d'examen, pas de pression : c'est simplement pour s'assurer que ton jeu roule bien, que tu sais te connecter et communiquer, et que tu as les bases pour suivre une opération. Comme ça tu seras en mesure de rejoindre nos missions du mercredi sans avoir besoin d'aide le soir-même.
 
 ## Seul ou avec Instructeur
 
-Tu devrais être en mesure de procéder tout seul pour la majorité de cette section, mais n’hésite pas à demander l’aide d’un Instructeur sur Discord si tu as des questions sur quoi que ce soit. La qualification (QMB) sera en présence d'un instructeur.
+Tu peux faire le parcours de cette section de deux façons :
 
-## Partage ton écran sur discord
+* **Avec un instructeur** — il te fait faire les exercices, puis enchaîne avec la qualification.
+* **Seul** — tu lis le chapitre et pratiques les exercices par toi-même, puis tu te présentes seulement pour la qualification. Idéal si tu maîtrises déjà les bases.
 
-Si tu fais le QMB avec l’assistance d’un instructeur, l'idéal c'est de partager ton écran dans un des channels vocal du Discord. Tu peux utiliser un des channels libres comme Game #1 ou #2
+Dans les deux cas, la qualification (Q-MB) se fait en présence d'un instructeur, qui la valide. N’hésite pas à écrire à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord si tu as des questions sur quoi que ce soit.
+
+## Partage ton écran sur Discord
+
+Pendant une session avec un instructeur, l'idéal c'est de partager ton écran dans un des channels vocaux du Discord. Tu peux utiliser un des channels libres comme Game #1 ou #2.
 
 {% columns %}
 {% column %}
@@ -60,12 +65,12 @@ Si tu fais le QMB avec l’assistance d’un instructeur, l'idéal c'est de part
 **Objectifs à atteindre avant de progresser vers Soldat**
 
 * Avoir 16 ans ou plus
-* Être capable de te connecter et de communiquer en jeu — vive-voix et 343
-* Avoir configuré tes keybinds obligatoires
-* Être capable de te soigner et de stabiliser un blessé
-* Te sentir à l'aise avec les spécificités de notre setup
+* Avoir un setup fonctionnel : te connecter au serveur, keybinds obligatoires configurés
+* Porter le nom **Cdt. NomDeFamille** en jeu et sur Discord
+* **Médical I · C-MED-1** — soins individuels et secours au blessé
+* **Communication I · C-COM-1** — vive-voix et 343
 {% endhint %}
 
 {% hint style="info" %}
-Pour Progresser une fois que tu as lu la section des Cadets: Communique avec un instructeur sur le groupe. Quelqun va te prendre en charge et s’occuper de t’orienter pour la suite.
+Pour progresser une fois que tu as lu la section des Cadets : écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord. Quelqu'un va te prendre en charge et s’occuper de t’orienter pour la suite.
 {% endhint %}
