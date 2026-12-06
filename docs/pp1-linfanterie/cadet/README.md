@@ -34,22 +34,43 @@ tags:
 
 ## Bienvenue chez CGQC
 
-À ce stade, tu es nouveau dans le groupe. Cette première étape servira surtout à confirmer le bon fonctionnement du jeu et des divers outils qui te seront nécessaires pour rejoindre une mission.&#x20;
+À ce stade, tu es nouveau dans le groupe. Cette première étape sert surtout à confirmer que ton jeu et les outils dont tu as besoin pour rejoindre une mission fonctionnent bien.
 
-Ton seul objectif en tant que Cadet est de lire ce chapitre et de compléter la <mark style="color:$primary;">**Qualification Militaire de Base (Q-MB)**</mark> — une courte session individuelle avec un instructeur. Pas d'examen, pas de pression : c'est simplement pour s'assurer que ton jeu roule bien, que tu sais te connecter et communiquer, et que tu as les bases pour suivre une opération. Comme ça tu seras en mesure de rejoindre nos missions du mercredi sans avoir besoin d'aide le soir-même.
+Ton objectif en tant que Cadet : lire ce chapitre et obtenir la <mark style="color:$primary;">**Qualification Militaire de Base (Q-MB)**</mark>. Elle se termine par une courte évaluation avec un instructeur. C'est facile et sans piège : on vérifie surtout que ton jeu roule bien, que tu sais te connecter et communiquer, et que tu as les bases pour suivre une opération. Comme ça, tu pourras rejoindre nos missions du mercredi sans avoir besoin d'aide le soir même.
 
-## Seul ou avec Instructeur
+<figure><img src="../../.gitbook/assets/progression-cadet.svg" alt="Progression de Cadet à Soldat : critères, Q-MB, certifications C-MED-1 et C-COM-1"><figcaption></figcaption></figure>
 
-Tu peux faire le parcours de cette section de deux façons :
+Les critères pour devenir Soldat sont sur la page [Promotion: Soldat](promotion-soldat.md).
 
-* **Avec un instructeur** — il te fait faire les exercices, puis enchaîne avec la qualification.
-* **Seul** — tu lis le chapitre et pratiques les exercices par toi-même, puis tu te présentes seulement pour la qualification. Idéal si tu maîtrises déjà les bases.
+## Ce chapitre
 
-Dans les deux cas, la qualification (Q-MB) se fait en présence d'un instructeur, qui la valide. N’hésite pas à écrire à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord si tu as des questions sur quoi que ce soit.
+Lis les pages dans l'ordre :
 
-## Partage ton écran sur Discord
+1. [Reforger et Info Serveur](reforger-et-info-serveur.md)
+2. [Keybinds](keybinds.md)
+3. [Spécificités CGQC](specificites-cgqc.md)
+4. [Arsenal et Loadouts](arsenal-et-loadouts.md)
+5. [Comms I - Direct et Radio de base](comms-i-direct-et-radio-de-base.md)
+6. [Med-I - Les premiers soins](med-i-les-premiers-soins.md)
+7. [Exercices](exercices/README.md)
+8. [Certifications](certifications/README.md) : [Médical I · C-MED-1](certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](certifications/c-com-1-communication-i/README.md), avec leurs exercices
+9. [Qualification Militaire de Base · Q-MB](qualifications/q-mb-qualification-militaire-de-base.md)
+10. [Promotion: Soldat](promotion-soldat.md)
 
-Pendant une session avec un instructeur, l'idéal c'est de partager ton écran dans un des channels vocaux du Discord. Tu peux utiliser un des channels libres comme Game #1 ou #2.
+La page [Optionnel - Profil Custom](optionel-profil-custom.md) n'est pas obligatoire.
+
+## Seul ou avec un instructeur
+
+Les exercices servent à pratiquer; l'évaluation se fait à la certification. Tu peux te préparer de deux façons :
+
+* **Avec un instructeur** : il te fait pratiquer les exercices, puis enchaîne avec l'évaluation.
+* **Seul** : tu lis le chapitre et pratiques les exercices par toi-même, puis tu te présentes seulement pour l'évaluation. Idéal si tu maîtrises déjà les bases.
+
+Dans les deux cas, l'évaluation des certifications Médical I (C-MED-1) et Communication I (C-COM-1) se fait avec un instructeur, qui valide ensuite ta Q-MB.
+
+### Partage ton écran sur Discord
+
+Pendant une session avec un instructeur, l'idéal c'est de partager ton écran dans un des channels vocaux du Discord, par exemple Game #1 ou #2.
 
 {% columns %}
 {% column %}
@@ -61,16 +82,6 @@ Pendant une session avec un instructeur, l'idéal c'est de partager ton écran d
 {% endcolumn %}
 {% endcolumns %}
 
-{% hint style="warning" %}
-**Objectifs à atteindre avant de progresser vers Soldat**
-
-* Avoir 16 ans ou plus
-* Avoir un setup fonctionnel : te connecter au serveur, keybinds obligatoires configurés
-* Porter le nom **Cdt. NomDeFamille** en jeu et sur Discord
-* **Médical I · C-MED-1** — soins individuels et secours au blessé
-* **Communication I · C-COM-1** — vive-voix et 343
-{% endhint %}
-
 {% hint style="info" %}
-Pour progresser une fois que tu as lu la section des Cadets : écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord. Quelqu'un va te prendre en charge et s’occuper de t’orienter pour la suite.
+Pour une session avec un instructeur, pour ton évaluation ou pour toute question : écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord. Quelqu'un va te prendre en charge et t'orienter pour la suite.
 {% endhint %}
