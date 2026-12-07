@@ -50,6 +50,12 @@ Un nouveau joueur qui a passé sa Q-MB devrait faire la lecture du chapitre Sold
 
 Tous les rôles sont des soldats d'abord! Pour la majorité de la mission tes responsabilités sont les mêmes, tout ce qui change c'est les outils spécifiques qui viennent avec le rôle et qui vont servir à régler des problèmes particuliers.
 
+<figure><img src="../.gitbook/assets/insignes.svg" alt="Les insignes de grade du CGQC, du Colonel au Cadet, et celui du Vétéran"><figcaption></figcaption></figure>
+
+{% hint style="info" %}
+Les rôles débloqués s'additionnent : chaque rang garde les rôles des rangs précédents et en ajoute de nouveaux.
+{% endhint %}
+
 {% tabs %}
 {% tab title="Subalternes" %}
 ### Cadet - Cdt.
@@ -64,7 +70,7 @@ Le statut initial de toute nouvelle recrue : un pré-membre, pas encore membre d
 
 Le premier rang d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es prêt à participer aux missions officielles. Ton focus est sur les bases de l'infanterie, ton rôle dans le fireteam et d'apprendre à connaître tes coéquipiers.
 
-* **Rôles typiques :** Rifleman, LAT
+* **Rôles débloqués :** Rifleman, Rifleman LAT
 * **Skills :** Skills individuels et travail en binôme, lance-roquettes jetables
 
 ### Caporal - Cpl.
@@ -75,7 +81,7 @@ Le premier rang d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es pr
 
 Indique une compréhension solide de l'infanterie de base et une bonne intégration dans le groupe. Le soldat devient un membre fiable sur qui l'équipe peut commencer à compter.
 
-* **Rôles typiques :** Rifleman, Grenadier, AT, Combat Engineer, Combat Lifesaver, Gunner, Driver
+* **Rôles débloqués :** Grenadier, Anti-Tank MAT/HAT, Combat Engineer, Combat Lifesaver, Gunner et Driver (véhicules)
 * **Skills :** Communications, CQB, Véhicules et Convois, LandNav
 
 ### Caporal-Chef - CplC.
@@ -84,8 +90,8 @@ Indique une compréhension solide de l'infanterie de base et une bonne intégrat
 
 Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste et commence à développer des réflexes de leadership naturel.
 
-* **Rôles typiques :** Combat LifeSaver, Combat Engineer, Sharpshooter, HAT
-* **Skills :** Capacités spécifiques aux spécialités, leadership de base
+* **Rôles débloqués :** Light/Heavy Machine Gunner, Marksman, Squad Engineer, Squad Medic
+* **Skills :** Capacités spécifiques aux spécialités, médical avancé, déminage, leadership de base
 
 {% hint style="info" %}
 À partir du Cpl., les promotions dépendent de toi : maîtrise des principes documentés, implication sur le terrain, training in-game et hors-game, et évaluation des officiers. Tu peux poser des questions sur la progression, mais quêter des rangs est inutile.
@@ -99,24 +105,24 @@ Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste e
 
 Les rôles associés au Sgt. impliquent souvent une autonomie importante. Ce grade exige une attitude sérieuse même sans supervision directe, un leadership solide, et la maîtrise complète des systèmes liés au rôle.
 
-* **Rôles typiques :** Squad Medic, Squad Engineer, 2iC MG, Recon, Tankiste
-* **Skills :** Radios longue-portée, médical avancé, déminage, junior leadership, small-team tactics, sniping, véhicules blindés, opération de drone
+* **Rôles débloqués :** 2iC, Sniper, Spotter, Drone Operator, Équipage de char, Équipage IFV, Mortier
+* **Skills :** Radios longue-portée, junior leadership, small-team tactics, sniping, véhicules blindés, opération de drone
 
 ### Adjudant - Adju.
 
 Occupe généralement les rôles de leadership. Exige une bonne connaissance de presque tous les systèmes et de l'aspect tactique du combat d'infanterie. Responsable de combler les manques — demande beaucoup de versatilité.
 
-* **Rôles typiques :** TL, Pilote, XO
+* **Rôles débloqués :** Team Leader, JTAC, Pilote
 * **Skills :** Leadership, stratégie, pilotage
 
 ### Adjudant-Maître - AdjuM.
 
-* **Rôles typiques :** SL
+* **Rôles débloqués :** Squad Leader
 * **Skills :** Leadership, stratégie
 
 ### Adjudant-Chef - AdjuC.
 
-* **Rôles typiques :** Instructeur
+* **Rôles débloqués :** Instructeur
 {% endtab %}
 
 {% tab title="Officiers" %}
@@ -130,13 +136,19 @@ Les rangs d'officier indiquent surtout qu'un joueur s'implique en dehors des mis
 
 Modérateurs et Zeus junior. Responsables de plusieurs missions et/ou du bon fonctionnement du Discord.
 
+* **Rôles débloqués :** Zeus en apprentissage
+
 ### Lieutenant - Lt.
 
 Modérateurs et Zeus senior. Aident et dirigent autant les missions que le Discord.
 
+* **Rôles débloqués :** Zeus confirmé
+
 ### Capitaine - Capt.
 
 Modérateur, instructeur et/ou Zeus en chef. Responsable du bon fonctionnement de son département.
+
+* **Rôles débloqués :** Zeus en chef
 {% endtab %}
 
 {% tab title="État-major" %}
@@ -153,5 +165,11 @@ Admin #2
 ### Colonel - Col.
 
 Admin #1
+{% endtab %}
+
+{% tab title="Autre" %}
+### Vétéran - Vét.
+
+Un ancien joueur, aujourd'hui inactif, qui reste dans le groupe. Son insigne est la fleur de lys.
 {% endtab %}
 {% endtabs %}

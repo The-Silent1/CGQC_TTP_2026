@@ -5,6 +5,7 @@
   * [Composition](informations-generales/composition.md)
   * [Rôles](informations-generales/roles.md)
   * [Rangs](informations-generales/rangs.md)
+  * [Distinctions](informations-generales/distinctions.md)
   * [Progression](informations-generales/progression.md)
   * [Divisions Spéciales](informations-generales/divisions-speciales.md)
   * [Époques](informations-generales/epoques.md)
