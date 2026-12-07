@@ -12,31 +12,31 @@ tags:
 
 # Secours au blessé · C-MED-1-E2
 
-## **Format**
+## Lieu
 
-* Solo/Binôme
+* Map de training : Formation médicale
 
-## **Lieu**
+## Format
 
-* Map de training - Section "Medical Training"
+* Seul ou en binôme
 
-## **Requis**
+## Requis
 
-* IFAK, dispo dans la caisse médicale&#x20;
+* IFAK de base, aussi disponible dans la caisse médicale
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
 #### Expliquer les priorités MARCH et la position du blessé
 
-Couvrir la logique avant de pratiquer.
+Couvrir la logique avant de pratiquer (voir [Med I](../../med-i-les-premiers-soins.md)).
 {% endstep %}
 
 {% step %}
-#### Sécuriser avant d'approcher
+#### Sécuriser et aviser
 
-Spawn une victime. Le joueur doit évaluer la situation et sécuriser la zone avant d'approcher.
+Spawn une victime. Le joueur évalue la situation et sécurise la zone avant d'approcher, puis avise son TL sur la 343 : « Ici Beaulieu, Tremblay est au sol, je commence les soins. »
 {% endstep %}
 
 {% step %}
@@ -48,31 +48,25 @@ Identifier toutes les blessures et leur localisation avant de commencer les soin
 {% step %}
 #### Traiter dans l'ordre MARCH
 
-Hémorragies → voies respiratoires → respiration. Tourniquet, bandage, chest seal selon les blessures présentes.
+Hémorragie massive → voies aériennes → respiration → circulation. Tourniquet, bandage, chest seal selon les blessures présentes. Check pulse : si c'est 0, CPR.
 {% endstep %}
 
 {% step %}
 #### Positionner et appeler
 
-Placer le blessé en recovery position. Aviser le TL et appeler le medic.
+Placer le blessé en recovery position et appeler le medic.
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Sécuriser avant d'approcher
 * Utiliser Check Injury pour identifier les blessures
 * Appliquer tourniquet, bandage et chest seal selon les blessures présentes
+* Vérifier le pouls et faire un CPR au besoin
 * Gérer la position du blessé selon la situation
 * Savoir quand et comment appeler le medic
 
-
-
-{% hint style="info" %}
-**Notes générales**—  Les joueurs ont tendance à sauter directement sur le blessé sans sécuriser. Insister sur le fait qu'un deuxième blessé n'aide personne.
-{% endhint %}
-
 {% hint style="warning" %}
-**Note instructeur** — Varier les types de blessures — membre, torse avec PTX — pour couvrir tous les cas. Les joueurs ont tendance à sauter directement sur le blessé sans sécuriser. Insister sur le fait qu'un deuxième blessé n'aide personne.
+**Note instructeur :** les joueurs ont tendance à sauter directement sur le blessé sans sécuriser. Insister sur le fait qu'un deuxième blessé n'aide personne. Varier les types de blessures (membre, torse avec PTX, arrêt cardiaque) pour couvrir tous les cas.
 {% endhint %}
-

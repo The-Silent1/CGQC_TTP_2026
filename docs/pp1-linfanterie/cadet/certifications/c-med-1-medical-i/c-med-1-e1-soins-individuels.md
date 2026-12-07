@@ -12,48 +12,48 @@ tags:
 
 # Soins individuels · C-MED-1-E1
 
-## **Format**
+## Lieu
 
-* Solo/Binôme
+* Map de training : Formation médicale
 
-## **Lieu**
+## Format
 
-* Map de training - n'importe où
+* Seul ou en binôme
 
-## **Requis**
+## Requis
 
 * Un instructeur pour blesser volontairement le joueur en formation, ou l'outil de simulation de blessures de la map de training pour pratiquer seul
-* IFAK de base dans le loadout du joueur — tourniquets, bandages, chest seals
+* IFAK de base dans le loadout du joueur (contenu dans [Arsenal et loadouts](../../arsenal-et-loadouts.md))
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
 #### Expliquer les trois scénarios
 
-Présenter la logique de priorisation selon le niveau de menace avant de pratiquer.
+Présenter la logique de priorisation selon le niveau de menace avant de pratiquer (diagramme dans [Med I](../../med-i-les-premiers-soins.md)).
 {% endstep %}
 
 {% step %}
-#### Scénario 1 — Contact direct létal
+#### Scénario 1 : contact direct et létal
 
 Le joueur continue de combattre. Il ignore la blessure. Gagner le combat d'abord.
 {% endstep %}
 
 {% step %}
-#### Scénario 2 — Contact avec couverture
+#### Scénario 2 : contact direct, quelques secondes de couverture
 
-Le joueur pose un tourniquet rapidement et retourne au combat. Ctrl+H pour accéder au menu médical.
+Le joueur annonce « Je suis touché, j'me patch! » à son binôme. Ctrl+H, tourniquet sur le membre en 10 secondes maximum (tête ou torse : bandage direct), puis retour au combat. Il appelle un medic.
 {% endstep %}
 
 {% step %}
-#### Scénario 3 — Contact indirect
+#### Scénario 3 : contact indirect, une minute ou deux
 
-Patch complet : tourniquet, bandage, Check Injury. Confirmer l'arrêt du saignement.
+Le joueur annonce son état à son binôme. Tourniquet si pas déjà fait, bandage permanent, puis retirer le tourniquet. Check Injury pour confirmer l'arrêt du saignement.
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Comprendre que se soigner n'est pas toujours la priorité immédiate
 * Savoir poser un tourniquet rapidement
@@ -63,6 +63,5 @@ Patch complet : tourniquet, bandage, Check Injury. Confirmer l'arrêt du saignem
 * Communiquer son état à son binôme et son TL
 
 {% hint style="warning" %}
-**Note instructeur** — Les nouveaux joueurs ont tendance à vouloir se soigner immédiatement peu importe la situation. Insister sur le scénario 1 — parfois la bonne décision c'est de ne rien faire.
+**Note instructeur :** les nouveaux joueurs ont tendance à vouloir se soigner immédiatement peu importe la situation. Insister sur le scénario 1 : parfois la bonne décision, c'est de ne rien faire.
 {% endhint %}
-

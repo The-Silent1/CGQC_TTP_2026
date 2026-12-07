@@ -4,6 +4,8 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* Exercices de [Médical I · C-MED-1](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](pp1-linfanterie/cadet/certifications/c-com-1-communication-i/README.md) : lieu Formation médicale pour le médical, scénarios alignés sur Med I, MARCH complet avec circulation et CPR, notes instructeur fusionnées, présentation uniforme.
+
 * [Exercices](pp1-linfanterie/cadet/exercices/README.md) (Cadet) : zones de la map de training (Camp Lacorne), maps selon la période, tableau des exercices du Cadet (lieu, partenaire).
 * [Med I - Les premiers soins](pp1-linfanterie/cadet/med-i-les-premiers-soins.md) : sections alignées sur la C-MED-1 (bases, communication, soins individuels, secours au blessé), usage de chaque item de l'IFAK, nouveau visuel MARCH, diagramme des scénarios refait, CPR clarifié, lien vers la C-MED-1. Titre « Med I » partout.
 * [Comms I - Direct et Radio de base](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md) : brève, claire et pertinente en un visuel, touche T du vive-voix en tableau, fréquence de la 343 réglée selon le fireteam, menu radio clarifié, exemples alignés sur Comms II, lien vers la C-COM-1.
