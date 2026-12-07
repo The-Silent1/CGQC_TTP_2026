@@ -15,6 +15,7 @@ Les exercices du Soldat se font en binôme ou en fireteam, la plupart du temps p
 | [C-SI-1-E3 · Grenades et LAT](../certifications/c-si-1-soldat-individuel/c-si-1-e3-grenades-et-lat.md) | Zone d'explosifs, qualifications grenades et LAT à Fort Stewart | Binôme |
 | [C-SI-1-E4 · Parcours d'obstacles](../certifications/c-si-1-soldat-individuel/c-si-1-e4-parcours-d-obstacles.md) | Parcours d'obstacles de Fort Stewart | Seul |
 | [C-EF-1-E1 · Travail en binôme](../certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md) | Terrain ouvert avec couverts | Binôme (fireteam idéal), instructeur ou TL |
+| [C-EF-1-E2 · Drills de binôme](../certifications/c-ef-1-binome/c-ef-1-e2-drills-de-binome.md) | Terrain ouvert avec couverts | Binôme, instructeur requis |
 
 ## Pratique libre
 

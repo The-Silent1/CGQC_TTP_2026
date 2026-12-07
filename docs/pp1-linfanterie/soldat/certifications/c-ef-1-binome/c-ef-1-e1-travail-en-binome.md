@@ -1,6 +1,6 @@
 ---
 description: >-
-  Le joueur apprend à se déplacer, couvrir et communiquer avec son binôme.
+  Tu apprends à te déplacer, couvrir et communiquer avec ton binôme.
   L'accent est sur la coordination et la communication constante, pas sur la
   vitesse.
 tags:
@@ -12,14 +12,14 @@ tags:
 
 # E1 · Travail en binôme
 
+## Lieu
+
+* Map de training — terrain ouvert avec quelques couverts (murets, arbres, véhicules)
+
 ## Format
 
 * Binôme (minimum)
 * Idéalement un fireteam complet pour la portion sécurité de secteur
-
-## Lieu
-
-* Map de training — terrain ouvert avec quelques couverts (murets, arbres, véhicules)
 
 ## Requis
 
@@ -38,9 +38,9 @@ Rester ensemble, communiquer, couvrir, garder l'œil, sortir son buddy du troubl
 
 {% step %}
 
-#### Mouvement par bonds
+#### Mouvement en binôme
 
-Le binôme traverse le terrain par bonds : un bouge, l'autre couvre. Chaque bond est annoncé à voix haute : *« Je bouge! »* / *« Je te couvre! »*.
+Le binôme traverse le terrain, sans ennemi : un bouge, l'autre couvre. Chaque bond est annoncé : *« J'BOUGE! »*, puis *« SET! »* une fois en position. Le bounding sous le feu se pratique à l'[E2](c-ef-1-e2-drills-de-binome.md).
 {% endstep %}
 
 {% step %}
@@ -54,7 +54,7 @@ L'instructeur donne des ordres à la couleur, pas aux individus : *« Jaune, all
 
 #### Sécurité de secteur
 
-À chaque arrêt, le joueur se met en position et annonce son secteur : *« Ici Beaulieu, je couvre le nord. »* Avec un fireteam complet : vérifier que tous les secteurs sont couverts.
+À chaque arrêt, mets-toi en position et annonce ton secteur : *« Ici Beaulieu, je couvre le nord. »* Avec un fireteam complet : vérifier que tous les secteurs sont couverts.
 {% endstep %}
 
 {% step %}
