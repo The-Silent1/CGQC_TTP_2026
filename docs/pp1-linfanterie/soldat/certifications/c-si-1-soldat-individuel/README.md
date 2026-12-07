@@ -13,7 +13,7 @@ tags:
 
 * [Sécurité et couverture](../../securite-couverture-et-dissimulation.md)
 * [Tir de combat](../../tir-de-combat.md)
-* [Grenades et Lance-roquettes](../../grenades-et-lance-roquettes.md)
+* [Explosifs](../../grenades-et-lance-roquettes.md)
 
 ## Exercices
 

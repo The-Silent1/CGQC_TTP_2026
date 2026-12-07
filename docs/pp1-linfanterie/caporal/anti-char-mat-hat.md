@@ -11,7 +11,7 @@ Comme Caporal, tu as accès aux lanceurs antichar de **moyenne** et **haute** po
 
 | Catégorie | Nom     | Description                                                                                       |
 | --------- | ------- | ------------------------------------------------------------------------------------------------- |
-| **LAT**   | Light   | Lanceur de base, généralement jetable. L'arme antichar de base du Rifleman. Voir [Grenades et Lance-roquettes](../soldat/grenades-et-lance-roquettes.md). |
+| **LAT**   | Light   | Lanceur de base, généralement jetable. L'arme antichar de base du Rifleman. Voir [Explosifs](../soldat/grenades-et-lance-roquettes.md). |
 | **MAT**   | Medium  | Généralement réutilisable et non guidé. Vient parfois avec un télémètre et une optique graduée pour viser avec précision. |
 | **HAT**   | Heavy   | L'antichar ultime. Souvent avec un système de guidage intégré.                                     |
 
