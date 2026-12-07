@@ -5,7 +5,7 @@ tags:
   - caporal
 ---
 
-# Caporal
+# Caporal [WIP]
 
 ## Ton rôle dans l'équipe
 

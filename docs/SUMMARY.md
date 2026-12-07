@@ -55,7 +55,7 @@
     * [Qualifications](pp1-linfanterie/soldat/qualifications/README.md)
       * [Q-SDT · Qualification de Soldat](pp1-linfanterie/soldat/qualifications/q-sdt-qualification-de-soldat.md)
     * [Promotion : Caporal](pp1-linfanterie/soldat/promotion-caporal.md)
-  * [Caporal](pp1-linfanterie/caporal/README.md)
+  * [Caporal \[WIP\]](pp1-linfanterie/caporal/README.md)
     * [Small-Team Tactics II](pp1-linfanterie/caporal/small-team-tactics-i.md)
     * [Procédures radio](pp1-linfanterie/caporal/comms-ii-procedures-radio.md)
     * [Rapports de contact et ACE](pp1-linfanterie/caporal/rapports-contact-et-ace.md)
