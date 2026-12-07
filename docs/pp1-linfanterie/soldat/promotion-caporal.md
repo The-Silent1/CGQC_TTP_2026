@@ -5,12 +5,7 @@ hidden: true
 
 # Promotion: Caporal
 
-## Critères
-
-* Avoir réussi la Q-SDT
-* **Présence régulière** — Participer à un nombre suffisant de missions pour démontrer ton engagement. Former un joueur prend du temps et de l'énergie : ta constance nous montre ton sérieux.
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Nombre minimum de missions, délai minimum comme Soldat, ou vote interne?
+Ta promotion Soldat → Caporal vient avec la réussite de la [Q-SDT](qualifications/q-sdt-qualification-de-soldat.md). L'instructeur qui la valide s'occupe de ta promotion. Quand tu penses être prêt, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord pour passer l'évaluation.
 
 ## Good job Viper!
 

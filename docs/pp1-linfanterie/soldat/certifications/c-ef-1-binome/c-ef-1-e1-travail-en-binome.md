@@ -11,23 +11,23 @@ tags:
 hidden: true
 ---
 
-# Q-SDT-E1 - Travail en Binôme
+# E1 · Travail en binôme
 
-## **Format**
+## Format
 
 * Binôme (minimum)
 * Idéalement un fireteam complet pour la portion sécurité de secteur
 
-## **Lieu**
+## Lieu
 
 * Map de training — terrain ouvert avec quelques couverts (murets, arbres, véhicules)
 
-## **Requis**
+## Requis
 
 * Instructeur ou TL pour donner les ordres au binôme
 * Loadout standard de Rifleman
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -66,7 +66,7 @@ L'instructeur « blesse » un des deux. L'autre annonce sur la 343, se met à co
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Rester avec son binôme en tout temps
 * Annoncer ses mouvements et confirmer les ordres

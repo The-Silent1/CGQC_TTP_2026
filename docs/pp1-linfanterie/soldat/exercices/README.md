@@ -13,20 +13,11 @@ La map de training est toujours disponible. Cherche "CGQC" dans les serveurs.
 
 Le champ de tir et la zone de grenades sont parfaits pour pratiquer seul. Pour le travail en binôme, trouve-toi un partenaire sur Discord!
 
-## Liste des exercices
+## Tes exercices
 
-{% content-ref url="q-sdt-e1-travail-en-binome.md" %}
-[q-sdt-e1-travail-en-binome.md](q-sdt-e1-travail-en-binome.md)
-{% endcontent-ref %}
-
-{% content-ref url="q-sdt-e2-tir-de-combat.md" %}
-[q-sdt-e2-tir-de-combat.md](q-sdt-e2-tir-de-combat.md)
-{% endcontent-ref %}
-
-{% content-ref url="q-sdt-e3-identification-et-feux.md" %}
-[q-sdt-e3-identification-et-feux.md](q-sdt-e3-identification-et-feux.md)
-{% endcontent-ref %}
-
-{% content-ref url="q-sdt-e4-grenades-et-lat.md" %}
-[q-sdt-e4-grenades-et-lat.md](q-sdt-e4-grenades-et-lat.md)
-{% endcontent-ref %}
+| Exercice | Où | Partenaire |
+| --- | --- | --- |
+| [C-SI-1-E1 · Tir de combat](../certifications/c-si-1-soldat-individuel/c-si-1-e1-tir-de-combat.md) | Champs de tir | Seul ou en binôme |
+| [C-SI-1-E2 · Identification, ROE et feux](../certifications/c-si-1-soldat-individuel/c-si-1-e2-identification-roe-et-feux.md) | Bâtiment ou position ennemie simulée | Instructeur requis |
+| [C-SI-1-E3 · Grenades et LAT](../certifications/c-si-1-soldat-individuel/c-si-1-e3-grenades-et-lat.md) | Zone d'explosifs, véhicules cibles | Binôme |
+| [C-EF-1-E1 · Travail en binôme](../certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md) | Terrain ouvert avec couverts | Binôme et instructeur ou TL |

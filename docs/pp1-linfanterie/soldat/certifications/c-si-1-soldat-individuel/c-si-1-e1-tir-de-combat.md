@@ -11,24 +11,24 @@ tags:
 hidden: true
 ---
 
-# Q-SDT-E2 - Tir de Combat
+# E1 · Tir de combat
 
-## **Format**
+## Format
 
 * Solo / Binôme
 
-## **Lieu**
+## Lieu
 
 * Map de training — champ de tir
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Nom du champ de tir et distances disponibles sur la map de training (cibles mobiles de `cgqc_rangeTools`?).
 
-## **Requis**
+## Requis
 
 * Fusil standard du kit Moderne avec une mire ajustable ou une optique BDC
 * Munitions en quantité
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -67,7 +67,7 @@ Le joueur sprinte une courte distance puis tire immédiatement. Comparer avec un
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Savoir régler le zéro de son arme
 * Comprendre l'effet de la position et de l'appui sur la précision

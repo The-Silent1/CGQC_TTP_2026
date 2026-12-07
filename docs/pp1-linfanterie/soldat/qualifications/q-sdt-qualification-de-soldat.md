@@ -1,55 +1,41 @@
 ---
 description: >-
-  La Q-SDT confirme que le joueur maîtrise les bases de l'infanterie : le
-  travail en binôme, la sécurité, le tir de combat et l'utilisation des grenades
-  et du LAT. Elle ouvre la porte au rang de Caporal
+  La Q-SDT confirme que le soldat est fiable seul et avec son binôme : sécurité,
+  tir de combat, grenades et LAT, puis travail en binôme. Elle mène au rang de
+  Caporal.
 hidden: true
 tags:
   - qualification
   - soldat
 ---
 
-# Q-SDT - Qualification de Soldat
+# Q-SDT · Qualification de Soldat
 
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Nom et code de la qualification (Q-SDT est une proposition).
+## Exigences
 
-## Objectifs à atteindre
+### Critères
 
 * [ ] Avoir réussi la Q-MB
-* [ ] Avoir lu le chapitre Soldat au complet
-* [ ] Rester avec son binôme, annoncer ses mouvements et confirmer les ordres
-* [ ] Annoncer son secteur lors d'un arrêt
-* [ ] Tirer ou porter un blessé à couvert et signaler sur la 343
-* [ ] Faire une identification positive avant d'engager
-* [ ] Annoncer un contact clairement (direction + repère)
-* [ ] Utiliser la couverture et la posture appropriée
-* [ ] Régler son zéro et toucher le centre de masse à distance de combat
-* [ ] Lancer une grenade de façon sécuritaire avec les bonnes annonces
-* [ ] Appliquer la procédure de backblast et tirer un LAT
+* [ ] Deux mois comme Soldat
+* [ ] Attitude et esprit d'équipe, validés par les instructeurs
 
-## Exercices
+### Certifications
 
-{% content-ref url="../exercices/q-sdt-e1-travail-en-binome.md" %}
-[q-sdt-e1-travail-en-binome.md](../exercices/q-sdt-e1-travail-en-binome.md)
+{% content-ref url="../certifications/c-si-1-soldat-individuel/" %}
+[c-si-1-soldat-individuel](../certifications/c-si-1-soldat-individuel/)
 {% endcontent-ref %}
 
-{% content-ref url="../exercices/q-sdt-e2-tir-de-combat.md" %}
-[q-sdt-e2-tir-de-combat.md](../exercices/q-sdt-e2-tir-de-combat.md)
-{% endcontent-ref %}
-
-{% content-ref url="../exercices/q-sdt-e3-identification-et-feux.md" %}
-[q-sdt-e3-identification-et-feux.md](../exercices/q-sdt-e3-identification-et-feux.md)
-{% endcontent-ref %}
-
-{% content-ref url="../exercices/q-sdt-e4-grenades-et-lat.md" %}
-[q-sdt-e4-grenades-et-lat.md](../exercices/q-sdt-e4-grenades-et-lat.md)
+{% content-ref url="../certifications/c-ef-1-binome/" %}
+[c-ef-1-binome](../certifications/c-ef-1-binome/)
 {% endcontent-ref %}
 
 ## Réussite
 
-1. Admissible à la promotion → Caporal (voir les critères)
-2. Entrée de la qualification dans la fiche personnelle
+1. Promotion → Caporal
+2. Vérifier que le joueur s'est renommé in-game : <mark style="color:$primary;">**Cpl. NomDeFamille**</mark>
+3. Entrée de la qualification dans la fiche personnelle
+4. Changement du nom et du rôle sur Discord
 
 ## Échec
 
-Reprise à une date ultérieure, après une formation de rattrapage sur les points manqués.
+Reprise de l'évaluation à une date ultérieure, après une formation de rattrapage sur les points manqués. Les certifications réussies restent acquises.

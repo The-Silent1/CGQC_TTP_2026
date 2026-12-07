@@ -10,25 +10,25 @@ tags:
 hidden: true
 ---
 
-# Q-SDT-E4 - Grenades et LAT
+# E3 · Grenades et LAT
 
-## **Format**
+## Format
 
 * Binôme
 
-## **Lieu**
+## Lieu
 
 * Map de training — zone d'explosifs / cibles de véhicules
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Zone de la map de training où il y a des véhicules cibles et un endroit pour lancer des grenades.
 
-## **Requis**
+## Requis
 
 * Grenades frag et fumigènes
 * M72 LAW (2 par joueur)
 * Véhicules cibles (spawn par l'instructeur au besoin)
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -67,7 +67,7 @@ Estimer la distance d'un véhicule, régler la mire, tirer. Répéter à une aut
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Lancer une grenade avec précision à différentes distances
 * Utiliser les bonnes annonces (Frag out, Grenade, Bad frag)
