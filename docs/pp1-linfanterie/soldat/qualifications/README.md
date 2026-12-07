@@ -5,6 +5,10 @@ hidden: true
 
 # Qualifications
 
-La qualification du Soldat confirme que le joueur est un membre fiable de son fireteam : il reste avec son binôme, communique, tire efficacement et utilise ses outils sans mettre ses coéquipiers en danger.
+Une qualification débloque un rang. Elle regroupe des critères et des certifications. Pour le détail, voir [Progression](../../../informations-generales/progression.md).
 
-Contrairement au Q-MB, ce n'est plus seulement une vérification du setup. C'est une évaluation pratique, généralement en groupe.
+La Q-SDT confirme que tu es un membre fiable de ton fireteam : seul, tu tires juste et en sécurité; avec ton binôme, tu bouges, couvres et communiques.
+
+{% content-ref url="q-sdt-qualification-de-soldat.md" %}
+[q-sdt-qualification-de-soldat.md](q-sdt-qualification-de-soldat.md)
+{% endcontent-ref %}
