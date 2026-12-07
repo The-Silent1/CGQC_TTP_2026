@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Encadrement](encadrement/README.md) : nouvelle section qui regroupe [Instructeurs](encadrement/instructeurs/README.md) et [Game Masters](encadrement/game-masters/README.md). Leurs adresses changent : les anciens liens vers ces pages ne fonctionnent plus.
 * [Exercices du Soldat](pp1-linfanterie/soldat/exercices/README.md) : le tableau de tes exercices en premier, partenaires précisés, pratique libre sur le serveur Training, drapeaux CGQC pour te téléporter d'une zone à l'autre. Les drapeaux sont aussi expliqués aux [Exercices du Cadet](pp1-linfanterie/cadet/exercices/README.md).
 * [Composition](informations-generales/composition.md) : Hoplite est un peloton de deux sections (une section est l'équivalent d'un squad américain); les fireteams de Spartan et de Typhon.
 * [Travail d'équipe](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md) (anciennement Le Binôme et le Fireteam) : du plus petit au plus grand (binôme, fireteam, section), « escouade » devient « section » comme dans Composition, organigramme de la section et secteurs du fireteam en image, lien vers la C-EF-1 · E1.
@@ -15,7 +16,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 * Certifications du Soldat : [C-SI-1 · Soldat individuel](pp1-linfanterie/soldat/certifications/c-si-1-soldat-individuel/README.md) (E1 · Tir de combat, E2 · Identification, ROE et feux, E3 · Grenades et LAT) et [C-EF-1 · Binôme](pp1-linfanterie/soldat/certifications/c-ef-1-binome/README.md) (E1 · Travail en binôme). Les anciens exercices Q-SDT-E1 à E4 deviennent leurs exercices; [Exercices](pp1-linfanterie/soldat/exercices/README.md) en donne le tableau.
 * [Q-SDT · Qualification de Soldat](pp1-linfanterie/soldat/qualifications/q-sdt-qualification-de-soldat.md) : toutes les exigences sur une page, critères (Q-MB, deux mois comme Soldat, attitude et esprit d'équipe validés par les instructeurs) et certifications. [Promotion: Caporal](pp1-linfanterie/soldat/promotion-caporal.md) : critères retirés, renvoi à la Q-SDT.
 * [Le Binôme et le Fireteam](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md) placé après les pages individuelles (Sécurité, Tir de combat, Grenades).
-* Instructeurs : exercices et certifications du Soldat ajoutés au sommaire des sections [Exercices](instructeurs/exercices/README.md) et [Certifications](instructeurs/certifications/README.md).
+* Instructeurs : exercices et certifications du Soldat ajoutés au sommaire des sections [Exercices](encadrement/instructeurs/exercices/README.md) et [Certifications](encadrement/instructeurs/certifications/README.md).
 * [Progression](informations-generales/progression.md) : diagramme mis à jour pour le Soldat (Q-SDT : C-SI-1 · Soldat individuel, puis C-EF-1 · Binôme).
 
 ## 261206
@@ -39,10 +40,10 @@ Les changements récents au TTP, du plus récent au plus ancien.
 * [Qualification Militaire de Base · Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) : nom complet partout (pages, sommaire, [Progression](informations-generales/progression.md), diagrammes).
 * [Cadet](pp1-linfanterie/cadet/README.md) : texte revu, ordre de lecture du chapitre, diagramme de progression Cadet → Soldat. Les critères passent à [Promotion: Soldat](pp1-linfanterie/cadet/promotion-soldat.md).
 * [Certifications](pp1-linfanterie/cadet/certifications/README.md) (Cadet) : nouvelles pages [Médical I · C-MED-1](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](pp1-linfanterie/cadet/certifications/c-com-1-communication-i/README.md), avec leurs exercices. La [Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md) liste toutes ses exigences (critères et certifications) et renvoie à ces pages.
-* [Certifications](instructeurs/certifications/README.md) (instructeurs) : nouvelle section de référence, entre Exercices et Qualifications.
+* [Certifications](encadrement/instructeurs/certifications/README.md) (instructeurs) : nouvelle section de référence, entre Exercices et Qualifications.
 * [PP1 · L'infanterie](pp1-linfanterie/README.md) : texte revu, diagramme de progression de la PP1.
 * [Rôles](informations-generales/roles.md) : tableau récapitulatif, rôles regroupés par élément comme la Composition, entrées Cerbère, Achille et Kronos, Centaure décrit comme char, rôles des ingénieurs clarifiés, Squad Leader, coquilles.
-* [Progression](informations-generales/progression.md) et [Exercices](instructeurs/exercices/README.md) (instructeurs) : les exercices servent à pratiquer; l'évaluation se fait à la certification. Certifications et exemple de qualification reformulés.
+* [Progression](informations-generales/progression.md) et [Exercices](encadrement/instructeurs/exercices/README.md) (instructeurs) : les exercices servent à pratiquer; l'évaluation se fait à la certification. Certifications et exemple de qualification reformulés.
 * [Progression](informations-generales/progression.md) : explication des certifications (prérequis, expiration de 6 mois), cycle de progression revu.
 * [Progression](informations-generales/progression.md) : nouveau diagramme de progression (qualifications et certifications).
 * [Rangs](informations-generales/rangs.md) : nouvelle présentation (bérets illustrés, onglets par catégorie).
