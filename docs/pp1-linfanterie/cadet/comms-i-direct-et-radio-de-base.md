@@ -8,7 +8,7 @@ La communication est primordiale pour permettre à notre unité d'agir de maniè
 
 ## Une communication efficace doit être
 
-<figure><img src="../../.gitbook/assets/communication-efficace.svg" alt="Brève : il est crucial de transmettre le maximum d'informations avec un minimum de mots. Cela permet de libérer les ondes rapidement et de réduire les risques de confusion. Claire : les informations doivent être précises et faciles à comprendre. Un message clair permet à tous de réagir rapidement et correctement à la situation sans avoir à demander une répétition ou l'ajout de détails. Pertinente : dis seulement ce qui sert à ceux qui t'entendent. Une information utile pour toi et ton binôme n'a pas sa place sur la radio de toute la section."><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/communication-efficace.svg" alt="Brève : il est crucial de transmettre le maximum d'informations avec un minimum de mots. Cela permet de libérer les ondes rapidement et de réduire les risques de confusion. Claire : les informations doivent être précises et faciles à comprendre. Un message clair permet à tous de réagir rapidement et correctement à la situation sans avoir à demander une répétition ou l'ajout de détails. Pertinente : dis seulement ce qui sert à ceux qui t'entendent. Une information utile pour toi et ton binôme n'a pas sa place sur la radio de tout le fireteam."><figcaption></figcaption></figure>
 
 ## Canaux de communication
 
@@ -58,7 +58,7 @@ Souvent aussi appelée **Short Range, SR** ou juste **343** en référence au mo
 
 {% columns %}
 {% column %}
-La 343 est utilisée pour la communication claire au sein de ta section immédiate. C'est là que tu vas généralement recevoir les ordres de ton Team Leader et confirmer la réception des ordres. Un seul channel courte portée sert aux communications du fireteam.
+La 343 est utilisée pour la communication claire au sein de ton fireteam. C'est là que tu vas généralement recevoir les ordres de ton Team Leader et confirmer la réception des ordres. Chaque fireteam a sa propre fréquence.
 
 Ta fréquence se règle automatiquement selon ton fireteam; ton leader la confirme au briefing.
 
@@ -107,11 +107,11 @@ La 343 permet de s'assurer que tous les membres entendent bien les ordres peu im
 
 ### Bonnes pratiques
 
-Toute la section partage la 343 : chaque transmission occupe le canal pour tout le monde. Limite les communications radio à l'essentiel et évite les discussions hors sujet. Garde en tête que ton leader gère plusieurs radios à la fois et doit trier de nombreuses informations provenant de différentes sources qui lui arrivent dans les oreilles en même temps.
+Tout ton fireteam partage la fréquence : chaque transmission l'occupe pour tout le monde. Limite les communications radio à l'essentiel et évite les discussions hors sujet. Garde en tête que ton leader gère plusieurs radios à la fois et doit trier de nombreuses informations provenant de différentes sources qui lui arrivent dans les oreilles en même temps.
 
-Avant de parler sur la radio, demande-toi si l'information est **pertinente pour toute la section** ou uniquement pour toi et ton binôme.
+Avant de parler sur la radio, demande-toi si l'information est **pertinente pour tout le fireteam** ou uniquement pour toi et ton binôme.
 
-En cas d'urgence, tu peux **changer la fréquence** de ta radio pour communiquer avec une autre section.
+En cas d'urgence, tu peux **changer la fréquence** de ta radio pour communiquer avec une autre équipe.
 
 {% hint style="info" %}
 Cette matière est évaluée à la certification [C-COM-1 · Communication I](certifications/c-com-1-communication-i/README.md).

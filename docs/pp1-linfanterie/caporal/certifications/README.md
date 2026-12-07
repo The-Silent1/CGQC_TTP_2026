@@ -12,12 +12,12 @@ Pour la [Q-EF · Équipe de feu](../qualifications/q-ef-equipe-de-feu.md), avec 
 [c-ef-2-small-team-tactics-ii](c-ef-2-small-team-tactics-ii/)
 {% endcontent-ref %}
 
-{% content-ref url="c-cqb-1-cqb/" %}
-[c-cqb-1-cqb](c-cqb-1-cqb/)
-{% endcontent-ref %}
-
 {% content-ref url="c-com-2-communication-ii-et-rapports/" %}
 [c-com-2-communication-ii-et-rapports](c-com-2-communication-ii-et-rapports/)
+{% endcontent-ref %}
+
+{% content-ref url="c-cqb-1-cqb/" %}
+[c-cqb-1-cqb](c-cqb-1-cqb/)
 {% endcontent-ref %}
 
 Pour la [Q-NT · Navigation terrestre](../qualifications/q-nt-navigation-terrestre.md), sur la carte et sur la route :
