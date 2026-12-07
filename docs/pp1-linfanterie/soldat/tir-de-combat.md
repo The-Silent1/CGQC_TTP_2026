@@ -210,15 +210,3 @@ Ils peuvent infliger de lourdes pertes. Les neutraliser protège tout le monde.
 Si aucune des cibles ci-dessus n'est disponible.
 {% endstep %}
 {% endstepper %}
-
-***
-
-## Plus d'information
-
-{% content-ref url="securite-couverture-et-dissimulation.md" %}
-[securite-couverture-et-dissimulation.md](securite-couverture-et-dissimulation.md)
-{% endcontent-ref %}
-
-{% content-ref url="../../references/objectifs-typiques.md" %}
-[objectifs-typiques.md](../../references/objectifs-typiques.md)
-{% endcontent-ref %}
