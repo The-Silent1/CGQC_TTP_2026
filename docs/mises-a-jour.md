@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Sécurité et couverture](pp1-linfanterie/soldat/securite-couverture-et-dissimulation.md) (anciennement Sécurité, Couverture et Dissimulation) : nouveaux visuels (lignes de feu, couverture et dissimulation, posture, véhicule), identification en une seule étape, double-tap Ctrl pour abaisser l'arme avec le cran de sûreté, matériaux qui arrêtent ou non les balles, pointer du doigt avec ACE.
 * [Soldat](pp1-linfanterie/soldat/README.md) : le chapitre est maintenant visible. Ton rôle, ton objectif (la Q-SDT, en deux étapes : seul, puis avec ton binôme), l'ordre de lecture et le diagramme de progression Soldat → Caporal.
 * [Déroulement d'une mission](pp1-linfanterie/soldat/deroulement-d-une-mission.md) : nouvelle page, l'ancienne intro du Soldat revue. Étapes d'une mission en un visuel, tes responsabilités, appel de contact rapide puis complété (visuel), inspection du véhicule, AAR dans le canal Discord, étiquette.
 * Certifications du Soldat : [C-SI-1 · Soldat individuel](pp1-linfanterie/soldat/certifications/c-si-1-soldat-individuel/README.md) (E1 · Tir de combat, E2 · Identification, ROE et feux, E3 · Grenades et LAT) et [C-EF-1 · Binôme](pp1-linfanterie/soldat/certifications/c-ef-1-binome/README.md) (E1 · Travail en binôme). Les anciens exercices Q-SDT-E1 à E4 deviennent leurs exercices; [Exercices](pp1-linfanterie/soldat/exercices/README.md) en donne le tableau.

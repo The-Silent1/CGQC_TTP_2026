@@ -29,7 +29,7 @@
     * [Promotion: Soldat](pp1-linfanterie/cadet/promotion-soldat.md)
   * [Soldat](pp1-linfanterie/soldat/README.md)
     * [Déroulement d'une mission](pp1-linfanterie/soldat/deroulement-d-une-mission.md)
-    * [Sécurité, Couverture et Dissimulation](pp1-linfanterie/soldat/securite-couverture-et-dissimulation.md)
+    * [Sécurité et couverture](pp1-linfanterie/soldat/securite-couverture-et-dissimulation.md)
     * [Tir de Combat](pp1-linfanterie/soldat/tir-de-combat.md)
     * [Grenades et Lance-roquettes](pp1-linfanterie/soldat/grenades-et-lance-roquettes.md)
     * [Le Binôme et le Fireteam](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md)

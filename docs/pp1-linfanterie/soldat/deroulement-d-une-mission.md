@@ -2,7 +2,7 @@
 description: >-
   Ce qu'on attend de toi en mission comme soldat : le déroulement d'une
   opération, tes responsabilités à chaque étape et l'étiquette.
-icon: list-check
+icon: '1'
 tags:
   - soldat
 ---

@@ -1,5 +1,5 @@
 ---
-icon: '1'
+icon: '5'
 ---
 
 # Le Binôme et le Fireteam

@@ -247,5 +247,5 @@ Si aucune des cibles ci-dessus n'est disponible.
 
 ## Plus d'information
 
-* [Sécurité, Couverture et Dissimulation](securite-couverture-et-dissimulation.md)
+* [Sécurité et couverture](securite-couverture-et-dissimulation.md)
 * [Objectifs Typiques](../../references/objectifs-typiques.md)

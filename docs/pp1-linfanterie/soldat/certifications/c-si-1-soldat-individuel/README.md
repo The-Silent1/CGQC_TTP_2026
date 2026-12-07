@@ -11,7 +11,7 @@ tags:
 
 ## Matière
 
-* [Sécurité, Couverture et Dissimulation](../../securite-couverture-et-dissimulation.md)
+* [Sécurité et couverture](../../securite-couverture-et-dissimulation.md)
 * [Tir de Combat](../../tir-de-combat.md)
 * [Grenades et Lance-roquettes](../../grenades-et-lance-roquettes.md)
 
