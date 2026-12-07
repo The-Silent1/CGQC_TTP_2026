@@ -10,24 +10,24 @@ tags:
 hidden: true
 ---
 
-# Q-SDT-E3 - Identification et Types de Feux
+# E2 · Identification, ROE et feux
 
-## **Format**
+## Format
 
 * Binôme ou fireteam
 
-## **Lieu**
+## Lieu
 
 * Map de training — zone avec un bâtiment ou une position ennemie simulée
 
-## **Requis**
+## Requis
 
 * Instructeur au GM pour placer des cibles alliées, ennemies et civiles
 * Loadout standard de Rifleman
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Utiliser des munitions d'entraînement (simunitions) pour la portion avec des joueurs comme cibles?
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -59,7 +59,7 @@ Le fireteam supprime une position pendant qu'un binôme se déplace sur le flanc
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Faire une identification positive avant d'engager
 * Annoncer un contact de façon claire et précise
