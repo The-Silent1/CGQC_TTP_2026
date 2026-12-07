@@ -19,7 +19,9 @@ Les exercices du Soldat se font en binôme ou en fireteam, la plupart du temps p
 
 ## Pratique libre
 
-Le serveur Training est toujours ouvert (voir [Reforger et info serveur](../../cadet/reforger-et-info-serveur.md)). La map chargée varie, comme expliqué aux [Exercices du Cadet](../../cadet/exercices/README.md), mais les maps d'entraînement fonctionnent toutes de la même façon : l'emplacement exact change, les zones restent les mêmes. Seule exception : les parcours de qualification automatisés (fusil, pistolet, grenades, LAT, parcours d'obstacles) sont sur Fort Stewart.
+Le serveur Training est toujours ouvert (voir [Reforger et info serveur](../../cadet/reforger-et-info-serveur.md)). La map chargée varie, comme expliqué aux [Exercices du Cadet](../../cadet/exercices/README.md), mais les maps d'entraînement fonctionnent toutes de la même façon : l'emplacement exact change, les zones restent les mêmes. Tu pratiques sur Camp Lacorne, Neptune ou la map de déploiement.
+
+Fort Stewart sert aux certifications : c'est là que se trouvent les parcours de qualification automatisés (fusil, pistolet, grenades, LAT, parcours d'obstacles) qui évaluent ta [C-SI-1 · Soldat individuel](../certifications/c-si-1-soldat-individuel/README.md).
 
 Chaque zone d'entraînement est indiquée par une icône sur la carte et a son drapeau CGQC. Interagis avec un drapeau pour te téléporter à celui d'une autre zone.
 

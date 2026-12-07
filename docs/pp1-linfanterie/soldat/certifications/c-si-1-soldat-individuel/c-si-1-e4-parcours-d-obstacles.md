@@ -12,7 +12,7 @@ tags:
 
 ## Lieu
 
-* Fort Stewart — parcours d'obstacles chronométré
+* Certification : Fort Stewart — parcours d'obstacles chronométré
 
 ## Format
 
@@ -52,7 +52,3 @@ Le parcours donne un résultat selon ton temps : Unqualified, Qualified ou Exper
 * Franchir des obstacles avec tout son équipement
 * Gérer son endurance sur un effort long
 * Se qualifier au parcours d'obstacles
-
-{% hint style="info" %}
-**Note générale** — Le parcours est toujours ouvert : refais-le seul pour améliorer ton temps.
-{% endhint %}

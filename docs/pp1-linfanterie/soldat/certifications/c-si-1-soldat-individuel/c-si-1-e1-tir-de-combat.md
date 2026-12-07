@@ -14,8 +14,8 @@ tags:
 
 ## Lieu
 
-* Map de training — champ de tir
-* Fort Stewart — parcours de qualification automatisés (fusil et pistolet)
+* Pratique : map de training — champ de tir
+* Certification : Fort Stewart — parcours de qualification fusil et pistolet
 
 ## Format
 
