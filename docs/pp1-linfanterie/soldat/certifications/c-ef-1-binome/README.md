@@ -12,7 +12,7 @@ tags:
 ## Matière
 
 * [Déroulement d'une mission](../../deroulement-d-une-mission.md)
-* [Le Binôme et le Fireteam](../../le-binome-et-le-fireteam.md)
+* [Travail d'équipe](../../le-binome-et-le-fireteam.md)
 
 ## Exercices
 

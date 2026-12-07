@@ -54,7 +54,7 @@ Lis les pages dans l'ordre :
 2. [Sécurité et couverture](securite-couverture-et-dissimulation.md)
 3. [Tir de combat](tir-de-combat.md)
 4. [Explosifs](grenades-et-lance-roquettes.md)
-5. [Le Binôme et le Fireteam](le-binome-et-le-fireteam.md)
+5. [Travail d'équipe](le-binome-et-le-fireteam.md)
 6. [Exercices](exercices/README.md)
 7. [Certifications](certifications/README.md) : [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-EF-1 · Binôme](certifications/c-ef-1-binome/README.md), avec leurs exercices
 8. [Q-SDT · Qualification de Soldat](qualifications/q-sdt-qualification-de-soldat.md)
