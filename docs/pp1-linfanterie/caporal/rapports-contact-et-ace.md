@@ -1,6 +1,5 @@
 ---
 icon: '2'
-hidden: true
 ---
 
 # Rapports - Contact et ACE

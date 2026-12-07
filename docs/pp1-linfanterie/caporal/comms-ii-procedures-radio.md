@@ -1,6 +1,5 @@
 ---
 icon: '1'
-hidden: true
 ---
 
 # Comms II - Procédures Radio

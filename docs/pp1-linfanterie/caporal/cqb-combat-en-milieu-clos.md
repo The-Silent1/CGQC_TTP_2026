@@ -1,6 +1,5 @@
 ---
 icon: '4'
-hidden: true
 ---
 
 # CQB - Combat en Milieu Clos

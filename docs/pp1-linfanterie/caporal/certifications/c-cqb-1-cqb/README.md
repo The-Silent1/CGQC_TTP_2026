@@ -5,7 +5,6 @@ description: >-
 tags:
   - certification
   - caporal
-hidden: true
 ---
 
 # C-CQB-1 · CQB

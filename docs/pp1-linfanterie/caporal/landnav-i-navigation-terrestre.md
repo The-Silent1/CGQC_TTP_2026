@@ -1,6 +1,5 @@
 ---
 icon: '8'
-hidden: true
 ---
 
 # LandNav I - Navigation Terrestre

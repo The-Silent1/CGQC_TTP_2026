@@ -1,6 +1,5 @@
 ---
 icon: '7'
-hidden: true
 ---
 
 # Anti-Char MAT/HAT

@@ -1,6 +1,5 @@
 ---
 icon: '5'
-hidden: true
 ---
 
 # Med-II - Soins et Évacuation

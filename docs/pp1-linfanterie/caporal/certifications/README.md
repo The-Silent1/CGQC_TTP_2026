@@ -1,6 +1,5 @@
 ---
 icon: certificate
-hidden: true
 ---
 
 # Certifications

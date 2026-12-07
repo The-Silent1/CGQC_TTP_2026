@@ -5,7 +5,6 @@ description: >-
 tags:
   - certification
   - caporal
-hidden: true
 ---
 
 # C-NAV-1 · Navigation terrestre I

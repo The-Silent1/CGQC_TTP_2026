@@ -5,7 +5,6 @@ description: >-
 tags:
   - certification
   - caporal
-hidden: true
 ---
 
 # C-VEH-1 · Convoi

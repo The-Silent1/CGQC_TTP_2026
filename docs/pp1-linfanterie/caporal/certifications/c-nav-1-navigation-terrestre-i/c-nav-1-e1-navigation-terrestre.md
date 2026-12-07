@@ -8,7 +8,6 @@ tags:
   - solo
   - binome
   - caporal
-hidden: true
 ---
 
 # E1 · Navigation terrestre

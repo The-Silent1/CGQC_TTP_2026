@@ -6,7 +6,6 @@ tags:
   - exercice
   - groupe
   - caporal
-hidden: true
 ---
 
 # E1 · Small-Team Tactics
