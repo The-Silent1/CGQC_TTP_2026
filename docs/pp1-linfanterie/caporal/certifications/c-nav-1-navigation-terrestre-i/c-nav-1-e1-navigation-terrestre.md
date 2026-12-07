@@ -11,22 +11,22 @@ tags:
 hidden: true
 ---
 
-# Q-CPL-E4 - Navigation Terrestre
+# E1 · Navigation terrestre
 
-## **Format**
-
-* Solo / Binôme
-
-## **Lieu**
+## Lieu
 
 * Map de training — terrain varié
 
-## **Requis**
+## Format
+
+* Solo / Binôme
+
+## Requis
 
 * Carte et boussole
 * Instructeur qui donne des coordonnées et vérifie au GM
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -65,7 +65,7 @@ Deux joueurs à deux positions connues localisent un point éloigné par interse
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Lire et donner une coordonnée à 6 chiffres
 * Lire le relief

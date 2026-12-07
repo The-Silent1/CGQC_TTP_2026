@@ -10,22 +10,22 @@ tags:
 hidden: true
 ---
 
-# Q-CPL-E3 - CQB
+# E1 · CQB
 
-## **Format**
-
-* Fireteam (4 joueurs idéalement)
-
-## **Lieu**
+## Lieu
 
 * Map de training — bâtiment ou maison de tir
 
-## **Requis**
+## Format
+
+* Fireteam (4 joueurs idéalement)
+
+## Requis
 
 * Cibles ou AI placées par l'instructeur dans les pièces
 * Munitions d'entraînement si des joueurs servent de cibles
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -64,7 +64,7 @@ Clear un bâtiment de plusieurs pièces en respectant les priorités et la règl
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Prendre n'importe quelle position dans le stack
 * Slicer une porte

@@ -1,0 +1,32 @@
+---
+icon: certificate
+hidden: true
+---
+
+# Certifications
+
+Une certification atteste que tu maîtrises une compétence. Son exercice sert à pratiquer, avec un instructeur ou ton équipe. Tu l'obtiens en réussissant son évaluation avec un instructeur. Pour le détail, voir [Progression](../../../informations-generales/progression.md).
+
+Pour la [Q-EF · Équipe de feu](../qualifications/q-ef-equipe-de-feu.md), avec ton fireteam :
+
+{% content-ref url="c-ef-2-small-team-tactics-i/" %}
+[c-ef-2-small-team-tactics-i](c-ef-2-small-team-tactics-i/)
+{% endcontent-ref %}
+
+{% content-ref url="c-cqb-1-cqb/" %}
+[c-cqb-1-cqb](c-cqb-1-cqb/)
+{% endcontent-ref %}
+
+{% content-ref url="c-com-2-communication-ii-et-rapports/" %}
+[c-com-2-communication-ii-et-rapports](c-com-2-communication-ii-et-rapports/)
+{% endcontent-ref %}
+
+Pour la [Q-NT · Navigation terrestre](../qualifications/q-nt-navigation-terrestre.md), sur la carte et sur la route :
+
+{% content-ref url="c-nav-1-navigation-terrestre-i/" %}
+[c-nav-1-navigation-terrestre-i](c-nav-1-navigation-terrestre-i/)
+{% endcontent-ref %}
+
+{% content-ref url="c-veh-1-convoi/" %}
+[c-veh-1-convoi](c-veh-1-convoi/)
+{% endcontent-ref %}
