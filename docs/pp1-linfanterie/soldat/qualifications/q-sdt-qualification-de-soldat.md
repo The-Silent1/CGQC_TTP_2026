@@ -1,8 +1,8 @@
 ---
 description: >-
-  La Q-SDT confirme que le soldat est fiable seul et avec son binôme : sécurité,
-  tir de combat, grenades et LAT, puis travail en binôme. Elle mène au rang de
-  Caporal.
+  La Q-SDT confirme que tu es fiable seul et avec ton binôme : tir au fusil et
+  au pistolet, grenades et LAT, parcours d'obstacles, puis travail en binôme
+  jusque sous le feu. Elle mène au rang de Caporal.
 tags:
   - qualification
   - soldat
@@ -14,9 +14,8 @@ tags:
 
 ### Critères
 
-* [ ] Avoir réussi la Q-MB
-* [ ] Deux mois comme Soldat
-* [ ] Attitude et esprit d'équipe, validés par les instructeurs
+* [ ] Deux mois de présence comme Soldat (environ 8 opérations)
+* [ ] Décision des officiers
 
 ### Certifications
 
@@ -30,11 +29,11 @@ tags:
 
 ## Réussite
 
-1. Promotion → Caporal
+1. Promotion → Caporal, sur décision des officiers
 2. Vérifier que le joueur s'est renommé in-game : <mark style="color:$primary;">**Cpl. NomDeFamille**</mark>
 3. Entrée de la qualification dans la fiche personnelle
-4. Changement du nom et du rôle sur Discord
+4. Changement du nom sur Discord (Sdt. → Cpl.). Les accès restent les mêmes : ils suivent le groupe Soldats / Subalternes.
 
 ## Échec
 
-Reprise de l'évaluation à une date ultérieure, après une formation de rattrapage sur les points manqués. Les certifications réussies restent acquises.
+Une certification échouée se reprend plus tard, après de la pratique sur les points manqués; les certifications réussies restent acquises. Si les officiers ne donnent pas encore la promotion, ils t'expliquent quoi améliorer.
