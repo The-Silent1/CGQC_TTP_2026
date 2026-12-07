@@ -2,7 +2,6 @@
 description: >-
   Bouger, couvrir et communiquer avec ton binôme. Première certification de
   l'équipe de feu : le binôme, avant le fireteam au Caporal.
-hidden: true
 tags:
   - certification
   - soldat

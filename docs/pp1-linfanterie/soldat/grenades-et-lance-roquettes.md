@@ -1,6 +1,5 @@
 ---
 icon: '4'
-hidden: true
 ---
 
 # Grenades et Lance-roquettes

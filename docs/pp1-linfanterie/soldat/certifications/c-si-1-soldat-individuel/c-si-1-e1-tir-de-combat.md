@@ -8,7 +8,6 @@ tags:
   - solo
   - binome
   - soldat
-hidden: true
 ---
 
 # E1 · Tir de combat

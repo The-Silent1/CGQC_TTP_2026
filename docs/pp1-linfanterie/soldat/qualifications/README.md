@@ -1,6 +1,5 @@
 ---
 icon: ranking-star
-hidden: true
 ---
 
 # Qualifications

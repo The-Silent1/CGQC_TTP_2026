@@ -2,7 +2,6 @@
 description: >-
   Tirer juste et en sécurité : identification, types de feux, grenades et LAT.
   Première certification du soldat, centrée sur toi seul.
-hidden: true
 tags:
   - certification
   - soldat

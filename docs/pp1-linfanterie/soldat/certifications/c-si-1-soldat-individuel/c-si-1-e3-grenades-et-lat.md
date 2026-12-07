@@ -7,7 +7,6 @@ tags:
   - exercice
   - binome
   - soldat
-hidden: true
 ---
 
 # E3 · Grenades et LAT

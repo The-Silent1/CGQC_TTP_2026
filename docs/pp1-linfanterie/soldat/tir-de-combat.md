@@ -1,6 +1,5 @@
 ---
 icon: '3'
-hidden: true
 ---
 
 # Tir de Combat

@@ -7,7 +7,6 @@ tags:
   - binome
   - groupe
   - soldat
-hidden: true
 ---
 
 # E2 · Identification, ROE et feux

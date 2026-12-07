@@ -3,7 +3,6 @@ description: >-
   La Q-SDT confirme que le soldat est fiable seul et avec son binôme : sécurité,
   tir de combat, grenades et LAT, puis travail en binôme. Elle mène au rang de
   Caporal.
-hidden: true
 tags:
   - qualification
   - soldat

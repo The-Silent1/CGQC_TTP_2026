@@ -8,7 +8,6 @@ tags:
   - binome
   - groupe
   - soldat
-hidden: true
 ---
 
 # E1 · Travail en binôme

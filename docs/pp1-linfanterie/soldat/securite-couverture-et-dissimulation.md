@@ -1,6 +1,5 @@
 ---
 icon: '2'
-hidden: true
 ---
 
 # Sécurité, Couverture et Dissimulation

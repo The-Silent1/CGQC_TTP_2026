@@ -3,7 +3,6 @@ description: >-
   L'infanterie est à la fois la fondation et le cœur de notre organisation. Les
   autres rôles existent principalement pour assister et faciliter
   l'accomplissement des objectifs.
-hidden: true
 icon: person-military-rifle
 cover: ../../.gitbook/assets/2024-09-09_-_073.jpg
 coverY: 90.11083333333333
