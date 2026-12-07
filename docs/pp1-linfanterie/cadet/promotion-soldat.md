@@ -36,9 +36,9 @@ Ta promotion Cadet → Soldat vient avec la réussite de la [Q-MB](qualification
 
 <div align="left"><figure><img src="../../.gitbook/assets/beret-jaune.svg" alt="Béret jaune du Soldat" width="96"><figcaption></figcaption></figure></div>
 
-Tu as désormais acquis les compétences de base pour rejoindre les missions officielles en tant que Soldat. Cela te donne principalement accès au rôle de Rifleman, mais il est possible que tu sois appelé à jouer un autre rôle selon les besoins de la mission.
+Tu as désormais acquis les compétences de base pour rejoindre les missions officielles en tant que Soldat. Cela te donne accès aux rôles de Rifleman et Rifleman LAT, mais il est possible que tu sois appelé à jouer un autre rôle selon les besoins de la mission.
 
-Tu peux te renommer in-game en suivant le format standard: "Sdt. TonNom" si ce n'est pas déjà fait.
+Renomme-toi in-game au format standard : <mark style="color:$primary;">**Sdt. TonNom**</mark>. Ton nom et ton rôle Discord sont changés pour toi.
 
 {% hint style="info" %}
 ## La suite?
