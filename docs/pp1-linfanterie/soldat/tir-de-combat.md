@@ -163,6 +163,19 @@ N'importe lequel peut devenir de l'**enfilade** selon l'orientation de l'ennemi.
 
 ***
 
+## Le pistolet
+
+Le pistolet est ton arme de dépannage, pas ton arme principale. Il est dans le slot 3 (voir [Keybinds](../cadet/keybinds.md)). Tu le sors dans deux cas :
+
+* **Combat rapproché, pas le temps de recharger** : ton chargeur est vide et l'ennemi est tout près. Passer au pistolet est plus rapide que recharger.
+* **Ton arme principale est trop lente** : avec une MG ou un fusil de précision, le pistolet se pointe plus vite sur un ennemi qui surgit de près, dans un bâtiment par exemple.
+
+Il n'est efficace qu'à courte distance. Dès que la menace est réglée, range-le et recharge ton arme principale.
+
+Il est évalué à la [C-SI-1 · E1 Tir de combat](certifications/c-si-1-soldat-individuel/c-si-1-e1-tir-de-combat.md), avec la qualification pistolet de Fort Stewart.
+
+***
+
 ## Priorité des cibles
 
 Comme soldat, tu vas surtout faire de la suppression et de la sécurité de secteur. Mais tu auras parfois le choix de ta cible, et certaines cibles sont plus dangereuses ou plus importantes que d'autres.
