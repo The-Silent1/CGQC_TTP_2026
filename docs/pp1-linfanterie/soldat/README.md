@@ -44,7 +44,7 @@ Ton objectif en tant que Soldat : lire ce chapitre et obtenir la <mark style="co
 
 <figure><img src="../../.gitbook/assets/progression-soldat.svg" alt="Progression de Soldat à Caporal : critères, Q-SDT, certifications C-SI-1 et C-EF-1"><figcaption></figcaption></figure>
 
-Les critères pour devenir Caporal sont sur la page [Promotion: Caporal](promotion-caporal.md).
+Les critères pour devenir Caporal sont sur la page [Promotion : Caporal](promotion-caporal.md).
 
 ## Ce chapitre
 
@@ -59,7 +59,7 @@ Lis les pages dans l'ordre :
 7. [Exercices](exercices/README.md)
 8. [Certifications](certifications/README.md) : [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-EF-1 · Binôme](certifications/c-ef-1-binome/README.md), avec leurs exercices
 9. [Q-SDT · Qualification de Soldat](qualifications/q-sdt-qualification-de-soldat.md)
-10. [Promotion: Caporal](promotion-caporal.md)
+10. [Promotion : Caporal](promotion-caporal.md)
 
 ## Seul ou avec un instructeur
 

@@ -3,7 +3,7 @@ icon: medal
 hidden: true
 ---
 
-# Promotion: Caporal-Chef
+# Promotion : Caporal-Chef
 
 ## Critères
 

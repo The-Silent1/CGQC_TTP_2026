@@ -13,8 +13,8 @@ tags:
 
 ## Lieu
 
-* Map de training — zone d'explosifs
-* Fort Stewart — parcours de qualification grenades et LAT
+* Pratique : map de training — zone d'explosifs
+* Certification : Fort Stewart — parcours de qualification grenades et LAT
 
 ## Format
 

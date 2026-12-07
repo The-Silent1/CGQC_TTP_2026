@@ -28,7 +28,7 @@ layout:
     visible: true
 ---
 
-# Promotion: Prochain rang
+# Promotion : Prochain rang
 
 ## Critères
 

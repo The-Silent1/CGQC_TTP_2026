@@ -28,11 +28,13 @@ layout:
     visible: true
 ---
 
-# Promotion: Soldat
+# Promotion : Soldat
 
 Ta promotion Cadet → Soldat vient avec la réussite de la [Q-MB](qualifications/q-mb-qualification-militaire-de-base.md). L'instructeur qui la valide s'occupe de ta promotion. Si tu as fait le parcours par toi-même, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord pour passer l'évaluation.
 
 ## Good job Viper!
+
+<div align="left"><figure><img src="../../.gitbook/assets/beret-jaune.svg" alt="Béret jaune du Soldat" width="96"><figcaption></figcaption></figure></div>
 
 Tu as désormais acquis les compétences de base pour rejoindre les missions officielles en tant que Soldat. Cela te donne principalement accès au rôle de Rifleman, mais il est possible que tu sois appelé à jouer un autre rôle selon les besoins de la mission.
 

@@ -40,7 +40,7 @@ Ton objectif en tant que Cadet : lire ce chapitre et obtenir la <mark style="col
 
 <figure><img src="../../.gitbook/assets/progression-cadet.svg" alt="Progression de Cadet à Soldat : critères, Q-MB, certifications C-MED-1 et C-COM-1"><figcaption></figcaption></figure>
 
-Les critères pour devenir Soldat sont sur la page [Promotion: Soldat](promotion-soldat.md).
+Les critères pour devenir Soldat sont sur la page [Promotion : Soldat](promotion-soldat.md).
 
 ## Ce chapitre
 
@@ -55,7 +55,7 @@ Lis les pages dans l'ordre :
 7. [Exercices](exercices/README.md)
 8. [Certifications](certifications/README.md) : [C-MED-1 · Médical I](certifications/c-med-1-medical-i/README.md) et [C-COM-1 · Communication I](certifications/c-com-1-communication-i/README.md), avec leurs exercices
 9. [Q-MB · Qualification Militaire de Base](qualifications/q-mb-qualification-militaire-de-base.md)
-10. [Promotion: Soldat](promotion-soldat.md)
+10. [Promotion : Soldat](promotion-soldat.md)
 
 La page [Optionnel - Profil Custom](optionel-profil-custom.md) n'est pas obligatoire.
 
