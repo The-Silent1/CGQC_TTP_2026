@@ -4,6 +4,12 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Soldat](pp1-linfanterie/soldat/README.md) : le chapitre est maintenant visible. Ton rôle, ton objectif (la Q-SDT, en deux étapes : seul, puis avec ton binôme), l'ordre de lecture et le diagramme de progression Soldat → Caporal.
+* [Déroulement d'une mission](pp1-linfanterie/soldat/deroulement-d-une-mission.md) : nouvelle page, l'ancienne intro du Soldat revue. Étapes d'une mission, tes responsabilités, appel de contact rapide puis complété, inspection du véhicule, AAR dans le canal Discord, étiquette.
+* Certifications du Soldat : [C-SI-1 · Soldat individuel](pp1-linfanterie/soldat/certifications/c-si-1-soldat-individuel/README.md) (E1 · Tir de combat, E2 · Identification, ROE et feux, E3 · Grenades et LAT) et [C-EF-1 · Binôme](pp1-linfanterie/soldat/certifications/c-ef-1-binome/README.md) (E1 · Travail en binôme). Les anciens exercices Q-SDT-E1 à E4 deviennent leurs exercices; [Exercices](pp1-linfanterie/soldat/exercices/README.md) en donne le tableau.
+* [Q-SDT · Qualification de Soldat](pp1-linfanterie/soldat/qualifications/q-sdt-qualification-de-soldat.md) : toutes les exigences sur une page, critères (Q-MB, deux mois comme Soldat, attitude et esprit d'équipe validés par les instructeurs) et certifications. [Promotion: Caporal](pp1-linfanterie/soldat/promotion-caporal.md) : critères retirés, renvoi à la Q-SDT.
+* [Le Binôme et le Fireteam](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md) placé après les pages individuelles (Sécurité, Tir de combat, Grenades).
+* Instructeurs : exercices et certifications du Soldat ajoutés au sommaire des sections [Exercices](instructeurs/exercices/README.md) et [Certifications](instructeurs/certifications/README.md).
 * [Progression](informations-generales/progression.md) : diagramme mis à jour pour le Soldat (Q-SDT : C-SI-1 · Soldat individuel, puis C-EF-1 · Binôme).
 
 ## 261206
