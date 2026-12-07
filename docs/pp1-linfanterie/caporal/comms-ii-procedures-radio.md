@@ -2,7 +2,7 @@
 icon: '1'
 ---
 
-# Comms II - Procédures Radio
+# Procédures radio
 
 Dans [Comms I](../cadet/comms-i-direct-et-radio-de-base.md), tu as appris **quand** utiliser le vive-voix et la 343. Ici, on voit **comment** parler sur la radio pour que tout le monde se comprenne du premier coup — même quand ça tire de partout.
 

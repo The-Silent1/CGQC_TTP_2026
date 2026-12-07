@@ -1,5 +1,5 @@
 ---
-icon: '6'
+icon: '3'
 ---
 
 # Small-Team Tactics I

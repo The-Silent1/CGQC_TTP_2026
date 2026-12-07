@@ -2,7 +2,7 @@
 icon: '4'
 ---
 
-# CQB - Combat en Milieu Clos
+# Combat en milieu clos (CQB)
 
 Ce guide explique **comment notre communauté de gamers** mène le combat en milieu clos (*Close-Quarters Battle*). <mark style="color:$primary;">**Ce n'est en aucun cas un manuel pour le monde réel**</mark>, ni la seule bonne façon de faire.
 

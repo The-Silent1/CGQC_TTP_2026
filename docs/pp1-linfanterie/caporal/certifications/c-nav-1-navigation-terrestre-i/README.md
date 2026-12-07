@@ -11,7 +11,7 @@ tags:
 
 ## Matière
 
-* [LandNav I - Navigation terrestre](../../landnav-i-navigation-terrestre.md)
+* [Navigation terrestre](../../landnav-i-navigation-terrestre.md)
 
 ## Exercice
 

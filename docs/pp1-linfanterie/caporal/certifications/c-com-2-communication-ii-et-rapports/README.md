@@ -11,8 +11,8 @@ tags:
 
 ## Matière
 
-* [Comms II - Procédures radio](../../comms-ii-procedures-radio.md)
-* [Rapports - Contact et ACE](../../rapports-contact-et-ace.md)
+* [Procédures radio](../../comms-ii-procedures-radio.md)
+* [Rapports de contact et ACE](../../rapports-contact-et-ace.md)
 
 ## Exercice
 
