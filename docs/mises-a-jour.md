@@ -4,6 +4,8 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Mouvement et réaction au contact](pp1-linfanterie/soldat/mouvement-et-reaction-au-contact.md) : nouvelle page. Se déplacer (intervalle, skyline, le bond « je me lève, il me voit, je suis à terre »), ta vitesse (molette, Shift pour sprinter), contact léger ou lourd, réactions immédiates à une embuscade, au tir indirect et à un sniper.
+* [Travail d'équipe](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md) : le binôme au combat (Shoot, Move, Communicate avec un exemple, talking the guns, bounding en image, rompre le contact), la sécurité 360 du fireteam et ton rôle en formation.
 * [Encadrement](encadrement/README.md) : nouvelle section qui regroupe [Instructeurs](encadrement/instructeurs/README.md) et [Game Masters](encadrement/game-masters/README.md). Leurs adresses changent : les anciens liens vers ces pages ne fonctionnent plus.
 * [Exercices du Soldat](pp1-linfanterie/soldat/exercices/README.md) : le tableau de tes exercices en premier, partenaires précisés, pratique libre sur le serveur Training, drapeaux CGQC pour te téléporter d'une zone à l'autre. Les drapeaux sont aussi expliqués aux [Exercices du Cadet](pp1-linfanterie/cadet/exercices/README.md).
 * [Composition](informations-generales/composition.md) : Hoplite est un peloton de deux sections (une section est l'équivalent d'un squad américain); les fireteams de Spartan et de Typhon.
