@@ -32,6 +32,7 @@
     * [Sécurité et couverture](pp1-linfanterie/soldat/securite-couverture-et-dissimulation.md)
     * [Tir de combat](pp1-linfanterie/soldat/tir-de-combat.md)
     * [Explosifs](pp1-linfanterie/soldat/grenades-et-lance-roquettes.md)
+    * [Mouvement et réaction au contact](pp1-linfanterie/soldat/mouvement-et-reaction-au-contact.md)
     * [Travail d'équipe](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md)
     * [Exercices](pp1-linfanterie/soldat/exercices/README.md)
     * [Certifications](pp1-linfanterie/soldat/certifications/README.md)
