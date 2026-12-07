@@ -1,12 +1,12 @@
 ---
-icon: '5'
+icon: '6'
 ---
 
 # Travail d'équipe
 
 Sur le terrain, tu ne seras (pratiquement) jamais seul. Il y aura toujours quelqu'un pour te couvrir et s'occuper de toi si tu es blessé, et vice-versa.
 
-Pratique avec ton binôme sur la map de training. C'est évalué à la [C-EF-1 · E1 Travail en binôme](certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md).
+Pratique avec ton binôme sur la map de training. C'est évalué à la [C-EF-1 · E1 Travail en binôme](certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md). Ce que tu fais seul (te déplacer, réagir au contact) est sur la page [Mouvement et réaction au contact](mouvement-et-reaction-au-contact.md).
 
 ## Le binôme
 
@@ -59,6 +59,63 @@ S'il est touché ou au sol, c'est ta job de le sortir de là. Il va faire la mê
 {% endstep %}
 {% endstepper %}
 
+### Shoot, Move, Communicate
+
+<mark style="color:$primary;">**La base de tout.**</mark> Ça s'applique du binôme jusqu'à la section. C'est la version moderne du *fire and maneuver*.
+
+{% stepper %}
+{% step %}
+
+#### Shoot
+
+Dès que le contact commence, mets le **maximum de puissance de feu** sur l'ennemi le plus vite possible. C'est sous le couvert de la supériorité de feu qu'on peut bouger.
+
+Tu ne vois pas l'ennemi après un *« Contact! Droit devant! »*? Tire quand même dans la direction générale, à cadence limitée, et ajuste à mesure que l'information se précise. Toute balle vers l'ennemi crée de la suppression.
+{% endstep %}
+
+{% step %}
+
+#### Move
+
+Dès que la situation se stabilise un peu : couvert le plus proche, et continue d'engager. Ensuite, cherche une position plus avantageuse. Si tu ne manœuvres pas sur l'ennemi, c'est l'ennemi qui manœuvre sur toi.
+{% endstep %}
+
+{% step %}
+
+#### Communicate
+
+Dis clairement et rapidement ce que tu vois et ce que tu fais, surtout à ton binôme.
+{% endstep %}
+{% endstepper %}
+
+Un exemple : vous patrouillez en file. Des tirs éclatent sur votre droite.
+
+| Qui | Dit | Fait |
+| --- | --- | --- |
+| 1 | *« Contact! Droite! 50 m! »* | Les deux tirent dans la direction générale. |
+| 2 | *« Azimut 230, derrière les roches! »* | Les deux ajustent leur tir et se mettent derrière le couvert le plus proche. |
+| 1 | *« Je bouge vers les arbres! »* | 1 a repéré un meilleur couvert. |
+| 2 | *« SET! »* | 2 est prêt à couvrir. |
+| 1 | *« J'BOUGE! »* | 2 augmente sa cadence. 1 court vers les arbres. |
+| 1 | *« SET! »* | 1 est en position et reprend le feu. On recommence. |
+
+### Talking the guns
+
+Ne rechargez jamais en même temps. Ton buddy tire 2 à 4 balles, puis toi 2 à 4 balles, et ainsi de suite : l'ennemi reste sous une **pression constante**.
+
+### Le bounding
+
+Pour avancer quand le contact est probable ou en cours : un bouge pendant que l'autre couvre, puis on inverse. Chaque bond est annoncé (*« J'BOUGE! »*, puis *« SET! »* une fois en position).
+
+<figure><img src="../../.gitbook/assets/bounding.svg" alt="Bounding en binôme, vu du dessus, l'ennemi vers le haut. Un bouge pendant que l'autre couvre, chiffres dans l'ordre des bonds. Successif : A avance, B le rejoint à sa hauteur, et on recommence; plus sûr, plus lent. En alternance : B avance, A le dépasse, B dépasse A, et ainsi de suite; plus rapide."><figcaption></figcaption></figure>
+
+* **Successif** : A avance pendant que B couvre, puis B avance jusqu'à **la hauteur** de A. Le plus sûr, mais le plus lent.
+* **En alternance** : B avance et s'arrête, puis A avance et **dépasse** B. Plus rapide.
+
+### Rompre le contact
+
+Pour vous replier sous le feu, c'est le bounding à l'envers : un tire pendant que l'autre recule jusqu'au prochain couvert et annonce *« SET! »*, puis on inverse. Tirez vite pour paraître plus nombreux que vous l'êtes, et lancez un fumigène entre vous et l'ennemi si vous en avez un.
+
 ### Tirer ou porter un blessé
 
 Un blessé inconscient peut être **tiré (Drag)** ou **porté (Carry)** avec [ACE Carrying](https://anvil.acemod.org/components/carrying/). Approche-toi du blessé et utilise l'action sur son **torse** : les options `Drag` et `Carry` y apparaissent.
@@ -73,7 +130,7 @@ En portant un blessé, tu peux utiliser l'action sur la portière d'un véhicule
 
 Chaque fireteam est composé de rôles spécifiques qui varient un peu selon les besoins de la mission. La structure de base reste constante dans la grande majorité de nos opérations : un équilibre entre leadership, soutien et puissance de feu. Le fireteam travaille de concert avec l'autre fireteam, sous les ordres du HQ de la section.
 
-<mark style="color:$primary;">**Chaque membre du fireteam est responsable de couvrir son secteur.**</mark>
+<mark style="color:$primary;">**Chaque membre du fireteam est responsable de couvrir son secteur.**</mark> Dès que le fireteam s'arrête, chacun couvre la zone devant lui (environ de 10 h à 2 h), un angle différent de ses voisins : avec le radar DUI, formez un cercle d'armes pointées vers l'extérieur. Si ton TL t'assigne un secteur précis, c'est celui-là que tu couvres.
 
 <figure><img src="../../.gitbook/assets/fireteam-secteurs.svg" alt="Fireteam en sécurité, vu du dessus : le Team Leader couvre l'avant, le 2iC/MG la droite, le Spécialiste l'arrière et le Rifleman la gauche. Chaque secteur touche celui du voisin : tout le tour est couvert."><figcaption></figcaption></figure>
 
@@ -103,6 +160,15 @@ Le binôme du 2iC. Il transporte souvent des munitions supplémentaires pour la 
 * **Ingénieur** : réparation des véhicules et/ou explosifs selon le rôle. Souvent un choix naturel pour le conducteur.
 
 Pour la description complète de chaque rôle, voir [Rôles](../../informations-generales/roles.md).
+
+### En formation
+
+Ton TL choisit la formation (file, wedge, en ligne...). Toi :
+
+* Maintiens un **intervalle** approprié.
+* **Dis-le** si tu as de la difficulté à suivre.
+* **Couvre** ton secteur.
+* Avance à **la même vitesse** que le reste de l'équipe.
 
 ***
 
