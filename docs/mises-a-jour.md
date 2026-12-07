@@ -4,7 +4,9 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
-* Certifications et qualifications : code d'abord (ex. [C-MED-1 · Médical I](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md), [Q-MB · Qualification Militaire de Base](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md)) dans le sommaire, les pages et les diagrammes de progression. Les exercices portent un code court sous leur certification (E1 · Soins individuels); côté instructeurs, ils sont regroupés sous chaque certification.
+* [Qualifications](pp1-linfanterie/cadet/qualifications/README.md) (Cadet) : définition d'une qualification, ce que confirme la Q-MB, lien vers la [Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md). Q-MB : certifications en cartes seulement, l'instructeur vérifie le nouveau nom de Soldat, dépannage clarifié en cas d'échec.
+
+* Certifications et qualifications : code d'abord (ex. [C-MED-1 · Médical I](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md), [Q-MB · Qualification Militaire de Base](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md)) dans le sommaire, les pages et les diagrammes de progression. Les exercices portent un code court sous leur certification (E1 · Soins individuels) et le code complet ailleurs (C-MED-1-E1 · Soins individuels dans la section Instructeurs).
 
 * Exercices de [Médical I · C-MED-1](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](pp1-linfanterie/cadet/certifications/c-com-1-communication-i/README.md) : lieu Formation médicale pour le médical, scénarios alignés sur Med I, MARCH complet avec circulation et CPR, notes instructeur fusionnées, présentation uniforme.
 

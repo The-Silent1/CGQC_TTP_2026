@@ -21,9 +21,6 @@ tags:
 
 ### Certifications
 
-* [ ] C-MED-1 · Médical I
-* [ ] C-COM-1 · Communication I
-
 {% content-ref url="../certifications/c-med-1-medical-i/" %}
 [c-med-1-medical-i](../certifications/c-med-1-medical-i/)
 {% endcontent-ref %}
@@ -35,7 +32,7 @@ tags:
 ## Réussite
 
 1. Promotion automatique → Soldat
-2. Faire changer le nom du joueur in-game pour: **Sdt. NomDeFamille**
+2. Vérifier que le joueur s'est renommé in-game : <mark style="color:$primary;">**Sdt. NomDeFamille**</mark>
 3. Entrée de la qualification dans la fiche personnelle
 4. Changement du nom sur Discord + ajouter dans "Soldats" pour l'accès aux channels Discord
 
@@ -43,5 +40,5 @@ tags:
 
 Reprise de l'évaluation à une date ultérieure. Les certifications réussies restent acquises.
 
-Assistance pour troubleshooting si l'instructeur n'a pas réussi à faire fonctionner le micro ou le jeu du joueur.
+Si le micro ou le jeu ne fonctionne pas, l'instructeur aide au dépannage avant la reprise.
 
