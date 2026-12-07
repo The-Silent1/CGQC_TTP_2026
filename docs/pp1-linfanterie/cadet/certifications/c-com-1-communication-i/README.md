@@ -7,7 +7,7 @@ tags:
   - cadet
 ---
 
-# Communication I · C-COM-1
+# C-COM-1 · Communication I
 
 ## Matière
 
@@ -27,4 +27,4 @@ Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'
 
 ## Requise pour
 
-* [Qualification Militaire de Base · Q-MB](../../qualifications/q-mb-qualification-militaire-de-base.md)
+* [Q-MB · Qualification Militaire de Base](../../qualifications/q-mb-qualification-militaire-de-base.md)

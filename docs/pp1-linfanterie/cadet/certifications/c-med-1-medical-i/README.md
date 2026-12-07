@@ -7,7 +7,7 @@ tags:
   - cadet
 ---
 
-# Médical I · C-MED-1
+# C-MED-1 · Médical I
 
 ## Matière
 
@@ -35,4 +35,4 @@ Expire après 6 mois. Elle doit être renouvelée pour rester valide.
 
 ## Requise pour
 
-* [Qualification Militaire de Base · Q-MB](../../qualifications/q-mb-qualification-militaire-de-base.md)
+* [Q-MB · Qualification Militaire de Base](../../qualifications/q-mb-qualification-militaire-de-base.md)

@@ -29,9 +29,9 @@ Selon la map, l'arsenal est disponible à chaque station ou dans une armurerie c
 
 | Exercice | Où | Partenaire |
 | --- | --- | --- |
-| [Soins individuels · C-MED-1-E1](../certifications/c-med-1-medical-i/c-med-1-e1-soins-individuels.md) | Formation médicale | Seul ou en binôme |
-| [Secours au blessé · C-MED-1-E2](../certifications/c-med-1-medical-i/c-med-1-e2-secours-au-blesse.md) | Formation médicale | Seul ou en binôme |
-| [Communication · C-COM-1-E1](../certifications/c-com-1-communication-i/c-com-1-e1-communication.md) | N'importe où | Requis |
+| [C-MED-1-E1 · Soins individuels](../certifications/c-med-1-medical-i/c-med-1-e1-soins-individuels.md) | Formation médicale | Seul ou en binôme |
+| [C-MED-1-E2 · Secours au blessé](../certifications/c-med-1-medical-i/c-med-1-e2-secours-au-blesse.md) | Formation médicale | Seul ou en binôme |
+| [C-COM-1-E1 · Communication](../certifications/c-com-1-communication-i/c-com-1-e1-communication.md) | N'importe où | Requis |
 
 {% hint style="info" %}
 Pour un exercice qui demande un partenaire : un autre Cadet, ou un instructeur via <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.

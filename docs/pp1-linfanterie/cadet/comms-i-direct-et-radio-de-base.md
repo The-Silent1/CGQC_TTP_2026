@@ -114,5 +114,5 @@ Avant de parler sur la radio, demande-toi si l'information est **pertinente pour
 En cas d'urgence, tu peux **changer la fréquence** de ta radio pour communiquer avec une autre section.
 
 {% hint style="info" %}
-Cette matière est évaluée à la certification [Communication I · C-COM-1](certifications/c-com-1-communication-i/README.md).
+Cette matière est évaluée à la certification [C-COM-1 · Communication I](certifications/c-com-1-communication-i/README.md).
 {% endhint %}

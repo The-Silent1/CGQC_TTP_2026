@@ -53,8 +53,8 @@ Lis les pages dans l'ordre :
 5. [Comms I - Direct et Radio de base](comms-i-direct-et-radio-de-base.md)
 6. [Med I - Les premiers soins](med-i-les-premiers-soins.md)
 7. [Exercices](exercices/README.md)
-8. [Certifications](certifications/README.md) : [Médical I · C-MED-1](certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](certifications/c-com-1-communication-i/README.md), avec leurs exercices
-9. [Qualification Militaire de Base · Q-MB](qualifications/q-mb-qualification-militaire-de-base.md)
+8. [Certifications](certifications/README.md) : [C-MED-1 · Médical I](certifications/c-med-1-medical-i/README.md) et [C-COM-1 · Communication I](certifications/c-com-1-communication-i/README.md), avec leurs exercices
+9. [Q-MB · Qualification Militaire de Base](qualifications/q-mb-qualification-militaire-de-base.md)
 10. [Promotion: Soldat](promotion-soldat.md)
 
 La page [Optionnel - Profil Custom](optionel-profil-custom.md) n'est pas obligatoire.

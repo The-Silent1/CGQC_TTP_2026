@@ -4,6 +4,8 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261206
 
+* Certifications et qualifications : code d'abord (ex. [C-MED-1 · Médical I](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md), [Q-MB · Qualification Militaire de Base](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md)) dans le sommaire, les pages et les diagrammes de progression. Les exercices portent un code court sous leur certification (E1 · Soins individuels); côté instructeurs, ils sont regroupés sous chaque certification.
+
 * Exercices de [Médical I · C-MED-1](pp1-linfanterie/cadet/certifications/c-med-1-medical-i/README.md) et [Communication I · C-COM-1](pp1-linfanterie/cadet/certifications/c-com-1-communication-i/README.md) : lieu Formation médicale pour le médical, scénarios alignés sur Med I, MARCH complet avec circulation et CPR, notes instructeur fusionnées, présentation uniforme.
 
 * [Exercices](pp1-linfanterie/cadet/exercices/README.md) (Cadet) : zones de la map de training (Camp Lacorne), maps selon la période, tableau des exercices du Cadet (lieu, partenaire).

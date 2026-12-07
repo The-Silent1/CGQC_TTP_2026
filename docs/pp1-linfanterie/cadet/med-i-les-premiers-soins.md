@@ -185,5 +185,5 @@ Une fois que check pulse retourne plus que 0, tu peux arrêter le CPR. Place la 
 [https://anvil.acemod.org/dev/components/medical/#ace-medical-core](https://anvil.acemod.org/dev/components/medical/#ace-medical-core)
 
 {% hint style="info" %}
-Cette matière est évaluée à la certification [Médical I · C-MED-1](certifications/c-med-1-medical-i/README.md).
+Cette matière est évaluée à la certification [C-MED-1 · Médical I](certifications/c-med-1-medical-i/README.md).
 {% endhint %}

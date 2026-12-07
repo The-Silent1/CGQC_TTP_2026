@@ -9,7 +9,7 @@ tags:
   - cadet
 ---
 
-# Communication · C-COM-1-E1
+# E1 · Communication
 
 ## Lieu
 

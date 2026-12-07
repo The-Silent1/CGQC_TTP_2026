@@ -10,7 +10,7 @@ tags:
   - cadet
 ---
 
-# Secours au blessé · C-MED-1-E2
+# E2 · Secours au blessé
 
 ## Lieu
 

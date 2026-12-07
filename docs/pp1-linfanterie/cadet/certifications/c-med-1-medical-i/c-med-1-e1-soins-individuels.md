@@ -10,7 +10,7 @@ tags:
   - cadet
 ---
 
-# Soins individuels · C-MED-1-E1
+# E1 · Soins individuels
 
 ## Lieu
 

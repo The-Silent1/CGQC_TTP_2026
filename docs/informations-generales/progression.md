@@ -14,9 +14,9 @@ La progression repose sur quatre niveaux. Chacun est fait du précédent.
 
 | Niveau        | Ce que c'est                                                        | Exemple                        |
 | ------------- | ------------------------------------------------------------------- | ------------------------------ |
-| Exercice      | Une tâche précise, pour pratiquer ou se préparer.                   | Soins individuels · C-MED-1-E1 |
-| Certification | Une compétence, évaluée par un instructeur. Elle regroupe un ou plusieurs exercices. | Médical I · C-MED-1 |
-| Qualification | Des certifications et des critères. Elle débloque un rang.          | Qualification Militaire de Base · Q-MB       |
+| Exercice      | Une tâche précise, pour pratiquer ou se préparer.                   | C-MED-1-E1 · Soins individuels |
+| Certification | Une compétence, évaluée par un instructeur. Elle regroupe un ou plusieurs exercices. | C-MED-1 · Médical I |
+| Qualification | Des certifications et des critères. Elle débloque un rang.          | Q-MB · Qualification Militaire de Base       |
 | Rang          | Le résultat de la qualification.                                    | Soldat                         |
 
 ### Exercices
@@ -41,10 +41,10 @@ Les certifications médicales, Plongeur de combat et Parachute expirent après 6
 Une qualification regroupe les certifications et les critères nécessaires pour passer au rang suivant. Les critères sont ce qui ne s'évalue pas en certification : l'âge, le setup, l'ancienneté, la décision des officiers.
 
 {% hint style="info" %}
-**Exemple : Qualification Militaire de Base · Q-MB**
+**Exemple : Q-MB · Qualification Militaire de Base**
 
-* Médical I · C-MED-1 (2 exercices)
-* Communication I · C-COM-1 (1 exercice)
+* C-MED-1 · Médical I (2 exercices)
+* C-COM-1 · Communication I (1 exercice)
 * Critères : 16 ans et plus, setup fonctionnel, nom Cdt.
 
 Résultat : promotion au rang de Soldat.

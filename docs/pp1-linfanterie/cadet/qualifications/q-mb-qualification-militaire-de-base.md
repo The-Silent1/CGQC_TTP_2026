@@ -8,7 +8,7 @@ tags:
   - cadet
 ---
 
-# Qualification Militaire de Base · Q-MB
+# Q-MB · Qualification Militaire de Base
 
 ## Exigences
 
@@ -21,8 +21,8 @@ tags:
 
 ### Certifications
 
-* [ ] Médical I · C-MED-1
-* [ ] Communication I · C-COM-1
+* [ ] C-MED-1 · Médical I
+* [ ] C-COM-1 · Communication I
 
 {% content-ref url="../certifications/c-med-1-medical-i/" %}
 [c-med-1-medical-i](../certifications/c-med-1-medical-i/)
