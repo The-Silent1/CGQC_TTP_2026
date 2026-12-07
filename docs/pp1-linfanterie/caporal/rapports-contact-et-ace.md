@@ -2,7 +2,7 @@
 icon: '2'
 ---
 
-# Rapports - Contact et ACE
+# Rapports de contact et ACE
 
 Deux rapports standardisés que tout le monde doit connaître par cœur. Ils rendent les réponses uniformes et faciles à traiter pour un leader occupé.
 

@@ -1,7 +1,8 @@
 ---
 description: >-
-  Bouger, couvrir et communiquer avec ton binôme, jusque sous le feu. Première
-  certification de l'équipe de feu : le binôme, avant le fireteam au Caporal.
+  Bouger, couvrir et communiquer avec ton binôme, jusque sous le feu.
+  Small-Team Tactics I : le binôme, avant le fireteam au Caporal (Small-Team
+  Tactics II).
 tags:
   - certification
   - soldat

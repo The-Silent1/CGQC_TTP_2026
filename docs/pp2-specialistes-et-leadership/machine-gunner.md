@@ -75,7 +75,7 @@ L'assistant du MG :
 
 ## Travailler avec l'autre MG
 
-Avec deux fireteams, les deux MG **alternent** leurs rafales (*talking the guns*) pour garder une pression constante et ne jamais recharger en même temps. Voir [Small-Team Tactics I](../pp1-linfanterie/caporal/small-team-tactics-i.md#talking-the-guns).
+Avec deux fireteams, les deux MG **alternent** leurs rafales (*talking the guns*) pour garder une pression constante et ne jamais recharger en même temps. Voir [Small-Team Tactics II](../pp1-linfanterie/caporal/small-team-tactics-i.md#talking-the-guns).
 
 ***
 

@@ -7,11 +7,11 @@ tags:
   - caporal
 ---
 
-# C-EF-2 · Small-Team Tactics I
+# C-EF-2 · Small-Team Tactics II
 
 ## Matière
 
-* [Small-Team Tactics I](../../small-team-tactics-i.md)
+* [Small-Team Tactics II](../../small-team-tactics-i.md)
 
 ## Exercice
 

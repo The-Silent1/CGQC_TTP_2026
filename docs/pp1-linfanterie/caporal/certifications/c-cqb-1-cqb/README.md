@@ -11,7 +11,7 @@ tags:
 
 ## Matière
 
-* [CQB - Combat en milieu clos](../../cqb-combat-en-milieu-clos.md)
+* [Combat en milieu clos (CQB)](../../cqb-combat-en-milieu-clos.md)
 
 ## Exercice
 

@@ -75,4 +75,4 @@ Applique le dernier ordre reçu jusqu'à ce que le SL t'en donne un nouveau. Ren
 ## Plus d'information
 
 * [Team Leader](team-leader.md)
-* [Small-Team Tactics I](../pp1-linfanterie/caporal/small-team-tactics-i.md)
+* [Small-Team Tactics II](../pp1-linfanterie/caporal/small-team-tactics-i.md)

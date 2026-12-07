@@ -3,9 +3,9 @@ icon: chess-board
 hidden: true
 ---
 
-# Small-Team Tactics III
+# Small-Team Tactics IV
 
-La manœuvre au niveau de l'**escouade** : deux fireteams ou plus, un HQ, et parfois des éléments de soutien. Les principes sont les mêmes qu'en [Small-Team Tactics II](../pp2-specialistes-et-leadership/small-team-tactics-ii.md) — base de feu et manœuvre — mais à plus grande échelle, avec plus de coordination.
+La manœuvre au niveau de l'**escouade** : deux fireteams ou plus, un HQ, et parfois des éléments de soutien. Les principes sont les mêmes qu'en [Small-Team Tactics III](../pp2-specialistes-et-leadership/small-team-tactics-ii.md) — base de feu et manœuvre — mais à plus grande échelle, avec plus de coordination.
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — La section 5.3 de la doc OneNote n'a pas pu être extraite. Brouillon basé sur la doctrine générale.
 
@@ -81,4 +81,4 @@ Voir aussi [Objectifs Typiques - Défense](../references/objectifs-typiques.md).
 ## Plus d'information
 
 * [Objectifs Typiques](../references/objectifs-typiques.md)
-* [Small-Team Tactics II](../pp2-specialistes-et-leadership/small-team-tactics-ii.md)
+* [Small-Team Tactics III](../pp2-specialistes-et-leadership/small-team-tactics-ii.md)

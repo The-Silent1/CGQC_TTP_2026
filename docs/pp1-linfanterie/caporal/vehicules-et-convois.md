@@ -1,8 +1,8 @@
 ---
-icon: '3'
+icon: '6'
 ---
 
-# Véhicules et Convois
+# Véhicules et convois
 
 Les convois sont un élément clé de nos opérations : transport des troupes, logistique, mobilité. Chaque rôle demande une coordination précise.
 

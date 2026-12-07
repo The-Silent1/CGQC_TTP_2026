@@ -3,9 +3,9 @@ icon: people-group
 hidden: true
 ---
 
-# Small-Team Tactics II
+# Small-Team Tactics III
 
-[Small-Team Tactics I](../pp1-linfanterie/caporal/small-team-tactics-i.md) t'a appris à bouger et combattre **dans** un fireteam. Ici, on voit comment le fireteam **manœuvre** comme élément : réagir au contact, attaquer, rompre le contact. C'est le point de vue du 2iC et du TL.
+[Small-Team Tactics II](../pp1-linfanterie/caporal/small-team-tactics-i.md) t'a appris à bouger et combattre **dans** un fireteam. Ici, on voit comment le fireteam **manœuvre** comme élément : réagir au contact, attaquer, rompre le contact. C'est le point de vue du 2iC et du TL.
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — La section 4.2 de la doc OneNote (12 pages) n'a pas pu être extraite. Ce brouillon est basé sur les principes de base des drills d'infanterie : à comparer avec l'original et à compléter.
 

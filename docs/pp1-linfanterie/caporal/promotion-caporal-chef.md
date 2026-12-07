@@ -12,7 +12,7 @@ Ta promotion Caporal → Caporal-Chef demande les deux qualifications du Caporal
 
 Tu es maintenant un membre complet de ton fireteam : tu communiques selon les procédures, tu manœuvres avec ton équipe, tu entres dans un bâtiment, tu te diriges sans point sur la carte et tu tiens ton poste dans un convoi.
 
-Comme Caporal-Chef, tu as accès à de nouveaux rôles : Light/Heavy Machine Gunner, Marksman, Squad Engineer et Squad Medic (voir [Rangs](../../informations-generales/rangs.md)).
+Comme Caporal-Chef, tu as accès à de nouveaux rôles : Light/Heavy Machine Gunner, Marksman, Anti-Tank MAT/HAT, Combat Lifesaver et Combat Engineer (voir [Rangs](../../informations-generales/rangs.md)).
 
 Renomme-toi in-game au format standard : <mark style="color:$primary;">**CplC. TonNom**</mark>. Ton nom Discord est changé pour toi.
 

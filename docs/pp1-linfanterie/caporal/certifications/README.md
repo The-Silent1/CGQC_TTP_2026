@@ -8,8 +8,8 @@ Une certification atteste que tu maîtrises une compétence. Son exercice sert �
 
 Pour la [Q-EF · Équipe de feu](../qualifications/q-ef-equipe-de-feu.md), avec ton fireteam :
 
-{% content-ref url="c-ef-2-small-team-tactics-i/" %}
-[c-ef-2-small-team-tactics-i](c-ef-2-small-team-tactics-i/)
+{% content-ref url="c-ef-2-small-team-tactics-ii/" %}
+[c-ef-2-small-team-tactics-ii](c-ef-2-small-team-tactics-ii/)
 {% endcontent-ref %}
 
 {% content-ref url="c-cqb-1-cqb/" %}

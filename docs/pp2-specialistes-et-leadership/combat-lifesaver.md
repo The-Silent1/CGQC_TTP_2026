@@ -85,5 +85,5 @@ Le CLS applique la même séquence que tout le monde — [MARCH](../pp1-linfante
 ## Plus d'information
 
 * [Med I - Les premiers soins](../pp1-linfanterie/cadet/med-i-les-premiers-soins.md)
-* [Med-II - Soins et Évacuation](../pp1-linfanterie/caporal/med-ii-soins-et-evacuation.md)
+* [Soins et évacuation](med-ii-soins-et-evacuation.md)
 * <https://anvil.acemod.org/components/medical/>

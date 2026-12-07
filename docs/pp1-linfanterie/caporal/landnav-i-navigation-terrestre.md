@@ -1,8 +1,8 @@
 ---
-icon: '8'
+icon: '5'
 ---
 
-# LandNav I - Navigation Terrestre
+# Navigation terrestre
 
 Dans Reforger, <mark style="color:$primary;">**ta position n'est pas affichée sur la carte**</mark>. Tu dois savoir où tu es avec la carte, la boussole et le terrain. C'est une compétence de base pour tout le monde — pas seulement pour les leaders.
 

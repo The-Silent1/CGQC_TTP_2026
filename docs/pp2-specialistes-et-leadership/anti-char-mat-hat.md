@@ -1,16 +1,17 @@
 ---
-icon: '7'
+icon: rocket
+hidden: true
 ---
 
-# Anti-Char MAT/HAT
+# Anti-char MAT/HAT
 
-Comme Caporal, tu as accès aux lanceurs antichar de **moyenne** et **haute** portée. Ils demandent plus de préparation que le LAT jetable, mais ils règlent des problèmes que le LAT ne peut pas régler.
+Comme Caporal-Chef, tu as accès aux lanceurs antichar de **moyenne** et **haute** portée. Ils demandent plus de préparation que le LAT jetable, mais ils règlent des problèmes que le LAT ne peut pas régler.
 
 ## Les catégories de lanceurs
 
 | Catégorie | Nom     | Description                                                                                       |
 | --------- | ------- | ------------------------------------------------------------------------------------------------- |
-| **LAT**   | Light   | Lanceur de base, généralement jetable. L'arme antichar de base du Rifleman. Voir [Explosifs](../soldat/grenades-et-lance-roquettes.md). |
+| **LAT**   | Light   | Lanceur de base, généralement jetable. L'arme antichar de base du Rifleman. Voir [Explosifs](../pp1-linfanterie/soldat/grenades-et-lance-roquettes.md). |
 | **MAT**   | Medium  | Généralement réutilisable et non guidé. Vient parfois avec un télémètre et une optique graduée pour viser avec précision. |
 | **HAT**   | Heavy   | L'antichar ultime. Souvent avec un système de guidage intégré.                                     |
 
@@ -26,7 +27,7 @@ Comme Caporal, tu as accès aux lanceurs antichar de **moyenne** et **haute** po
 
 ### Le backblast
 
-Même règle que pour le LAT, sans exception. Voir la [procédure de backblast](../soldat/grenades-et-lance-roquettes.md#le-backblast).
+Même règle que pour le LAT, sans exception. Voir la [procédure de backblast](../pp1-linfanterie/soldat/grenades-et-lance-roquettes.md#le-backblast).
 
 *« CLEAR BACKBLAST! »* → *« BACKBLAST CLEAR! »* → *« ROCKET! ROCKET! ROCKET! »*
 
