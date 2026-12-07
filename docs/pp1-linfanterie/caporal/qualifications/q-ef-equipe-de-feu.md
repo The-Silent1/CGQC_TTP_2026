@@ -1,7 +1,7 @@
 ---
 description: >-
   La Q-EF confirme que tu travailles avec ton fireteam : manœuvrer en
-  formation, entrer dans un bâtiment et communiquer sur la radio. Avec la
+  formation, communiquer sur la radio et entrer dans un bâtiment. Avec la
   Q-NT, elle mène au rang de Caporal-Chef.
 tags:
   - qualification
@@ -18,12 +18,12 @@ tags:
 [c-ef-2-small-team-tactics-ii](../certifications/c-ef-2-small-team-tactics-ii/)
 {% endcontent-ref %}
 
-{% content-ref url="../certifications/c-cqb-1-cqb/" %}
-[c-cqb-1-cqb](../certifications/c-cqb-1-cqb/)
-{% endcontent-ref %}
-
 {% content-ref url="../certifications/c-com-2-communication-ii-et-rapports/" %}
 [c-com-2-communication-ii-et-rapports](../certifications/c-com-2-communication-ii-et-rapports/)
+{% endcontent-ref %}
+
+{% content-ref url="../certifications/c-cqb-1-cqb/" %}
+[c-cqb-1-cqb](../certifications/c-cqb-1-cqb/)
 {% endcontent-ref %}
 
 ## Réussite

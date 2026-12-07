@@ -11,8 +11,8 @@ Les exercices du Caporal se font en fireteam, parfois à plusieurs fireteams, la
 | Exercice | Où | Partenaire |
 | --- | --- | --- |
 | [C-EF-2-E1 · Small-Team Tactics](../certifications/c-ef-2-small-team-tactics-ii/c-ef-2-e1-small-team-tactics.md) | Terrain ouvert avec couverts | Fireteam, instructeur requis |
-| [C-CQB-1-E1 · CQB](../certifications/c-cqb-1-cqb/c-cqb-1-e1-cqb.md) | Bâtiment ou maison de tir | Fireteam, instructeur requis |
 | [C-COM-2-E1 · Communication et rapports](../certifications/c-com-2-communication-ii-et-rapports/c-com-2-e1-communication-et-rapports.md) | N'importe où | Fireteam, instructeur requis |
+| [C-CQB-1-E1 · CQB](../certifications/c-cqb-1-cqb/c-cqb-1-e1-cqb.md) | Bâtiment ou maison de tir | Fireteam, instructeur requis |
 | [C-NAV-1-E1 · Navigation terrestre](../certifications/c-nav-1-navigation-terrestre-i/c-nav-1-e1-navigation-terrestre.md) | Terrain varié | Seul ou en binôme, instructeur requis |
 | [C-VEH-1-E1 · Convoi](../certifications/c-veh-1-convoi/c-veh-1-e1-convoi.md) | Réseau routier | Deux fireteams et trois véhicules, instructeur requis |
 
