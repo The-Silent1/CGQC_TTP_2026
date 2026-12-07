@@ -4,7 +4,7 @@ icon: medal
 
 # Promotion : Caporal
 
-Ta promotion Soldat → Caporal demande la [Q-SDT](qualifications/q-sdt-qualification-de-soldat.md) : ses deux certifications, deux mois de présence (environ 8 opérations) et la décision des officiers. Quand tu penses être prêt pour une certification, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
+Ta promotion Soldat → Caporal demande la [Q-SDT](qualifications/q-sdt-qualification-de-soldat.md) : ses sept certifications, deux mois de présence (environ 8 opérations) et la décision des officiers. Quand tu penses être prêt pour une certification, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
 
 ## Good job Viper!
 
