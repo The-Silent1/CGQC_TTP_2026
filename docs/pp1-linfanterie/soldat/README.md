@@ -40,9 +40,9 @@ tags:
 
 Tu rejoins maintenant les missions comme Soldat. Ta tâche principale : rester avec ton binôme et exécuter ensemble les ordres de ton Team Leader. Le reste vient avec l'expérience.
 
-Ton objectif en tant que Soldat : lire ce chapitre et obtenir la <mark style="color:$primary;">**Qualification de Soldat (Q-SDT)**</mark>. Elle se fait en deux étapes : d'abord toi seul (C-SI-1 · Soldat individuel), puis avec ton binôme (C-EF-1 · Binôme).
+Ton objectif en tant que Soldat : lire ce chapitre et obtenir la <mark style="color:$primary;">**Qualification de Soldat (Q-SDT)**</mark>. Elle regroupe tes certifications d'armes et le parcours d'obstacles, passés sur les parcours de Fort Stewart, puis la C-SI-1 · Soldat individuel (toi seul) et la C-EF-1 · Binôme (avec ton binôme).
 
-<figure><img src="../../.gitbook/assets/progression-soldat.svg" alt="Progression de Soldat à Caporal : critères, Q-SDT, certifications C-SI-1 et C-EF-1"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/progression-soldat.svg" alt="Progression de Soldat à Caporal : critères, Q-SDT et ses sept certifications (fusil, pistolet, grenades, lance-roquettes léger, parcours d'obstacles, Soldat individuel, Binôme)"><figcaption></figcaption></figure>
 
 Les critères pour devenir Caporal sont sur la page [Promotion : Caporal](promotion-caporal.md).
 
@@ -57,13 +57,13 @@ Lis les pages dans l'ordre :
 5. [Mouvement et réaction au contact](mouvement-et-reaction-au-contact.md)
 6. [Travail d'équipe](le-binome-et-le-fireteam.md)
 7. [Exercices](exercices/README.md)
-8. [Certifications](certifications/README.md) : [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-EF-1 · Binôme](certifications/c-ef-1-binome/README.md), avec leurs exercices
+8. [Certifications](certifications/README.md) : les certifications d'armes, le parcours d'obstacles, [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-EF-1 · Binôme](certifications/c-ef-1-binome/README.md), avec leurs exercices
 9. [Q-SDT · Qualification de Soldat](qualifications/q-sdt-qualification-de-soldat.md)
 10. [Promotion : Caporal](promotion-caporal.md)
 
 ## Seul ou avec un instructeur
 
-Comme au Cadet, les exercices servent à pratiquer; l'évaluation se fait à la certification, avec un instructeur. La plupart des exercices du Soldat demandent un partenaire : ils se font souvent pendant les soirées d'entraînement de groupe (FTX), qui remplacent parfois la mission du mercredi.
+Comme au Cadet, les exercices servent à pratiquer; l'évaluation se fait à la certification, avec un instructeur ou sur les parcours de qualification de Fort Stewart. La plupart des exercices du Soldat demandent un partenaire : ils se font souvent pendant les soirées d'entraînement de groupe (FTX), qui remplacent parfois la mission du mercredi.
 
 {% hint style="info" %}
 Pour un exercice, ton évaluation ou toute question : écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.

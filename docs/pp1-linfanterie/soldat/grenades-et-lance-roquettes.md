@@ -6,7 +6,7 @@ icon: '4'
 
 Deux outils que chaque soldat doit savoir utiliser, et surtout utiliser **sans blesser ses coéquipiers** : la grenade et le lance-roquettes léger.
 
-Pratique au champ de tir de la map de training, seul ou avec ton binôme. C'est évalué à la [C-SI-1 · E3 Grenades et LAT](certifications/c-si-1-soldat-individuel/c-si-1-e3-grenades-et-lat.md).
+Pratique au champ de tir de la map de training, seul ou avec ton binôme. C'est évalué à la [C-WEP-GRE · Grenades](certifications/c-wep-gre-grenades/README.md) et à la [C-WEP-LAT · Lance-roquettes léger](certifications/c-wep-lat-lance-roquettes-leger/README.md).
 
 ## Les grenades
 

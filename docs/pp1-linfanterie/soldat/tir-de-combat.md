@@ -6,7 +6,7 @@ icon: '3'
 
 Cliquer sur la souris, c'est facile. Tout le monde peut faire des pew-pews partout. Ce qui compte, c'est d'**atteindre sa cible**, ou au moins d'être assez proche pour avoir un effet. Ça demande du savoir-faire, de la pratique et des compétences.
 
-Pratique au champ de tir de la map de training, seul ou avec ton binôme. Ce tir est évalué à la [C-SI-1 · E1 Tir de combat](certifications/c-si-1-soldat-individuel/c-si-1-e1-tir-de-combat.md).
+Pratique au champ de tir de la map de training, seul ou avec ton binôme. Ce tir est évalué à la [C-WEP-RIF · Fusil](certifications/c-wep-rif-fusil/README.md).
 
 ***
 
@@ -172,7 +172,7 @@ Le pistolet est ton arme de dépannage, pas ton arme principale. Il est dans le 
 
 Il n'est efficace qu'à courte distance. Dès que la menace est réglée, range-le et recharge ton arme principale.
 
-Il est évalué à la [C-SI-1 · E1 Tir de combat](certifications/c-si-1-soldat-individuel/c-si-1-e1-tir-de-combat.md), avec la qualification pistolet de Fort Stewart.
+Il est évalué à la [C-WEP-PIS · Pistolet](certifications/c-wep-pis-pistolet/README.md).
 
 ***
 
