@@ -52,10 +52,10 @@ Les critères pour devenir Caporal sont sur la page [Promotion: Caporal](promoti
 Lis les pages dans l'ordre :
 
 1. [Déroulement d'une mission](deroulement-d-une-mission.md)
-2. [Le Binôme et le Fireteam](le-binome-et-le-fireteam.md)
-3. [Sécurité, Couverture et Dissimulation](securite-couverture-et-dissimulation.md)
-4. [Tir de Combat](tir-de-combat.md)
-5. [Grenades et Lance-roquettes](grenades-et-lance-roquettes.md)
+2. [Sécurité, Couverture et Dissimulation](securite-couverture-et-dissimulation.md)
+3. [Tir de Combat](tir-de-combat.md)
+4. [Grenades et Lance-roquettes](grenades-et-lance-roquettes.md)
+5. [Le Binôme et le Fireteam](le-binome-et-le-fireteam.md)
 6. [Exercices](exercices/README.md)
 7. [Certifications](certifications/README.md) : [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-EF-1 · Binôme](certifications/c-ef-1-binome/README.md), avec leurs exercices
 8. [Q-SDT · Qualification de Soldat](qualifications/q-sdt-qualification-de-soldat.md)

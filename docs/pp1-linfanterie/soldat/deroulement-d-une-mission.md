@@ -93,12 +93,12 @@ Au-delà de ta capacité à tirer, tu dois connaître plusieurs aspects du jeu p
 
 <mark style="color:$primary;">**Reste avec ton binôme.**</mark> Tu es responsable de le protéger et de lui donner les premiers soins. S'il reste silencieux trop longtemps : inquiète-toi.
 
-{% content-ref url="le-binome-et-le-fireteam.md" %}
-[le-binome-et-le-fireteam.md](le-binome-et-le-fireteam.md)
-{% endcontent-ref %}
-
 {% content-ref url="securite-couverture-et-dissimulation.md" %}
 [securite-couverture-et-dissimulation.md](securite-couverture-et-dissimulation.md)
+{% endcontent-ref %}
+
+{% content-ref url="le-binome-et-le-fireteam.md" %}
+[le-binome-et-le-fireteam.md](le-binome-et-le-fireteam.md)
 {% endcontent-ref %}
 {% endstep %}
 
