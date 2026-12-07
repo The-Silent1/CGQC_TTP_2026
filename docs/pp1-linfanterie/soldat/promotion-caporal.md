@@ -12,7 +12,7 @@ Ta promotion Soldat → Caporal demande la [Q-SDT](qualifications/q-sdt-qualific
 
 Tu es maintenant un membre fiable de ton fireteam. Tu connais ton binôme, tu sais où sont tes alliés, et tu sais quand — et comment — tirer.
 
-Comme Caporal, tu auras quelques responsabilités de plus envers les nouveaux membres, et accès à plus de rôles : Grenadier, MAT, Gunner, Driver. Le chapitre Caporal couvre la communication avancée, les véhicules et les convois, le CQB, la navigation et la conduite d'un fireteam.
+Comme Caporal, tu auras quelques responsabilités de plus envers les nouveaux membres, et accès à plus de rôles : Grenadier, AT, Combat Engineer, Combat Lifesaver, Gunner, Driver. Le chapitre Caporal couvre la communication avancée, les véhicules et les convois, le CQB, la navigation et la conduite d'un fireteam.
 
 Renomme-toi in-game au format standard : <mark style="color:$primary;">**Cpl. TonNom**</mark>. Ton nom Discord est changé pour toi; tes accès restent les mêmes.
 
