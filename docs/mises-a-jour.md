@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Exercices du Soldat](pp1-linfanterie/soldat/exercices/README.md) : le tableau de tes exercices en premier, partenaires précisés, pratique libre sur le serveur Training, drapeaux CGQC pour te téléporter d'une zone à l'autre. Les drapeaux sont aussi expliqués aux [Exercices du Cadet](pp1-linfanterie/cadet/exercices/README.md).
 * [Composition](informations-generales/composition.md) : Hoplite est un peloton de deux sections (une section est l'équivalent d'un squad américain); les fireteams de Spartan et de Typhon.
 * [Travail d'équipe](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md) (anciennement Le Binôme et le Fireteam) : du plus petit au plus grand (binôme, fireteam, section), « escouade » devient « section » comme dans Composition, organigramme de la section et secteurs du fireteam en image, lien vers la C-EF-1 · E1.
 * [Explosifs](pp1-linfanterie/soldat/grenades-et-lance-roquettes.md) (anciennement Grenades et Lance-roquettes) : comment lancer une grenade, les flashbangs, annonces en image, le M72 LAW prêt à tirer et Tab + Z pour laisser tomber le tube, l'AT4 et le NLAW, lien vers la C-SI-1 · E3.
