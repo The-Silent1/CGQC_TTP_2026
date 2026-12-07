@@ -56,7 +56,7 @@ Ajuste selon la reconnaissance. Prévois les **actions au contact**, les **point
 
 ### 7. Émettre l'ordre
 
-L'ordre d'opération du SL, aux TL et à l'escouade. Utilise le format [OPORD](../game-masters/briefing/README.md), en version courte. Vérifie la compréhension : demande à un TL de répéter le plan.
+L'ordre d'opération du SL, aux TL et à l'escouade. Utilise le format [OPORD](../encadrement/game-masters/briefing/README.md), en version courte. Vérifie la compréhension : demande à un TL de répéter le plan.
 {% endstep %}
 
 {% step %}
@@ -114,6 +114,6 @@ Quand le temps manque (contact imprévu, changement de mission en cours de route
 
 * [METT-TC](mett-tc.md)
 * [Commandement - Troop Leading Procedures](../references/commandement.md) (vidéo)
-* [Template OPORD](../game-masters/briefing/template-opord.md)
+* [Template OPORD](../encadrement/game-masters/briefing/template-opord.md)
 * [Army Study Guide - Troop Leading Procedures (étape 8 : Supervise)](https://www.armystudyguide.com/content/army_board_study_guide_topics/leadership/troop-leading-procedures-nco.shtml)
 * [US Army - The First 100 Days of Platoon Leadership](https://api.army.mil/e2/c/downloads/2023/01/19/135a0dad/18-24-the-first-100-days-of-platoon-leadership-handbook-may-18-public.pdf)

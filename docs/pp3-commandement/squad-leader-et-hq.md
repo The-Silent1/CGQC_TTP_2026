@@ -107,4 +107,4 @@ Le commandant est sur la **longue portée** en permanence, avec ses leaders, le 
 * [UNITAF Force Manual - Leadership of field elements](https://future.unitedtaskforce.net/force-manual/sections/192/leading-a-field-element)
 * [ShackTac TTP2 - The Platoon](https://wikiwiki.jp/arma2/ShackTac%20ArmA2%20TTP2%20Guide/The%20ShackTac%20Platoon/The%20Platoon)
 * [ShackTac TTP2 - The Squad](https://wikiwiki.jp/arma2/ShackTac%20ArmA2%20TTP2%20Guide/The%20ShackTac%20Platoon/The%20Squad)
-* [Template OPORD](../game-masters/briefing/template-opord.md)
+* [Template OPORD](../encadrement/game-masters/briefing/template-opord.md)

@@ -25,7 +25,7 @@ L'acronyme **METT-TC** guide l'analyse de la mission, à partir de l'information
 * L'**état final** recherché : à quoi ressemble le succès.
 * Les **tâches implicites** : ce qui n'est pas dit, mais qu'il faut faire pour réussir (ex. traverser une rivière pour atteindre l'objectif).
 
-Voir [Briefing - L'intention du commandant](../game-masters/briefing/README.md).
+Voir [Briefing - L'intention du commandant](../encadrement/game-masters/briefing/README.md).
 
 ## E — Ennemi
 
