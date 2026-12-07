@@ -92,4 +92,4 @@ Ce n'est pas le rang qui compte, c'est le rôle. Au CGQC, on suit la chaîne de 
 * [Succession du Commandement](../pp3-commandement/succession-du-commandement.md)
 * [Rôles - TeamLeader](../informations-generales/roles.md)
 * [Commandement](../references/commandement.md)
-* [Briefing - OPORD](../game-masters/briefing/README.md)
+* [Briefing - OPORD](../encadrement/game-masters/briefing/README.md)
