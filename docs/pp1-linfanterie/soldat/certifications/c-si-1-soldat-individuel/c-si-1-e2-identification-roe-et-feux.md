@@ -1,60 +1,65 @@
 ---
 description: >-
-  Le joueur apprend à identifier ses cibles avant d'engager, et à appliquer le
-  bon type de feu selon les ordres. L'accent est sur la discipline de feu.
+  Tu apprends à identifier tes cibles avant d'engager, à annoncer chaque
+  contact et à appliquer le bon type de feu. L'accent est sur la discipline de
+  feu.
 tags:
   - exercice
-  - binome
-  - groupe
+  - solo
   - soldat
 ---
 
 # E2 · Identification, ROE et feux
 
-## Format
-
-* Binôme ou fireteam
-
 ## Lieu
 
-* Map de training — zone avec un bâtiment ou une position ennemie simulée
+* Map de training — point d'observation qui surplombe une zone de cibles
+
+## Format
+
+* Solo, avec un instructeur
 
 ## Requis
 
-* Instructeur au GM pour placer des cibles alliées, ennemies et civiles
+* Instructeur au GM pour faire apparaître les cibles : ennemis, civils et alliés
 * Loadout standard de Rifleman
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Utiliser des munitions d'entraînement (simunitions) pour la portion avec des joueurs comme cibles?
 
 ## Déroulement
 
 {% stepper %}
 {% step %}
 
+#### Observer
+
+Tu prends position sur le point d'observation et tu surveilles ton secteur.
+{% endstep %}
+
+{% step %}
+
 #### Shoot / No-shoot
 
-L'instructeur fait apparaître un mélange de soldats ennemis, de civils et d'alliés. Le joueur annonce chaque contact et attend une identification positive avant d'engager.
+Des cibles apparaissent : ennemis, civils, alliés. Identification positive avant de tirer.
 {% endstep %}
 
 {% step %}
 
-#### Annoncer un contact
+#### Annoncer le contact
 
-Le joueur annonce les contacts avec direction et repère : *« Contact! Nord-ouest, derrière la maison jaune! »*. Utiliser le pointage si disponible.
+Chaque ennemi est annoncé, d'abord rapidement, puis complété : direction, distance, description. Comme dans [Déroulement d'une mission](../../deroulement-d-une-mission.md).
 {% endstep %}
 
 {% step %}
 
-#### Tir de précision vs tir de zone
+#### Réagir
 
-Une cible visible : tir de précision. Une cible qui disparaît derrière une haie : le leader ordonne un tir de zone sur sa dernière position connue.
+Ennemi : tu engages. Civil ou allié : tu l'annonces et tu ne tires pas. Cible qui disparaît : tir de zone sur sa dernière position connue, sur ordre de l'instructeur.
 {% endstep %}
 
 {% step %}
 
-#### Suppression
+#### Cessez-le-feu
 
-Le fireteam supprime une position pendant qu'un binôme se déplace sur le flanc. Le fireteam ralentit le rythme une fois la supériorité de feu obtenue, puis cesse le feu quand le binôme approche.
+Tu cesses le feu sur ordre.
 {% endstep %}
 {% endstepper %}
 
@@ -62,7 +67,7 @@ Le fireteam supprime une position pendant qu'un binôme se déplace sur le flanc
 
 * Faire une identification positive avant d'engager
 * Annoncer un contact de façon claire et précise
-* Distinguer tir de précision, tir de zone et suppression
+* Distinguer tir de précision et tir de zone
 * Gérer son rythme de tir et ses munitions
 * Cesser le feu sur ordre
 
@@ -71,5 +76,5 @@ Le fireteam supprime une position pendant qu'un binôme se déplace sur le flanc
 {% endhint %}
 
 {% hint style="warning" %}
-**Note instructeur** — Les nouveaux ont tendance à vider leurs chargeurs en suppression dès le départ. Faire compter les chargeurs restants à la fin de l'exercice.
+**Note instructeur** — Faire compter les chargeurs restants à la fin de l'exercice : tirer juste, pas beaucoup.
 {% endhint %}
