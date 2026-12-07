@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Explosifs](pp1-linfanterie/soldat/grenades-et-lance-roquettes.md) (anciennement Grenades et Lance-roquettes) : comment lancer une grenade, les flashbangs, annonces en image, le M72 LAW prêt à tirer et Tab + Z pour laisser tomber le tube, l'AT4 et le NLAW, lien vers la C-SI-1 · E3.
 * [Tir de combat](pp1-linfanterie/soldat/tir-de-combat.md) : nouveaux visuels (balistique, réticule BDC, canon et mire, zones de touche, types de feux, angles de tir, espace mort), touches confirmées (Page Up / Page Down pour la distance, C pour appuyer l'arme, maintenir V pour le bipied, maintenir Shift pour retenir ton souffle), centre de masse fiable jusqu'à environ 300 à 400 m, veste à plaques, lien vers la C-SI-1 · E1.
 * [Sécurité et couverture](pp1-linfanterie/soldat/securite-couverture-et-dissimulation.md) (anciennement Sécurité, Couverture et Dissimulation) : nouveaux visuels (lignes de feu, couverture et dissimulation, posture, véhicule), identification en une seule étape, double-tap Ctrl pour abaisser l'arme avec le cran de sûreté, matériaux qui arrêtent ou non les balles, pointer du doigt avec ACE.
 * [Soldat](pp1-linfanterie/soldat/README.md) : le chapitre est maintenant visible. Ton rôle, ton objectif (la Q-SDT, en deux étapes : seul, puis avec ton binôme), l'ordre de lecture et le diagramme de progression Soldat → Caporal.
