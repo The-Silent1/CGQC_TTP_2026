@@ -12,15 +12,15 @@ Haut Commandement. Il conçoit et présente les missions, joue le rôle de l'ét
 
 ## Hoplite - Infanterie
 
-L'infanterie est l'épine dorsale du CGQC. Composé de deux sections manœuvrières, c'est lui qui prend et tient le terrain. Tout le reste existe pour le soutenir.
+L'infanterie est l'épine dorsale du CGQC. Un peloton de deux sections manœuvrières (une section est l'équivalent d'un squad américain); c'est lui qui prend et tient le terrain. Tout le reste existe pour le soutenir.
 
 ### Spartan - 1ere Section
 
-Spartan est la section de pointe. Son chef de section (SL) est généralement le commandant de terrain par défaut — c'est lui qui reçoit les ordres de Zeus, coordonne les éléments d'appui et mène l'assaut. Spartan donne le tempo de la mission.
+Spartan est la section de pointe. Son chef de section (SL) est généralement le commandant de terrain par défaut — c'est lui qui reçoit les ordres de Zeus, coordonne les éléments d'appui et mène l'assaut. Spartan donne le tempo de la mission. Elle compte un HQ et deux fireteams : Spartan-1 et Spartan-2.
 
 ### Typhon - 2nd Section
 
-Section secondaire. Elle appuie Spartan, sécurise les flancs, tient les lignes de retraite ou ouvre un second axe d'effort selon les besoins de la mission.
+Section secondaire. Elle appuie Spartan, sécurise les flancs, tient les lignes de retraite ou ouvre un second axe d'effort selon les besoins de la mission. Ses fireteams : Typhon-1 et Typhon-2.
 
 ## Argos - Reconnaissance
 
