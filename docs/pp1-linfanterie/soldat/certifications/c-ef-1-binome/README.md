@@ -1,7 +1,7 @@
 ---
 description: >-
-  Bouger, couvrir et communiquer avec ton binôme. Première certification de
-  l'équipe de feu : le binôme, avant le fireteam au Caporal.
+  Bouger, couvrir et communiquer avec ton binôme, jusque sous le feu. Première
+  certification de l'équipe de feu : le binôme, avant le fireteam au Caporal.
 tags:
   - certification
   - soldat
@@ -12,23 +12,36 @@ tags:
 ## Matière
 
 * [Déroulement d'une mission](../../deroulement-d-une-mission.md)
+* [Mouvement et réaction au contact](../../mouvement-et-reaction-au-contact.md)
 * [Travail d'équipe](../../le-binome-et-le-fireteam.md)
 
 ## Exercices
 
-Un exercice pour pratiquer, avec ton binôme et un instructeur ou un TL :
+Deux exercices pour pratiquer, avec ton binôme et un instructeur ou un TL :
 
 {% content-ref url="c-ef-1-e1-travail-en-binome.md" %}
 [c-ef-1-e1-travail-en-binome.md](c-ef-1-e1-travail-en-binome.md)
 {% endcontent-ref %}
 
+{% content-ref url="c-ef-1-e2-drills-de-binome.md" %}
+[c-ef-1-e2-drills-de-binome.md](c-ef-1-e2-drills-de-binome.md)
+{% endcontent-ref %}
+
 ## Évaluation
 
-Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'a préparé à faire :
+Avec un instructeur : réussie ou échouée. Elle porte sur ce que les exercices t'ont préparé à faire.
+
+**En déplacement** ([E1](c-ef-1-e1-travail-en-binome.md)) :
 
 * rester avec ton binôme, annoncer tes mouvements et confirmer les ordres;
-* annoncer ton secteur lors d'un arrêt;
+* annoncer ton secteur à l'arrêt;
 * tirer ou porter un blessé à couvert et le signaler sur la 343.
+
+**Sous le feu** ([E2](c-ef-1-e2-drills-de-binome.md)) :
+
+* supprimer pendant que ton binôme bouge, et bouger pendant qu'il supprime;
+* réagir au contact ensemble;
+* rompre le contact par bonds.
 
 ## Requise pour
 

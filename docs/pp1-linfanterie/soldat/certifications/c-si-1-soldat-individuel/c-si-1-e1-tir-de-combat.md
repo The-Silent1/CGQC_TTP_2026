@@ -1,6 +1,6 @@
 ---
 description: >-
-  Le joueur apprend à régler son arme et à tirer efficacement à différentes
+  Tu apprends à régler ton arme et à tirer efficacement à différentes
   distances et dans différentes positions. L'accent est sur la stabilité et la
   correction des tirs.
 tags:
@@ -12,19 +12,19 @@ tags:
 
 # E1 · Tir de combat
 
+## Lieu
+
+* Map de training — champ de tir
+* Fort Stewart — parcours de qualification automatisés (fusil et pistolet)
+
 ## Format
 
 * Solo / Binôme
 
-## Lieu
-
-* Map de training — champ de tir
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Nom du champ de tir et distances disponibles sur la map de training (cibles mobiles de `cgqc_rangeTools`?).
-
 ## Requis
 
 * Fusil standard du kit Moderne avec une mire ajustable ou une optique BDC
+* Pistolet
 * Munitions en quantité
 
 ## Déroulement
@@ -34,35 +34,49 @@ tags:
 
 #### Zérotage
 
-Le joueur règle son zéro (Page Up / Page Down) pour une distance donnée et confirme sur une cible.
+Règle ton zéro (Page Up / Page Down) pour une distance donnée et confirme sur une cible.
 {% endstep %}
 
 {% step %}
 
 #### Positions
 
-Tirer sur la même cible debout, accroupi, couché, puis avec l'arme appuyée. Comparer le regroupement.
+Tire sur la même cible debout, accroupi, couché, puis avec l'arme appuyée. Compare le regroupement.
 {% endstep %}
 
 {% step %}
 
 #### Distances variées
 
-Engager des cibles à différentes distances sans changer le zéro : compenser par la visée (ou avec le BDC).
+Engage des cibles à différentes distances sans changer le zéro : compense par la visée (ou avec le BDC).
 {% endstep %}
 
 {% step %}
 
 #### Viser bas, remonter
 
-Sur une cible lointaine de distance inconnue, viser bas et corriger avec les impacts.
+Sur une cible lointaine de distance inconnue, vise bas et corrige avec les impacts.
 {% endstep %}
 
 {% step %}
 
 #### Après l'effort
 
-Le joueur sprinte une courte distance puis tire immédiatement. Comparer avec un tir après récupération.
+Sprinte une courte distance puis tire immédiatement. Compare avec un tir après récupération.
+{% endstep %}
+
+{% step %}
+
+#### Qualification fusil
+
+Parcours de qualification automatisé de Fort Stewart : 40 balles sur des cibles escamotables qui se lèvent à des distances inconnues : 10 debout, 10 à genou, 20 couché. Engage chaque cible avant qu'elle ne se rabatte. Selon ton total : Unqualified, Marksman (23+), Sharpshooter (30+) ou Expert (36+).
+{% endstep %}
+
+{% step %}
+
+#### Qualification pistolet
+
+Parcours pistolet de Fort Stewart : 45 balles, en trois séries de 15 (tir lent, tir rapide, cibles multiples). Selon ton total : Unqualified, Marksman (28+), Sharpshooter (35+) ou Expert (41+).
 {% endstep %}
 {% endstepper %}
 
@@ -73,11 +87,12 @@ Le joueur sprinte une courte distance puis tire immédiatement. Comparer avec un
 * Compenser la chute de la balle à différentes distances
 * Corriger son tir à partir des impacts
 * Comprendre l'effet de l'endurance sur la précision
+* Se qualifier au fusil et au pistolet
 
 {% hint style="info" %}
-**Note générale** — Le champ de tir est toujours ouvert. Les joueurs sont encouragés à venir pratiquer seuls.
+**Note générale** — Le champ de tir est toujours ouvert : viens pratiquer seul quand tu veux.
 {% endhint %}
 
 {% hint style="warning" %}
-**Note instructeur** — Ce n'est pas un concours de précision. Un joueur qui touche le centre de masse de façon constante à des distances de combat réalistes réussit l'exercice.
+**Note instructeur** — Ce n'est pas un concours de précision : Marksman au fusil et au pistolet suffit pour la C-SI-1. Les résultats se lisent sur la page des résultats de Fort Stewart.
 {% endhint %}

@@ -1,6 +1,6 @@
 ---
 description: >-
-  Le joueur apprend à lancer une grenade de façon sécuritaire et à utiliser un
+  Tu apprends à lancer une grenade de façon sécuritaire et à utiliser un
   lance-roquettes léger avec la procédure de backblast. L'accent est sur la
   sécurité des coéquipiers.
 tags:
@@ -11,21 +11,20 @@ tags:
 
 # E3 · Grenades et LAT
 
+## Lieu
+
+* Map de training — zone d'explosifs
+* Fort Stewart — parcours de qualification grenades et LAT
+
 ## Format
 
 * Binôme
-
-## Lieu
-
-* Map de training — zone d'explosifs / cibles de véhicules
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Zone de la map de training où il y a des véhicules cibles et un endroit pour lancer des grenades.
 
 ## Requis
 
 * Grenades frag et fumigènes
 * M72 LAW (2 par joueur)
-* Véhicules cibles (spawn par l'instructeur au besoin)
+* Véhicules cibles (sur le parcours de Fort Stewart, ou placés par l'instructeur)
 
 ## Déroulement
 
@@ -34,35 +33,45 @@ tags:
 
 #### Lancer de grenade
 
-Le joueur lance des grenades à différentes distances, en annonçant *« Frag out! »*. Lancer à travers une fenêtre et par-dessus un muret.
+Lance des grenades à différentes distances, en annonçant *« Frag out! »*. Lance à travers une fenêtre et par-dessus un muret.
 {% endstep %}
 
 {% step %}
 
 #### Réaction à une grenade
 
-L'instructeur lance une grenade près du binôme. Le joueur crie *« Grenade! »* et se met à couvert.
+L'instructeur lance une grenade près du binôme. Crie *« Grenade! »* et mets-toi à couvert.
 {% endstep %}
 
 {% step %}
 
 #### Fumigène
 
-Le joueur lance un écran de fumée entre son binôme et une position ennemie pour couvrir un déplacement.
+Lance un écran de fumée entre ton binôme et une position ennemie pour couvrir un déplacement.
 {% endstep %}
 
 {% step %}
 
 #### Procédure de backblast
 
-*« CLEAR BACKBLAST! »* → le binôme vérifie → *« BACKBLAST CLEAR! »* → *« ROCKET! ROCKET! ROCKET! »* → feu. Répéter jusqu'à ce que ce soit automatique.
+*« CLEAR BACKBLAST! »* → ton binôme vérifie → *« BACKBLAST CLEAR! »* → *« ROCKET! ROCKET! ROCKET! »* → feu. Répète jusqu'à ce que ce soit automatique.
 {% endstep %}
 
 {% step %}
 
 #### Tir LAT
 
-Estimer la distance d'un véhicule, régler la mire, tirer. Répéter à une autre distance.
+Estime la distance d'un véhicule, règle la mire, tire. Répète à une autre distance.
+{% endstep %}
+
+{% step %}
+
+#### Qualification
+
+Parcours de qualification de Fort Stewart :
+
+* **Grenades** : 5 couloirs (couché, à genou, debout, tranchée, fenêtre), 3 cibles chacun. Selon les couloirs réussis : 2nd Class (3), 1st Class (4) ou Expert (5).
+* **LAT** : 5 roquettes sur des cibles en forme de véhicule. Qualified à 4 touches, Expert à 5.
 {% endstep %}
 {% endstepper %}
 
