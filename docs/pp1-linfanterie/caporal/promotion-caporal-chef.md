@@ -1,6 +1,5 @@
 ---
 icon: medal
-hidden: true
 ---
 
 # Promotion : Caporal-Chef

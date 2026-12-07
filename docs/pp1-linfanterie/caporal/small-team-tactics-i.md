@@ -1,6 +1,5 @@
 ---
 icon: '6'
-hidden: true
 ---
 
 # Small-Team Tactics I

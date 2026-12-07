@@ -5,7 +5,6 @@ description: >-
 tags:
   - certification
   - caporal
-hidden: true
 ---
 
 # C-COM-2 · Communication II et rapports

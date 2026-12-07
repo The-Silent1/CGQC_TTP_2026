@@ -1,6 +1,5 @@
 ---
 icon: arrow-progress
-hidden: true
 ---
 
 # Exercices

@@ -6,7 +6,6 @@ description: >-
 tags:
   - qualification
   - caporal
-hidden: true
 ---
 
 # Q-EF · Équipe de feu

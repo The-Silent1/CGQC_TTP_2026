@@ -5,7 +5,6 @@ description: >-
 tags:
   - certification
   - caporal
-hidden: true
 ---
 
 # C-EF-2 · Small-Team Tactics I
