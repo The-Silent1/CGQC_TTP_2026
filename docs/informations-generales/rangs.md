@@ -81,7 +81,7 @@ Le premier rang d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es pr
 
 Indique une compréhension solide de l'infanterie de base et une bonne intégration dans le groupe. Le soldat devient un membre fiable sur qui l'équipe peut commencer à compter.
 
-* **Rôles débloqués :** Grenadier, Anti-Tank MAT/HAT, Combat Engineer, Combat Lifesaver, Gunner et Driver (véhicules)
+* **Rôles débloqués :** Grenadier, Combat Engineer, Gunner et Driver (véhicules)
 * **Skills :** Communications, CQB, Véhicules et Convois, LandNav
 
 ### Caporal-Chef - CplC.
@@ -90,7 +90,7 @@ Indique une compréhension solide de l'infanterie de base et une bonne intégrat
 
 Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste et commence à développer des réflexes de leadership naturel.
 
-* **Rôles débloqués :** Light/Heavy Machine Gunner, Marksman, Squad Engineer, Squad Medic
+* **Rôles débloqués :** Light/Heavy Machine Gunner, Marksman, Anti-Tank MAT/HAT, Combat Lifesaver, Squad Engineer, Squad Medic
 * **Skills :** Capacités spécifiques aux spécialités, médical avancé, déminage, leadership de base
 
 {% hint style="info" %}
