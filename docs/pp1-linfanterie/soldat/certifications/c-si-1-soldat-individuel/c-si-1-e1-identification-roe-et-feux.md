@@ -9,7 +9,7 @@ tags:
   - soldat
 ---
 
-# E2 · Identification, ROE et feux
+# E1 · Identification, ROE et feux
 
 ## Lieu
 

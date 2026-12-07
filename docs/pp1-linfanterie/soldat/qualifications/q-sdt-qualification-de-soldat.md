@@ -19,6 +19,26 @@ tags:
 
 ### Certifications
 
+{% content-ref url="../certifications/c-wep-rif-fusil/" %}
+[c-wep-rif-fusil](../certifications/c-wep-rif-fusil/)
+{% endcontent-ref %}
+
+{% content-ref url="../certifications/c-wep-pis-pistolet/" %}
+[c-wep-pis-pistolet](../certifications/c-wep-pis-pistolet/)
+{% endcontent-ref %}
+
+{% content-ref url="../certifications/c-wep-gre-grenades/" %}
+[c-wep-gre-grenades](../certifications/c-wep-gre-grenades/)
+{% endcontent-ref %}
+
+{% content-ref url="../certifications/c-wep-lat-lance-roquettes-leger/" %}
+[c-wep-lat-lance-roquettes-leger](../certifications/c-wep-lat-lance-roquettes-leger/)
+{% endcontent-ref %}
+
+{% content-ref url="../certifications/c-phy-1-parcours-d-obstacles/" %}
+[c-phy-1-parcours-d-obstacles](../certifications/c-phy-1-parcours-d-obstacles/)
+{% endcontent-ref %}
+
 {% content-ref url="../certifications/c-si-1-soldat-individuel/" %}
 [c-si-1-soldat-individuel](../certifications/c-si-1-soldat-individuel/)
 {% endcontent-ref %}
