@@ -4,19 +4,25 @@ icon: arrow-progress
 
 # Exercices
 
-Les exercices du Soldat se font en binôme ou en fireteam, la plupart du temps pendant les formations de groupe du mercredi. Tu peux aussi en demander un à un instructeur sur Discord.
-
-## Pratique libre
-
-La map de training est toujours disponible. Cherche "CGQC" dans les serveurs.
-
-Le champ de tir et la zone de grenades sont parfaits pour pratiquer seul. Pour le travail en binôme, trouve-toi un partenaire sur Discord!
+Les exercices du Soldat se font en binôme ou en fireteam, la plupart du temps pendant les soirées d'entraînement de groupe (FTX). Elles remplacent parfois la mission du mercredi, surtout entre deux déploiements. Tu peux aussi demander un exercice à un instructeur sur Discord.
 
 ## Tes exercices
 
 | Exercice | Où | Partenaire |
 | --- | --- | --- |
 | [C-SI-1-E1 · Tir de combat](../certifications/c-si-1-soldat-individuel/c-si-1-e1-tir-de-combat.md) | Champs de tir | Seul ou en binôme |
-| [C-SI-1-E2 · Identification, ROE et feux](../certifications/c-si-1-soldat-individuel/c-si-1-e2-identification-roe-et-feux.md) | Bâtiment ou position ennemie simulée | Instructeur requis |
+| [C-SI-1-E2 · Identification, ROE et feux](../certifications/c-si-1-soldat-individuel/c-si-1-e2-identification-roe-et-feux.md) | Bâtiment ou position ennemie simulée | Binôme ou fireteam, instructeur requis |
 | [C-SI-1-E3 · Grenades et LAT](../certifications/c-si-1-soldat-individuel/c-si-1-e3-grenades-et-lat.md) | Zone d'explosifs, véhicules cibles | Binôme |
-| [C-EF-1-E1 · Travail en binôme](../certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md) | Terrain ouvert avec couverts | Binôme et instructeur ou TL |
+| [C-EF-1-E1 · Travail en binôme](../certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md) | Terrain ouvert avec couverts | Binôme (fireteam idéal), instructeur ou TL |
+
+## Pratique libre
+
+Le serveur Training est toujours ouvert (voir [Reforger et info serveur](../../cadet/reforger-et-info-serveur.md)). La map chargée varie, comme expliqué aux [Exercices du Cadet](../../cadet/exercices/README.md), mais les maps d'entraînement fonctionnent toutes de la même façon : l'emplacement exact change, les zones restent les mêmes.
+
+Chaque zone d'entraînement est indiquée par une icône sur la carte et a son drapeau CGQC. Interagis avec un drapeau pour te téléporter à celui d'une autre zone.
+
+Les champs de tir et la zone d'explosifs sont parfaits pour pratiquer seul.
+
+{% hint style="info" %}
+Pour un exercice qui demande un partenaire : un autre Soldat, ou un instructeur via <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
+{% endhint %}

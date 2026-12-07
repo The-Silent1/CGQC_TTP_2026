@@ -62,7 +62,7 @@ Lis les pages dans l'ordre :
 
 ## Seul ou avec un instructeur
 
-Comme au Cadet, les exercices servent à pratiquer; l'évaluation se fait à la certification, avec un instructeur. La plupart des exercices du Soldat demandent un partenaire : ils se font souvent pendant les formations de groupe du mercredi.
+Comme au Cadet, les exercices servent à pratiquer; l'évaluation se fait à la certification, avec un instructeur. La plupart des exercices du Soldat demandent un partenaire : ils se font souvent pendant les soirées d'entraînement de groupe (FTX), qui remplacent parfois la mission du mercredi.
 
 {% hint style="info" %}
 Pour un exercice, ton évaluation ou toute question : écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.

@@ -25,6 +25,8 @@ Camp Lacorne est notre map d'entraînement de base :
 
 Selon la map, l'arsenal est disponible à chaque station ou dans une armurerie centrale.
 
+Chaque zone d'entraînement est indiquée par une icône sur la carte et a son drapeau CGQC. Interagis avec un drapeau pour te téléporter à celui d'une autre zone.
+
 ## Tes exercices
 
 | Exercice | Où | Partenaire |
