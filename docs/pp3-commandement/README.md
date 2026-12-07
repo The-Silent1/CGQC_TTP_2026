@@ -17,7 +17,7 @@ La troisième période de perfectionnement s'adresse aux joueurs qui prennent le
 * **Conduite du combat** — superviser, décider, consolider et réorganiser
 * **Succession du commandement** — prendre le relais à chaque niveau, fusionner des éléments
 * **Gestion du risque** — choisir le risque plutôt que le subir
-* **Small-Team Tactics III** — la manœuvre de l'escouade
+* **Small-Team Tactics IV** — la manœuvre de l'escouade
 
 {% hint style="info" %}
 PP3 s'appuie directement sur le [Briefing / OPORD](../encadrement/game-masters/briefing/README.md) des Game Masters et sur les [Objectifs Typiques](../references/objectifs-typiques.md). Lis-les en parallèle.

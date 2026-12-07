@@ -2,7 +2,7 @@
 icon: '3'
 ---
 
-# Small-Team Tactics I
+# Small-Team Tactics II
 
 Comme Soldat, tu as appris à bouger et à combattre avec ton binôme (voir [Mouvement et réaction au contact](../soldat/mouvement-et-reaction-au-contact.md) et [Travail d'équipe](../soldat/le-binome-et-le-fireteam.md)). Ici, tu apprends à diriger ces manœuvres au niveau du fireteam.
 

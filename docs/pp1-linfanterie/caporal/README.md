@@ -13,11 +13,11 @@ tags:
 
 Le Caporal est un Soldat confirmé. Tu tires, bouges et couvres déjà avec ton binôme; maintenant, tu travailles avec tout ton fireteam. Tu connais plus de tactiques et de procédures radio, donc tu as besoin de moins d'ordres : tu comprends ce que ton Team Leader veut et tu agis avec ton équipe sans qu'il ait à tout dire.
 
-Comme Caporal, tu as accès à de nouveaux rôles : Grenadier, Combat Engineer, Gunner et Driver (voir [Rangs](../../informations-generales/rangs.md)).
+Comme Caporal, tu as accès à de nouveaux rôles : Grenadier, Gunner et Driver (voir [Rangs](../../informations-generales/rangs.md)).
 
-Ton objectif en tant que Caporal : lire ce chapitre et obtenir ses deux qualifications. La <mark style="color:$primary;">**Q-EF · Équipe de feu**</mark> regroupe Communication II, Small-Team Tactics I et le CQB; la <mark style="color:$primary;">**Q-NT · Navigation terrestre**</mark>, la navigation et le convoi.
+Ton objectif en tant que Caporal : lire ce chapitre et obtenir ses deux qualifications. La <mark style="color:$primary;">**Q-EF · Équipe de feu**</mark> regroupe Communication II, Small-Team Tactics II et le CQB; la <mark style="color:$primary;">**Q-NT · Navigation terrestre**</mark>, la navigation et le convoi.
 
-<figure><img src="../../.gitbook/assets/progression-caporal.svg" alt="Progression de Caporal à Caporal-Chef : critères, Q-EF (Small-Team Tactics I, CQB, Communication II et rapports) et Q-NT (Navigation terrestre I, Convoi)"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/progression-caporal.svg" alt="Progression de Caporal à Caporal-Chef : critères, Q-EF (Small-Team Tactics II, CQB, Communication II et rapports) et Q-NT (Navigation terrestre I, Convoi)"><figcaption></figcaption></figure>
 
 Les critères pour devenir Caporal-Chef sont sur la page [Promotion : Caporal-Chef](promotion-caporal-chef.md).
 
@@ -27,7 +27,7 @@ Lis les pages dans l'ordre :
 
 1. [Procédures radio](comms-ii-procedures-radio.md)
 2. [Rapports de contact et ACE](rapports-contact-et-ace.md)
-3. [Small-Team Tactics I](small-team-tactics-i.md)
+3. [Small-Team Tactics II](small-team-tactics-i.md)
 4. [Combat en milieu clos (CQB)](cqb-combat-en-milieu-clos.md)
 5. [Navigation terrestre](landnav-i-navigation-terrestre.md)
 6. [Véhicules et convois](vehicules-et-convois.md)

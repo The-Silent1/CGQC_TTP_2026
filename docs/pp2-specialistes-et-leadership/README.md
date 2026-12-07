@@ -33,7 +33,7 @@ La première étape du commandement : le second du fireteam, puis le Team Leader
 
 * **Principes de leadership** — l'attitude avant les techniques
 * **2iC — Second en commandement**
-* **Small-Team Tactics II**
+* **Small-Team Tactics III**
 * **Team Leader**
 
 {% hint style="warning" %}
