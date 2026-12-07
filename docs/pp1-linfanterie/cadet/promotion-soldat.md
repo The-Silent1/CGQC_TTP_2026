@@ -30,14 +30,7 @@ layout:
 
 # Promotion: Soldat
 
-## Critères
-
-* Avoir 16 ans ou plus
-* Avoir un setup fonctionnel : te connecter au serveur, keybinds obligatoires configurés
-* Porter le nom **Cdt. NomDeFamille** en jeu et sur Discord
-* Avoir réussi la [Q-MB](qualifications/q-mb-qualification-militaire-de-base.md) : Médical I (C-MED-1) et Communication I (C-COM-1)
-
-L'instructeur qui valide ta Q-MB s'occupe de ta promotion Cadet → Soldat. Si tu as fait le parcours par toi-même, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord pour passer l'évaluation.
+Ta promotion Cadet → Soldat vient avec la réussite de la [Q-MB](qualifications/q-mb-qualification-militaire-de-base.md). L'instructeur qui la valide s'occupe de ta promotion. Si tu as fait le parcours par toi-même, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord pour passer l'évaluation.
 
 ## Good job Viper!
 
