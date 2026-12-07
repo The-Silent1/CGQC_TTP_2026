@@ -9,21 +9,21 @@ tags:
 hidden: true
 ---
 
-# Q-CPL-E5 - Small-Team Tactics
+# E1 · Small-Team Tactics
 
-## **Format**
-
-* Fireteam, idéalement 2
-
-## **Lieu**
+## Lieu
 
 * Map de training — terrain ouvert avec couverts
 
-## **Requis**
+## Format
+
+* Fireteam, idéalement 2
+
+## Requis
 
 * Instructeur au GM pour simuler un contact (AI ou cibles)
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -62,7 +62,7 @@ Center peel et side peel sous un feu simulé.
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Se déplacer de couvert en couvert
 * Communiquer chaque mouvement

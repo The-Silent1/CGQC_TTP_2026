@@ -9,22 +9,22 @@ tags:
 hidden: true
 ---
 
-# Q-CPL-E1 - Communication et Rapports
+# E1 · Communication et rapports
 
-## **Format**
-
-* Fireteam (minimum 4 joueurs)
-
-## **Lieu**
+## Lieu
 
 * Map de training — n'importe où
 
-## **Requis**
+## Format
+
+* Fireteam (minimum 4 joueurs)
+
+## Requis
 
 * 343 configurées sur le même canal
 * Instructeur au GM pour faire apparaître des contacts
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -56,7 +56,7 @@ Après un engagement, le SL demande un ACE report. Chaque TL combine l'informati
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Utiliser le format d'identification sur la radio
 * Confirmer et répéter les ordres

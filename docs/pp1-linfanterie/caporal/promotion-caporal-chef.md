@@ -5,21 +5,19 @@ hidden: true
 
 # Promotion : Caporal-Chef
 
-## Critères
-
-* Avoir réussi la Q-CPL
-* **Présence régulière** et implication dans les opérations
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Critères exacts pour Caporal-Chef (missions minimum, délai, évaluation écrite?). La doc A3 mentionnait un formulaire d'évaluation obligatoire pour tous les Caporaux et plus.
+Ta promotion Caporal → Caporal-Chef demande les deux qualifications du Caporal, la [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md) et la [Q-NT · Navigation terrestre](qualifications/q-nt-navigation-terrestre.md), puis la décision des officiers. Quand tu penses être prêt pour une certification, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
 
 ## Good job Viper!
 
-Tu es maintenant plus qu'un Soldat : un membre complet de l'équipe, capable de communiquer, de naviguer et de faire preuve d'expertise tactique — CQB, convois, navigation, lance-roquettes. Tu es en première ligne des opérations d'infanterie.
+<div align="left"><figure><img src="../../.gitbook/assets/beret-vert.svg" alt="Béret vert du Caporal-Chef" width="96"><figcaption></figcaption></figure></div>
 
-Tu peux te renommer in-game en suivant le format standard : “CplC. TonNom” si ce n’est pas déjà fait.
+Tu es maintenant un membre complet de ton fireteam : tu communiques selon les procédures, tu manœuvres avec ton équipe, tu entres dans un bâtiment, tu te diriges sans point sur la carte et tu tiens ton poste dans un convoi.
+
+Comme Caporal-Chef, tu as accès à de nouveaux rôles : Light/Heavy Machine Gunner, Marksman, Squad Engineer et Squad Medic (voir [Rangs](../../informations-generales/rangs.md)).
+
+Renomme-toi in-game au format standard : <mark style="color:$primary;">**CplC. TonNom**</mark>. Ton nom Discord est changé pour toi.
 
 {% hint style="info" %}
-
 ## La suite?
 
 La prochaine étape, ce sont les **spécialistes** de PP2. Selon ton intérêt, commence à lire sur les rôles de mitrailleur, d'ingénieur, de Combat Lifesaver ou de Marksman.

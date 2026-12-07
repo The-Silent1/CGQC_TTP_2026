@@ -10,23 +10,23 @@ tags:
 hidden: true
 ---
 
-# Q-CPL-E2 - Convoi
+# E1 · Convoi
 
-## **Format**
+## Lieu
+
+* Map de training — réseau routier
+
+## Format
 
 * Escouade ou 2 fireteams minimum
 * Au moins 3 véhicules
 
-## **Lieu**
-
-* Map de training — réseau routier
-
-## **Requis**
+## Requis
 
 * Véhicules armés du kit Moderne
 * Instructeur au GM pour déclencher une embuscade
 
-## **Déroulement**
+## Déroulement
 
 {% stepper %}
 {% step %}
@@ -65,7 +65,7 @@ Un véhicule est immobilisé. Annonce « Véhicule down! », les autres contourn
 {% endstep %}
 {% endstepper %}
 
-## **Objectifs pédagogiques**
+## Objectifs pédagogiques
 
 * Embarquer et débarquer de façon ordonnée
 * Remplir chaque rôle d'équipage
