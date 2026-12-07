@@ -2,6 +2,10 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261207
+
+* [Progression](informations-generales/progression.md) : diagramme mis à jour pour le Soldat (Q-SDT : C-SI-1 · Soldat individuel, puis C-EF-1 · Binôme).
+
 ## 261206
 
 * [Qualifications](pp1-linfanterie/cadet/qualifications/README.md) (Cadet) : définition d'une qualification, ce que confirme la Q-MB, lien vers la [Q-MB](pp1-linfanterie/cadet/qualifications/q-mb-qualification-militaire-de-base.md). Q-MB : certifications en cartes seulement, l'instructeur vérifie le nouveau nom de Soldat, dépannage clarifié en cas d'échec. [Promotion: Soldat](pp1-linfanterie/cadet/promotion-soldat.md) : critères retirés, renvoi à la Q-MB.
