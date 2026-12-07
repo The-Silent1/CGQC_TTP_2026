@@ -82,4 +82,4 @@ Avec deux fireteams, les deux MG **alternent** leurs rafales (*talking the guns*
 ## Plus d'information
 
 * [Rôles - Light Machine Gunner](../informations-generales/roles.md)
-* [Tir de Combat - Tir de suppression](../pp1-linfanterie/soldat/tir-de-combat.md)
+* [Tir de combat - Tir de suppression](../pp1-linfanterie/soldat/tir-de-combat.md)

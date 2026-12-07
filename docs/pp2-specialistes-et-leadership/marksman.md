@@ -83,7 +83,7 @@ Certaines optiques (surtout russes, comme la PSO-1) ont une **courbe** : on alig
 
 ### Avec le réticule BDC
 
-Voir [Tir de Combat - Les optiques à réticule BDC](../pp1-linfanterie/soldat/tir-de-combat.md#les-optiques-a-reticule-bdc).
+Voir [Tir de combat - Les optiques à réticule BDC](../pp1-linfanterie/soldat/tir-de-combat.md#les-optiques-a-reticule-bdc).
 
 ***
 

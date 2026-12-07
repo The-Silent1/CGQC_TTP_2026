@@ -30,7 +30,7 @@
   * [Soldat](pp1-linfanterie/soldat/README.md)
     * [Déroulement d'une mission](pp1-linfanterie/soldat/deroulement-d-une-mission.md)
     * [Sécurité et couverture](pp1-linfanterie/soldat/securite-couverture-et-dissimulation.md)
-    * [Tir de Combat](pp1-linfanterie/soldat/tir-de-combat.md)
+    * [Tir de combat](pp1-linfanterie/soldat/tir-de-combat.md)
     * [Grenades et Lance-roquettes](pp1-linfanterie/soldat/grenades-et-lance-roquettes.md)
     * [Le Binôme et le Fireteam](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md)
     * [Exercices](pp1-linfanterie/soldat/exercices/README.md)

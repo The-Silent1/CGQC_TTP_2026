@@ -94,7 +94,7 @@ Quitte la position avant que l'ennemi ne la trouve. Ne reste pas pour un tir de 
 
 ## Le tir à longue distance
 
-Les principes de [Tir de Combat](../pp1-linfanterie/soldat/tir-de-combat.md) et de [Marksman](marksman.md) s'appliquent, avec plus de précision :
+Les principes de [Tir de combat](../pp1-linfanterie/soldat/tir-de-combat.md) et de [Marksman](marksman.md) s'appliquent, avec plus de précision :
 
 * **La distance** — Télémètre si disponible, sinon les mils. Voir [Marksman - Estimer la distance](marksman.md#estimer-la-distance).
 * **Le vent** — Plus la distance est grande, plus le vent compte.

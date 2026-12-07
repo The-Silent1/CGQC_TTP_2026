@@ -12,7 +12,7 @@ tags:
 ## Matière
 
 * [Sécurité et couverture](../../securite-couverture-et-dissimulation.md)
-* [Tir de Combat](../../tir-de-combat.md)
+* [Tir de combat](../../tir-de-combat.md)
 * [Grenades et Lance-roquettes](../../grenades-et-lance-roquettes.md)
 
 ## Exercices

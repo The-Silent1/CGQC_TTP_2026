@@ -52,7 +52,7 @@ Lis les pages dans l'ordre :
 
 1. [Déroulement d'une mission](deroulement-d-une-mission.md)
 2. [Sécurité et couverture](securite-couverture-et-dissimulation.md)
-3. [Tir de Combat](tir-de-combat.md)
+3. [Tir de combat](tir-de-combat.md)
 4. [Grenades et Lance-roquettes](grenades-et-lance-roquettes.md)
 5. [Le Binôme et le Fireteam](le-binome-et-le-fireteam.md)
 6. [Exercices](exercices/README.md)
