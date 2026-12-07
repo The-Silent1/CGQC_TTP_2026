@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Procédures radio](pp1-linfanterie/caporal/comms-ii-procedures-radio.md) : on parle de fréquences, réglées automatiquement selon ton équipe (exemple de Spartan : 38.0, 38.1, 38.2), et des trois réseaux longue portée. Le plan PACE de base, « Say again » plutôt que « Répétez » (réservé à l'artillerie), Break et Break-Break distingués, « Cessez le feu » corrigé, ton volume de voix avec F3 (chuchoter, parler, crier), et le format d'appel et le RadioCheck en image. Qui coordonne les appuis sur la longue portée : le SL de Spartan, commandant de terrain.
 * [Comms I](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md) : la 343 sert à ton fireteam, sur sa propre fréquence.
 * [Small-Team Tactics II](pp1-linfanterie/caporal/small-team-tactics-i.md) : écrit pour toi, au sein du fireteam. Tes secteurs de feu, Shoot, Move, Communicate et talking the guns entre les deux binômes, notre traversée délibérée d'une route (les deux premiers couvrent, les autres passent entre les armes), et des schémas des secteurs, du peel, de la traversée et de ta place dans chaque formation.
 * Small-Team Tactics renuméroté : I = le binôme ([C-EF-1 · Binôme](pp1-linfanterie/soldat/certifications/c-ef-1-binome/README.md), Soldat), [II](pp1-linfanterie/caporal/small-team-tactics-i.md) = le fireteam (Caporal), [III](pp2-specialistes-et-leadership/small-team-tactics-ii.md) = le 2iC et le TL, [IV](pp3-commandement/small-team-tactics-iii.md) = la section.

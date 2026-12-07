@@ -14,31 +14,7 @@ Dans [Comms I](../cadet/comms-i-direct-et-radio-de-base.md), tu as appris **quan
 
 Suivi d'une réponse dans le même format, ou d'une confirmation si c'est un ordre.
 
-{% columns %}
-{% column %}
-
-#### Sur la 343
-
-Il n'y a que ton leader et ta section sur la fréquence. Inutile de nommer le destinataire : nomme-toi et envoie ton message.
-
-> **Sdt. Beaulieu** : *« Ici Beaulieu, contacts armés côté ouest, 600 m. »*
->
-> **TL Spartan-1** : *« Copy, contacts 600 m. »*
-
-{% endcolumn %}
-
-{% column %}
-
-#### Sur la longue portée
-
-Plusieurs leaders et véhicules partagent la fréquence : l'identification devient <mark style="color:$primary;">**primordiale**</mark>. On utilise les **callsigns** de chaque élément.
-
-> **JTAC** : *« Spartan, ici Hadès, véhicule en mouvement à votre nord-ouest, 3 km. Je garde l'œil dessus. »*
->
-> **Spartan** : *« Spartan, copy. »*
-
-{% endcolumn %}
-{% endcolumns %}
+<figure><img src="../../.gitbook/assets/radio-appel.svg" alt="Le format d'appel : destinataire, ici expéditeur, message. Sur la 343, seuls ton leader et ton fireteam sont sur la fréquence : le destinataire est inutile. « Ici Beaulieu, contacts armés côté ouest, 600 m. » Sur la longue portée, plusieurs leaders partagent la fréquence : on nomme le destinataire et l'expéditeur par leurs callsigns. « Spartan, ici Hadès, véhicule en mouvement à votre nord-ouest, 3 km. »"><figcaption></figcaption></figure>
 
 ***
 
@@ -50,7 +26,7 @@ Confirmer que tu as reçu et compris un ordre prend 2 secondes. Ne pas le faire 
 * **Si l'ordre est complexe** et que la situation le permet, **répète l'ordre**. Ton leader sait alors sans aucun doute que vous êtes sur la même longueur d'onde.
 
 {% tabs %}
-{% tab title="Leader → Joueur" %}
+{% tab title="Leader → toi" %}
 > **TL** : *« Beaulieu, couvre l'est. »*
 
 * Réponse minimale : *« Copy. »*
@@ -87,67 +63,50 @@ Une mission devrait être une longue conversation presque constante sur la 343 :
 
 ### MicCheck
 
-**N'importe qui** peut faire un MicCheck en tout temps pour vérifier qu'il est sur la bonne fréquence et que son micro fonctionne. Si tu entends un MicCheck, réponds. Répète le canal qu'il a mentionné, et avertis-le s'il est sur le mauvais.
+**N'importe qui** peut faire un MicCheck en tout temps pour vérifier qu'il est sur la bonne fréquence et que son micro fonctionne. Si tu entends un MicCheck, réponds. Répète la fréquence qu'il a mentionnée, et avertis-le s'il n'est pas sur la bonne.
 
-> **Cloutier** : *« Ici Cloutier, MicCheck 343, canal 1. »*
+> **Cloutier** : *« Ici Cloutier, MicCheck 38.1. »*
 >
-> **Autre soldat** : *« Good check, 343 canal 1. »*
+> **Autre soldat** : *« Good check, 38.1. »*
 
 ### RadioCheck
 
-Le RadioCheck est lancé **uniquement par le leader** de la fréquence, pour confirmer que tout le monde est bien réglé.
+Le RadioCheck est lancé **uniquement par le leader** de la fréquence, pour confirmer que tout le monde est bien réglé. Chacun répond dans l'ordre d'affichage ; si quelqu'un ne répond pas, le suivant continue.
 
-{% stepper %}
-{% step %}
-
-### Le leader lance le check
-
-*« Spartan-1, 343 canal 1, RadioCheck. »*
-{% endstep %}
-
-{% step %}
-
-### Chacun répond, dans l'ordre d'affichage
-
-*« Ici Beaulieu, check. »* — *« Ici Tremblay, check. »*
-
-Si quelqu'un ne répond pas après quelques secondes, le suivant continue. On vérifiera ensuite pourquoi.
-{% endstep %}
-{% endstepper %}
+<figure><img src="../../.gitbook/assets/radio-check.svg" alt="RadioCheck : le TL lance « Spartan-1, RadioCheck sur 38.1. » Chacun répond dans l'ordre d'affichage : « Ici Beaulieu, check. », « Ici Tremblay, check. ». Gagnon ne répond pas : après quelques secondes, le suivant continue, « Ici Roy, check. ». Une fois le tour fini, le leader vérifie pourquoi Gagnon n'a pas répondu."><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-Quand le HQ fait un RadioCheck sur la longue portée, <mark style="color:$danger;">**tout le monde**</mark> sur ce canal doit répondre. Ça confirme que tu entends le HQ, et qu'il t'entend aussi.
+Quand le HQ fait un RadioCheck sur la longue portée, <mark style="color:$danger;">**tout le monde**</mark> sur cette fréquence doit répondre. Ça confirme que tu entends le HQ, et qu'il t'entend aussi.
 {% endhint %}
 
 ***
 
 ## La radio longue portée
 
-Aussi appelée **LR** ou **152**, du modèle le plus commun. Les radios de sac à dos et les racks des véhicules sont aussi des longues portées, sur les mêmes fréquences.
+Aussi appelée **LR** ou **152**, du modèle le plus commun. Les radios de sac à dos et les racks des véhicules sont aussi des longues portées.
 
-Elle sert à la coordination entre les leaders, entre les sections, et entre le commandement et les éléments de soutien. Comme Caporal, tu ne l'utiliseras pas souvent, mais il faut comprendre qu'elle est réservée aux **communications entre leaders**, avec des callsigns et des procédures plus strictes.
+Elle relie les leaders entre eux, les sections, et le commandement avec les éléments d'appui. Comme Caporal, tu la portes rarement, mais sache qu'elle est réservée aux **communications entre leaders**, avec des callsigns et des procédures plus strictes.
 
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Radios longue portée disponibles dans le kit Moderne (`cgqc_radio` / RHS), leur portée réelle sur nos maps, et comment changer de fréquence/canal dans Reforger. La doc A3 décrivait l'interface ACRE (boutons de volume/canal), qui ne s'applique plus.
+En mission, le SL de Spartan est généralement le commandant de terrain : les éléments d'appui de la soirée (Griffon, Centaure…) passent sous ses ordres, et c'est sur la longue portée qu'il les coordonne.
 
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Interface de la radio longue portée (152 ou équivalent) dans Reforger, avec le canal et la fréquence visibles.
-{% endhint %}
+***
 
-### Fréquences typiques
+## Les fréquences
 
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Plan de fréquences repris de la doc A3. Valider qu'il est toujours utilisé avec notre setup Reforger.
+On parle de **fréquences**, pas de canaux. Ta 343 se règle automatiquement sur la fréquence de ton équipe quand tu la rejoins : l'outil ORBAT du Milsim Manager associe chaque équipe à sa fréquence. Ton leader la confirme au briefing.
 
 {% columns %}
 {% column %}
 
 #### Courte portée — 343
 
-| Canal | Élément   |
-| ----- | --------- |
-| 1     | Spartan-1 |
-| 2     | Spartan-2 |
-| 3     | Spartan-3 |
-| 4     | Spartan-4 |
+Une fréquence par fireteam, dans la bande de sa section. Exemple pour Spartan :
+
+| Fréquence | Élément        |
+| --------- | -------------- |
+| 38.0      | HQ de Spartan  |
+| 38.1      | Spartan-1      |
+| 38.2      | Spartan-2      |
 
 {% endcolumn %}
 
@@ -155,17 +114,11 @@ Elle sert à la coordination entre les leaders, entre les sections, et entre le 
 
 #### Longue portée — 152 / racks
 
-| Canal | Usage                |
-| ----- | -------------------- |
-| 1     | Spartan / HQ         |
-| 2     | Griffon / HQ         |
-| 3     | Centaure / HQ        |
-| 4     | Inter / Spartan      |
-| 5     | Inter / Griffon      |
-| 6     | Inter / Centaure     |
-| 7     | Inter / Recon        |
-| 8     | Urgence — Standby    |
-| 9     | Zeus (hors RP)       |
+Trois réseaux, dont les fréquences sont données au briefing :
+
+* **Section** : les leaders de la section et le commandement
+* **Appuis** : air, blindés et recon
+* **Zeus hors RP** : tout ce qui n'est pas du jeu
 
 {% endcolumn %}
 {% endcolumns %}
@@ -174,50 +127,62 @@ Elle sert à la coordination entre les leaders, entre les sections, et entre le 
 
 ## Le plan PACE
 
-Au début de chaque mission, chaque équipe devrait connaître son plan **PACE** : l'ordre des moyens de communication à utiliser si le précédent ne fonctionne plus.
+Au début de chaque mission, ton leader donne le plan **PACE** : l'ordre des moyens de communication à utiliser si le précédent ne fonctionne plus.
 
-| | Moyen | Exemple |
-| --- | --- | --- |
-| **P** — Primaire | Vive-voix | Le moyen normal au sein du fireteam |
-| **A** — Alternatif | Radio 343 / longue portée | Hors de portée de voix |
-| **C** — Contingence | Messager | Un soldat va porter le message |
-| **E** — Urgence | Signal visuel | Fumée, lumière, signal à la main |
+|                     | Moyen                     | Exemple                             |
+| ------------------- | ------------------------- | ----------------------------------- |
+| **P** — Primaire    | Vive-voix                 | Le moyen normal au sein du fireteam |
+| **A** — Alternatif  | Radio 343 / longue portée | Hors de portée de voix              |
+| **C** — Contingence | Messager                  | Un soldat va porter le message      |
+| **E** — Urgence     | Signal visuel             | Fumée, lumière, signal à la main    |
 
-On passe au moyen suivant **seulement** quand le précédent ne fonctionne plus. Le leader peut changer l'ordre selon la mission.
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Ajouté d'après le manuel de communication du 1st RRF (ordre voix → radio → messager → signal visuel). Valider l'ordre standard du CGQC.
+On passe au moyen suivant **seulement** quand le précédent ne fonctionne plus. C'est l'ordre de base : le leader l'adapte selon la mission.
 
 ***
 
 ## Termes communs
 
-| Terme                         | Signification                                                                                              |
-| ----------------------------- | ---------------------------------------------------------------------------------------------------------- |
-| **Affirmatif**                | Oui. Plus clair que « oui ».                                                                               |
-| **Négatif**                   | Non. Plus clair que « non ».                                                                               |
-| **Copy / Reçu**               | Message reçu.                                                                                              |
-| **Attendez / Standby**        | Message reçu, mais tu ne peux pas répondre tout de suite.                                                  |
-| **Envoyez / À l'écoute**      | Tu es prêt à recevoir le message.                                                                          |
-| **Break / Break-Break-Break** | Libérer les ondes pour un message prioritaire. Attends que la fréquence se libère avant de reparler.       |
-| **À vous**                    | Fin du message, une réponse est attendue.                                                                  |
-| **Terminé**                   | Fin de la communication, pas de réponse attendue.                                                          |
-| **En route**                  | Ordre compris, tu es en action.                                                                            |
-| **En position**               | Ordre exécuté, tu es prêt pour la suite. *« Bleu, en position. »*                                          |
-| **Cessez le feu**             | Pause dans les tirs. Face à un ennemi actif, continue : celui qui donne l'ordre n'a peut-être pas vu ta cible. |
-| **Silence**                   | Transmission interdite sauf pour les urgences.                                                             |
-| **SITREP**                    | Le leader demande un résumé rapide de ta situation.                                                        |
-| **UP**                        | Apte au combat. *« Bleu, SITREP? »* — *« Bleu, UP. »*                                                     |
+| Terme                    | Signification                                                                                         |
+| ------------------------ | ----------------------------------------------------------------------------------------------------- |
+| **Affirmatif**           | Oui. Plus clair que « oui ».                                                                          |
+| **Négatif**              | Non. Plus clair que « non ».                                                                          |
+| **Copy / Reçu**          | Message reçu.                                                                                         |
+| **Good check**           | Réponse à un MicCheck ou à un RadioCheck : tu entends bien.                                           |
+| **Say again**            | Tu n'as pas compris : redis le message. Évite « Répétez » : c'est un ordre de tir pour l'artillerie.  |
+| **Attendez / Standby**   | Message reçu, mais tu ne peux pas répondre tout de suite.                                             |
+| **Envoyez / À l'écoute** | Tu es prêt à recevoir le message.                                                                     |
+| **Break**                | Sépare deux parties d'un long message.                                                                |
+| **Break-Break**          | Interrompt la fréquence pour un message prioritaire. Tout le monde se tait et écoute.                 |
+| **À vous**               | Fin du message, une réponse est attendue.                                                             |
+| **Terminé**              | Fin de la communication, pas de réponse attendue.                                                     |
+| **En route**             | Ordre compris, tu es en action.                                                                       |
+| **En position**          | Ordre exécuté, tu es prêt pour la suite. *« Bleu, en position. »*                                     |
+| **Cessez le feu**        | Arrête de tirer immédiatement. Si un ennemi te menace directement, signale-le avant de reprendre.     |
+| **Silence**              | Transmission interdite sauf pour les urgences.                                                        |
+| **SITREP**               | Le leader demande un résumé rapide de ta situation.                                                   |
+| **UP**                   | Apte au combat. *« Bleu, SITREP? »* — *« Bleu, UP. »*                                                 |
 
 ### Discipline sonore
 
-* **Silencieux / Infiltration** — Tout le monde baisse la voix et utilise la 343 pour les communications.
-* **Combat / Action** — Tout le monde parle fort pour être entendu par-dessus les tirs.
+Ta voix a trois volumes, que tu changes avec <mark style="color:$primary;">**F3**</mark> : chuchoter, parler, crier.
 
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Est-ce qu'on peut ajuster la portée de la voix dans Reforger avec notre setup (la doc A3 utilisait Tab + molette avec ACRE)? Sinon, adapter cette section : la seule option serait de couper le vive-voix (T) et de passer à la 343.
+* **Silencieux / Infiltration** — Chuchote. Ce qui doit porter plus loin passe sur la 343.
+* **Combat / Action** — Crie pour être entendu par-dessus les tirs. Les messages critiques vont aussi sur la 343.
+
+L'IA ne t'entend pas encore, mais on joue comme si elle t'entendait.
+
+{% hint style="info" %}
+Cette matière est évaluée à la certification [C-COM-2 · Communication II et rapports](certifications/c-com-2-communication-ii-et-rapports/README.md).
+{% endhint %}
 
 ***
 
 ## Plus d'information
 
-* [Rapports - Contact et ACE](rapports-contact-et-ace.md)
-* [Comms I - Direct et Radio de base](../cadet/comms-i-direct-et-radio-de-base.md)
+{% content-ref url="rapports-contact-et-ace.md" %}
+[rapports-contact-et-ace.md](rapports-contact-et-ace.md)
+{% endcontent-ref %}
+
+{% content-ref url="../cadet/comms-i-direct-et-radio-de-base.md" %}
+[comms-i-direct-et-radio-de-base.md](../cadet/comms-i-direct-et-radio-de-base.md)
+{% endcontent-ref %}
