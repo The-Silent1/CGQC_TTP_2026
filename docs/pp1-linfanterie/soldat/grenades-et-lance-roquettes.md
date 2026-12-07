@@ -2,88 +2,56 @@
 icon: '4'
 ---
 
-# Grenades et Lance-roquettes
+# Explosifs
 
-Deux outils que chaque soldat doit savoir utiliser — et surtout, utiliser **sans blesser ses coéquipiers**.
+Deux outils que chaque soldat doit savoir utiliser, et surtout utiliser **sans blesser ses coéquipiers** : la grenade et le lance-roquettes léger.
 
-## Les Grenades
+Pratique au champ de tir de la map de training, seul ou avec ton binôme. C'est évalué à la [C-SI-1 · E3 Grenades et LAT](certifications/c-si-1-soldat-individuel/c-si-1-e3-grenades-et-lat.md).
+
+## Les grenades
 
 Comme pour tout le reste : <mark style="color:$primary;">**la pratique est essentielle.**</mark> Une grenade mal lancée est plus dangereuse pour ton équipe que pour l'ennemi.
 
 ### Lancer une grenade
 
-{% columns %}
-{% column %}
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Mécanique de lancer dans Reforger avec notre modpack :
-
-* Touche pour sortir / sélectionner une grenade
-* Comment la distance est contrôlée (angle du regard? durée du clic? molette?)
-* Est-ce qu'on peut faire un lancer par en dessous ou « cuire » la grenade?
-
-D'après la communauté, Reforger de base contrôle la distance **avec l'angle** : environ 45° pour la distance maximale, plus haut ou plus bas pour un lancer plus court. À valider.
-{% endcolumn %}
-
-{% column %}
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Grenade en main, prête à lancer, avec l'indicateur à l'écran (s'il y en a un).
-{% endhint %}
-{% endcolumn %}
-{% endcolumns %}
+1. Sélectionne ta grenade avec **5**, ou le slot où elle est rangée.
+2. Change de type de grenade avec la **molette**.
+3. **Clique et maintiens** pour retirer la goupille.
+4. **Relâche** pour lancer.
 
 ### Types de grenades
 
 #### Fragmentation
 
-Le type le plus classique. Elle tue par l'explosion et par les éclats de métal projetés tout autour. La plupart ont un délai de **4 à 5 secondes**.
+Le type le plus classique. Elle tue par l'explosion et par les éclats de métal projetés tout autour. Elle explose quelques secondes après le lancer.
 
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Modèles disponibles dans le kit Moderne (M67? autre?), leur délai et leur rayon. La doc A3 avait la V40 (offensive, légère) et la M67 (défensive, lourde).
-
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Icône d'inventaire de chaque grenade frag disponible dans l'arsenal Moderne.
-{% endhint %}
-
-#### Incapacitante (Flashbang)
+#### Incapacitante (flashbang)
 
 Désoriente l'ennemi avec un flash aveuglant et un bruit assourdissant. Surtout utilisée en combat urbain, avec un délai court.
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Est-ce qu'il y a des flashbangs dans le kit Moderne? Si non, retirer cette section.
 
 #### Fumigène
 
 Pas une grenade offensive. Elle sert à masquer les mouvements alliés, aveugler une position ennemie, ou marquer une position (fumée de couleur).
 
-L'emploi tactique de la fumée sera couvert plus en détail dans un chapitre ultérieur.
-
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Écran de fumée déployé entre une équipe et un bâtiment ennemi.
-{% endhint %}
-
 ### Les annonces
 
-| Annonce           | Quand                                                                                                     |
-| ----------------- | --------------------------------------------------------------------------------------------------------- |
-| **« Frag out! »** | Tu lances une grenade à fragmentation. Tes coéquipiers savent qu'une explosion s'en vient.                 |
-| **« Grenade! »**  | Tu vois une grenade ennemie arriver. Tout le monde à couvert.                                             |
-| **« Bad frag! »** | Ta grenade a rebondi ou est mal partie et peut blesser un coéquipier. Tout le monde à couvert.            |
-| **« Smoke out! »** | Tu lances un fumigène. Indique la couleur si c'est pour marquer.                                         |
+<figure><img src="../../.gitbook/assets/annonces-grenades.svg" alt="Annonces des grenades : « Frag out! » quand tu lances une grenade, une explosion s'en vient. « Grenade! » quand tu vois une grenade ennemie, tout le monde à couvert. « Bad frag! » quand ton lancer est raté, elle a rebondi ou est mal partie, tout le monde à couvert. « Smoke out! » quand tu lances un fumigène, indique la couleur si la fumée sert à marquer."><figcaption></figcaption></figure>
 
 {% hint style="warning" %}
-**Avant de lancer en attaque** — Assure-toi qu'aucun coéquipier n'est dans la zone visée, et qu'aucun ne risque d'y courir après ton lancer.
+**Avant de lancer en attaque** : assure-toi qu'aucun coéquipier n'est dans la zone visée, et qu'aucun ne risque d'y courir après ton lancer.
 {% endhint %}
 
 ***
 
-## Le Lance-roquettes Léger (LAT)
+## Le lance-roquettes léger (LAT)
 
-Comme rifleman, tu dois savoir utiliser un **lance-roquettes antichar jetable**. Tu vas parfois être le seul membre de l'équipe capable de régler un problème de véhicule.
+Comme [Rifleman LAT](../../informations-generales/roles.md), tu portes un **lance-roquettes antichar jetable**. Tu vas parfois être le seul membre de l'équipe capable de régler un problème de véhicule.
 
-### Le Backblast
+### Le backblast
 
-Tous les lanceurs ont un **backblast** : une zone derrière le tireur qui est violemment soufflée au moment du tir. Avec notre setup, cette surpression peut <mark style="color:$danger;">**assommer ou même tuer**</mark> un coéquipier qui s'y trouve.
+Tous les lanceurs ont un **backblast** : une zone de surpression derrière le tireur au moment du tir. Avec [ACE Backblast](https://anvil.acemod.org/components/backblast/), cette surpression peut <mark style="color:$danger;">**assommer ou même tuer**</mark> un coéquipier qui s'y trouve.
 
 C'est aussi primordial d'y penser avant de tirer **depuis l'intérieur d'un bâtiment**.
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — ACE Backblast est inclus dans `cgqc_ace_dev`? Taille de la zone (longueur/angle) et effet dans un espace clos. La doc officielle d'ACE ne donne pas ces valeurs.
 
 {% stepper %}
 {% step %}
@@ -115,52 +83,16 @@ Crie <mark style="color:$primary;">**« ROCKET! ROCKET! ROCKET! »**</mark> et f
 {% endstep %}
 {% endstepper %}
 
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Tireur LAT en position, binôme qui vérifie derrière lui. Idéalement une vue de côté avec la zone de backblast illustrée.
-{% endhint %}
+### Le M72 LAW
 
-### Les lanceurs
+Le lanceur standard : un lance-roquettes léger à usage unique, assez puissant pour détruire la plupart des véhicules, à l'exception des chars les plus blindés.
 
-#### M72 LAW
+* Il est **prêt à tirer** : pas besoin de le déployer.
+* **Règle la distance** de la mire avant de tirer.
+* Après le tir, le tube vide ne tombe pas tout seul : <mark style="color:$primary;">**Tab + Z**</mark> pour le laisser tomber.
 
-Le lanceur standard. Lance-roquettes léger américain à usage unique, conçu dans les années 1960. Il est assez puissant pour détruire la plupart des véhicules, à l'exception des chars les plus blindés.
-
-{% columns %}
-{% column %}
-
-#### Préparer et régler la distance
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> :
-
-* Faut-il déployer / armer le lanceur avant de tirer (le R de RHS dans A3)?
-* Ajustement de la distance de la mire : Page Up / Page Down? Plage et incréments?
-* Modèle exact dans notre arsenal (M72A3 vanilla ou une variante RHS?)
-  {% endcolumn %}
-
-{% column %}
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Vue dans la mire du LAW, armé, avec la distance réglée.
-{% endhint %}
-{% endcolumn %}
-{% endcolumns %}
-
-#### Autres lanceurs
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Est-ce que l'AT4 (M136) ou un autre LAT est disponible dans le kit Moderne? Si oui, ajouter une section avec ses variantes de munitions. L'ancien tableau A3 de l'AT4 :
-
-| Variante | Signification                | Usage                                    | Pénétration |
-| -------- | ---------------------------- | ---------------------------------------- | ----------- |
-| HEAT     | High Explosive Anti-Tank     | Antichar classique                       | 400 mm      |
-| HEDP     | High Explosive Dual Purpose  | Anti-bunker / bâtiment / personnel       | 150 mm      |
-| HP       | High Penetration             | Antichar avancé                          | 550 mm      |
+L'arsenal a aussi l'**AT4**, rarement utilisé. Le **NLAW** sert plutôt comme lanceur moyen (MAT), au chapitre Caporal.
 
 ### Estimer la distance
 
 Pour toucher avec un LAT, il faut avoir une idée de la **distance de la cible**. Demande à un coéquipier qui a des jumelles ou un télémètre, ou estime-la avec ta carte, puis règle ta mire en conséquence.
-
-***
-
-## Plus d'information
-
-* <https://anvil.acemod.org/components/backblast/>
-* [Rôles](../../informations-generales/roles.md) — Rifleman LAT
