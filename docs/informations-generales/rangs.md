@@ -75,7 +75,7 @@ Le premier rang d'une recrue qui rejoint le groupe. Tu as reçu ta Q-MB et es pr
 
 Indique une compréhension solide de l'infanterie de base et une bonne intégration dans le groupe. Le soldat devient un membre fiable sur qui l'équipe peut commencer à compter.
 
-* **Rôles typiques :** Rifleman, Grenadier, LAT, MAT, Gunner, Driver
+* **Rôles typiques :** Rifleman, Grenadier, AT, Combat Engineer, Combat Lifesaver, Gunner, Driver
 * **Skills :** Communications, CQB, Véhicules et Convois, LandNav
 
 ### Caporal-Chef - CplC.
