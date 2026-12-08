@@ -14,8 +14,9 @@ tags:
 * [Déroulement d'une mission](../../deroulement-d-une-mission.md)
 * [Sécurité et couverture](../../securite-couverture-et-dissimulation.md)
 * [Tir de combat](../../tir-de-combat.md)
+* [Drones](../../drones.md)
 
-## Exercice
+## Exercices
 
 Pour pratiquer, avec un instructeur :
 
@@ -23,13 +24,18 @@ Pour pratiquer, avec un instructeur :
 [c-si-1-e1-identification-roe-et-feux.md](c-si-1-e1-identification-roe-et-feux.md)
 {% endcontent-ref %}
 
+{% content-ref url="c-si-1-e2-drones.md" %}
+[c-si-1-e2-drones.md](c-si-1-e2-drones.md)
+{% endcontent-ref %}
+
 ## Évaluation
 
-Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'a préparé à faire :
+Avec un instructeur : réussie ou échouée. Elle porte sur ce que les exercices t'ont préparé à faire :
 
 * faire une identification positive avant d'engager, annoncer un contact rapidement puis le compléter (direction, distance, description), et cesser le feu sur ordre;
 * distinguer tir de précision et tir de zone;
-* utiliser la couverture et la posture appropriée.
+* utiliser la couverture et la posture appropriée;
+* réagir à un drone : l'annoncer, se figer, lire son vol, se disperser à couvert et l'engager sur ordre avec le bon point de visée.
 
 ## Requise pour
 
