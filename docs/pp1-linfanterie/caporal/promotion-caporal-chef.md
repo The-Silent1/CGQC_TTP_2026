@@ -4,7 +4,7 @@ icon: medal
 
 # Promotion : Caporal-Chef
 
-Ta promotion Caporal → Caporal-Chef demande les deux qualifications du Caporal, la [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md) et la [Q-NT · Navigation terrestre](qualifications/q-nt-navigation-terrestre.md), puis la décision des officiers. Quand tu penses être prêt pour une certification, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
+Ta promotion Caporal → Caporal-Chef demande les trois qualifications du Caporal, la [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md), la [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md) et la Q-INS · Insertion, puis la décision des officiers. Quand tu penses être prêt pour une certification, écris à <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
 
 ## Good job Viper!
 

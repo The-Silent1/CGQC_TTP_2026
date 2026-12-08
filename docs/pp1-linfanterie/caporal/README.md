@@ -13,9 +13,9 @@ Le Caporal est un Soldat confirmé. Tu connais plus de tactiques et de procédur
 
 Comme Caporal, tu as accès à de nouveaux rôles : Grenadier, Gunner et Driver (voir [Rangs](../../informations-generales/rangs.md)).
 
-Ton objectif en tant que Caporal : lire ce chapitre et obtenir ses deux qualifications, la <mark style="color:$primary;">**Q-EF · Équipe de feu**</mark> et la <mark style="color:$primary;">**Q-NT · Navigation terrestre**</mark>.
+Ton objectif en tant que Caporal : lire ce chapitre et obtenir ses trois qualifications : la <mark style="color:$primary;">**Q-EF · Équipe de feu**</mark>, la <mark style="color:$primary;">**Q-NT · Navigation et patrouille**</mark> et la <mark style="color:$primary;">**Q-INS · Insertion**</mark>.
 
-<figure><img src="../../.gitbook/assets/progression-caporal.svg" alt="Progression de Caporal à Caporal-Chef : critères, Q-EF (Small-Team Tactics II, Communication II et rapports, CQB) et Q-NT (Navigation terrestre I, Convoi)"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/progression-caporal.svg" alt="Progression de Caporal à Caporal-Chef : critères, Q-EF (Small-Team Tactics II, Communication II et rapports, CQB, Défense), Q-NT (Navigation terrestre I, Convoi, Patrouille) et Q-INS (Assaut aérien, Opérations maritimes)"><figcaption></figcaption></figure>
 
 Les critères pour devenir Caporal-Chef sont sur la page [Promotion : Caporal-Chef](promotion-caporal-chef.md).
 
@@ -31,7 +31,7 @@ Lis les pages dans l'ordre :
 6. [Véhicules et convois](vehicules-et-convois.md)
 7. [Exercices](exercices/README.md)
 8. [Certifications](certifications/README.md), avec leurs exercices
-9. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md) et [Q-NT · Navigation terrestre](qualifications/q-nt-navigation-terrestre.md)
+9. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md) et [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md)
 10. [Promotion : Caporal-Chef](promotion-caporal-chef.md)
 
 ## Seul ou avec ton fireteam

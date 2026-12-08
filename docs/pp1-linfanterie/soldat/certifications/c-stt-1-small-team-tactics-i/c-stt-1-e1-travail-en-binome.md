@@ -40,7 +40,7 @@ Rester ensemble, communiquer, couvrir, garder l'œil, sortir son buddy du troubl
 
 #### Mouvement en binôme
 
-Le binôme traverse le terrain, sans ennemi : un bouge, l'autre couvre. Chaque bond est annoncé : *« J'BOUGE! »*, puis *« SET! »* une fois en position. Le bounding sous le feu se pratique à l'[E2](c-ef-1-e2-drills-de-binome.md).
+Le binôme traverse le terrain, sans ennemi : un bouge, l'autre couvre. Chaque bond est annoncé : *« J'BOUGE! »*, puis *« SET! »* une fois en position. Le bounding sous le feu se pratique à l'[E2](c-stt-1-e2-drills-de-binome.md).
 {% endstep %}
 
 {% step %}

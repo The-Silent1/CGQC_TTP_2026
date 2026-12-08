@@ -4,7 +4,7 @@ icon: '5'
 
 # Mouvement et réaction au contact
 
-Comment te déplacer sans te faire toucher, et quoi faire quand ça commence à tirer. Ces réflexes te suivent à chaque mission; ils sont évalués à la [C-EF-1 · Binôme](certifications/c-ef-1-binome/README.md), et ton endurance au [C-PHY-1 · Parcours d'obstacles](certifications/c-phy-1-parcours-d-obstacles/README.md).
+Comment te déplacer sans te faire toucher, et quoi faire quand ça commence à tirer. Ces réflexes te suivent à chaque mission; ils sont évalués à la [C-STT-1 · Small-Team Tactics I](certifications/c-stt-1-small-team-tactics-i/README.md), et ton endurance au [C-PHY-1 · Parcours d'obstacles](certifications/c-phy-1-parcours-d-obstacles/README.md).
 
 ## Se déplacer
 

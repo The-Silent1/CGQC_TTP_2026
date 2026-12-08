@@ -32,4 +32,4 @@ Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'
 
 ## Requise pour
 
-* [Q-NT · Navigation terrestre](../../qualifications/q-nt-navigation-terrestre.md)
+* [Q-NT · Navigation et patrouille](../../qualifications/q-nt-navigation-terrestre.md)

@@ -1,13 +1,13 @@
 ---
 description: >-
   Manœuvrer en fireteam : formations, bounding entre binômes et rupture de
-  contact. Suite de la C-EF-1 · Binôme, à l'échelle du fireteam.
+  contact. Suite de la C-STT-1 · Small-Team Tactics I, à l'échelle du fireteam.
 tags:
   - certification
   - caporal
 ---
 
-# C-EF-2 · Small-Team Tactics II
+# C-STT-2 · Small-Team Tactics II
 
 ## Matière
 
@@ -17,8 +17,8 @@ tags:
 
 Pour pratiquer, avec ton fireteam et un instructeur :
 
-{% content-ref url="c-ef-2-e1-small-team-tactics.md" %}
-[c-ef-2-e1-small-team-tactics.md](c-ef-2-e1-small-team-tactics.md)
+{% content-ref url="c-stt-2-e1-small-team-tactics.md" %}
+[c-stt-2-e1-small-team-tactics.md](c-stt-2-e1-small-team-tactics.md)
 {% endcontent-ref %}
 
 ## Évaluation
