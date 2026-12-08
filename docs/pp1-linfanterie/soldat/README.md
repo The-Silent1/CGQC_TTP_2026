@@ -56,10 +56,11 @@ Lis les pages dans l'ordre :
 4. [Explosifs](grenades-et-lance-roquettes.md)
 5. [Mouvement et réaction au contact](mouvement-et-reaction-au-contact.md)
 6. [Travail d'équipe](le-binome-et-le-fireteam.md)
-7. [Exercices](exercices/README.md)
-8. [Certifications](certifications/README.md) : les certifications d'armes, le parcours d'obstacles, [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-STT-1 · Small-Team Tactics I](certifications/c-stt-1-small-team-tactics-i/README.md), avec leurs exercices
-9. [Q-SDT · Qualification de Soldat](qualifications/q-sdt-qualification-de-soldat.md)
-10. [Promotion : Caporal](promotion-caporal.md)
+7. [Drones](drones.md)
+8. [Exercices](exercices/README.md)
+9. [Certifications](certifications/README.md) : les certifications d'armes, le parcours d'obstacles, [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-STT-1 · Small-Team Tactics I](certifications/c-stt-1-small-team-tactics-i/README.md), avec leurs exercices
+10. [Q-SDT · Qualification de Soldat](qualifications/q-sdt-qualification-de-soldat.md)
+11. [Promotion : Caporal](promotion-caporal.md)
 
 ## Seul ou avec un instructeur
 

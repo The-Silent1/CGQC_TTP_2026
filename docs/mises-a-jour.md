@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261207
 
+* [Drones](pp1-linfanterie/soldat/drones.md) : nouvelle page. Les drones ennemis (observation, largueur, FPV) et à quelle distance tu les entends, comment ne pas te faire trouver, le sac brouilleur, et le drill de réaction à un drone : alerte, te figer, lire son vol (en image), couvert et dispersion, engager sur ordre d'un seul côté, environ 50 m devant (en image), puis quitter la position.
 * [Sources externes](references/sources-externes.md) : des sources sur la réaction aux drones (battle drill de l'US Army, JMRC, JIATF 401).
 * Small-Team Tactics : les certifications prennent le code C-STT. [C-STT-1 · Small-Team Tactics I](pp1-linfanterie/soldat/certifications/c-stt-1-small-team-tactics-i/README.md) (le binôme, ex C-EF-1) et [C-STT-2 · Small-Team Tactics II](pp1-linfanterie/caporal/certifications/c-stt-2-small-team-tactics-ii/README.md) (le fireteam, ex C-EF-2). Leurs pages et exercices ont changé d'adresse.
 * [Progression](informations-generales/progression.md) : diagramme mis à jour. Au Soldat, un exercice Drones s'ajoute à la C-SI-1. Au Caporal, la Défense (C-DEF-1) dans la Q-EF, la Patrouille (C-PAT-1) dans la Q-NT, maintenant Navigation et patrouille, et une troisième qualification, la Q-INS · Insertion (assaut aérien, opérations maritimes). Au Sergent, le Pathfinder (C-PTH-1) parmi les spécialités avancées; Plongeur et Parachute forment l'Insertion avancée.

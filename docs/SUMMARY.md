@@ -35,6 +35,7 @@
     * [Explosifs](pp1-linfanterie/soldat/grenades-et-lance-roquettes.md)
     * [Mouvement et réaction au contact](pp1-linfanterie/soldat/mouvement-et-reaction-au-contact.md)
     * [Travail d'équipe](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md)
+    * [Drones](pp1-linfanterie/soldat/drones.md)
     * [Exercices](pp1-linfanterie/soldat/exercices/README.md)
     * [Certifications](pp1-linfanterie/soldat/certifications/README.md)
       * [C-WEP-RIF · Fusil](pp1-linfanterie/soldat/certifications/c-wep-rif-fusil/README.md)
