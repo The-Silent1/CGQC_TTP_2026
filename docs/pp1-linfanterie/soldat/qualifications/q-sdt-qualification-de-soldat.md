@@ -43,8 +43,8 @@ tags:
 [c-si-1-soldat-individuel](../certifications/c-si-1-soldat-individuel/)
 {% endcontent-ref %}
 
-{% content-ref url="../certifications/c-ef-1-binome/" %}
-[c-ef-1-binome](../certifications/c-ef-1-binome/)
+{% content-ref url="../certifications/c-stt-1-small-team-tactics-i/" %}
+[c-stt-1-small-team-tactics-i](../certifications/c-stt-1-small-team-tactics-i/)
 {% endcontent-ref %}
 
 ## Réussite

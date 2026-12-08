@@ -40,9 +40,9 @@ tags:
 
 Tu rejoins maintenant les missions comme Soldat. Ta tâche principale : rester avec ton binôme et exécuter ensemble les ordres de ton Team Leader. Le reste vient avec l'expérience.
 
-Ton objectif en tant que Soldat : lire ce chapitre et obtenir la <mark style="color:$primary;">**Qualification de Soldat (Q-SDT)**</mark>. Elle regroupe tes certifications d'armes et le parcours d'obstacles, passés sur les parcours de Fort Stewart, puis la C-SI-1 · Soldat individuel (toi seul) et la C-EF-1 · Binôme (avec ton binôme).
+Ton objectif en tant que Soldat : lire ce chapitre et obtenir la <mark style="color:$primary;">**Qualification de Soldat (Q-SDT)**</mark>. Elle regroupe tes certifications d'armes et le parcours d'obstacles, passés sur les parcours de Fort Stewart, puis la C-SI-1 · Soldat individuel (toi seul) et la C-STT-1 · Small-Team Tactics I (avec ton binôme).
 
-<figure><img src="../../.gitbook/assets/progression-soldat.svg" alt="Progression de Soldat à Caporal : critères, Q-SDT et ses sept certifications (fusil, pistolet, grenades, lance-roquettes léger, parcours d'obstacles, Soldat individuel, Binôme)"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/progression-soldat.svg" alt="Progression de Soldat à Caporal : critères, Q-SDT et ses sept certifications (fusil, pistolet, grenades, lance-roquettes léger, parcours d'obstacles, Soldat individuel, Small-Team Tactics I)"><figcaption></figcaption></figure>
 
 Les critères pour devenir Caporal sont sur la page [Promotion : Caporal](promotion-caporal.md).
 
@@ -57,7 +57,7 @@ Lis les pages dans l'ordre :
 5. [Mouvement et réaction au contact](mouvement-et-reaction-au-contact.md)
 6. [Travail d'équipe](le-binome-et-le-fireteam.md)
 7. [Exercices](exercices/README.md)
-8. [Certifications](certifications/README.md) : les certifications d'armes, le parcours d'obstacles, [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-EF-1 · Binôme](certifications/c-ef-1-binome/README.md), avec leurs exercices
+8. [Certifications](certifications/README.md) : les certifications d'armes, le parcours d'obstacles, [C-SI-1 · Soldat individuel](certifications/c-si-1-soldat-individuel/README.md) et [C-STT-1 · Small-Team Tactics I](certifications/c-stt-1-small-team-tactics-i/README.md), avec leurs exercices
 9. [Q-SDT · Qualification de Soldat](qualifications/q-sdt-qualification-de-soldat.md)
 10. [Promotion : Caporal](promotion-caporal.md)
 

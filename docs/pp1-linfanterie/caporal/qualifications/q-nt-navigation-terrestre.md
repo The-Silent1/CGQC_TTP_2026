@@ -8,7 +8,7 @@ tags:
   - caporal
 ---
 
-# Q-NT · Navigation terrestre
+# Q-NT · Navigation et patrouille
 
 ## Exigences
 

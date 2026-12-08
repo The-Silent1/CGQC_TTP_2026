@@ -8,8 +8,8 @@ Une certification atteste que tu maîtrises une compétence. Son exercice sert �
 
 Pour la [Q-EF · Équipe de feu](../qualifications/q-ef-equipe-de-feu.md), avec ton fireteam :
 
-{% content-ref url="c-ef-2-small-team-tactics-ii/" %}
-[c-ef-2-small-team-tactics-ii](c-ef-2-small-team-tactics-ii/)
+{% content-ref url="c-stt-2-small-team-tactics-ii/" %}
+[c-stt-2-small-team-tactics-ii](c-stt-2-small-team-tactics-ii/)
 {% endcontent-ref %}
 
 {% content-ref url="c-com-2-communication-ii-et-rapports/" %}
@@ -20,7 +20,7 @@ Pour la [Q-EF · Équipe de feu](../qualifications/q-ef-equipe-de-feu.md), avec 
 [c-cqb-1-cqb](c-cqb-1-cqb/)
 {% endcontent-ref %}
 
-Pour la [Q-NT · Navigation terrestre](../qualifications/q-nt-navigation-terrestre.md), sur la carte et sur la route :
+Pour la [Q-NT · Navigation et patrouille](../qualifications/q-nt-navigation-terrestre.md), sur la carte et sur la route :
 
 {% content-ref url="c-nav-1-navigation-terrestre-i/" %}
 [c-nav-1-navigation-terrestre-i](c-nav-1-navigation-terrestre-i/)

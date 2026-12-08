@@ -14,8 +14,8 @@ tags:
 
 ### Certifications
 
-{% content-ref url="../certifications/c-ef-2-small-team-tactics-ii/" %}
-[c-ef-2-small-team-tactics-ii](../certifications/c-ef-2-small-team-tactics-ii/)
+{% content-ref url="../certifications/c-stt-2-small-team-tactics-ii/" %}
+[c-stt-2-small-team-tactics-ii](../certifications/c-stt-2-small-team-tactics-ii/)
 {% endcontent-ref %}
 
 {% content-ref url="../certifications/c-com-2-communication-ii-et-rapports/" %}

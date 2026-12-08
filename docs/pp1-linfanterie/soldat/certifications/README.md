@@ -34,6 +34,6 @@ Les deux autres se passent avec un instructeur : toi seul, puis avec ton binôme
 [c-si-1-soldat-individuel](c-si-1-soldat-individuel/)
 {% endcontent-ref %}
 
-{% content-ref url="c-ef-1-binome/" %}
-[c-ef-1-binome](c-ef-1-binome/)
+{% content-ref url="c-stt-1-small-team-tactics-i/" %}
+[c-stt-1-small-team-tactics-i](c-stt-1-small-team-tactics-i/)
 {% endcontent-ref %}

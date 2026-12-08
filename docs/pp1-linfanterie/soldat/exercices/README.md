@@ -16,8 +16,8 @@ Les exercices du Soldat se font en binôme ou en fireteam, la plupart du temps p
 | [C-WEP-LAT-E1 · Tir LAT](../certifications/c-wep-lat-lance-roquettes-leger/c-wep-lat-e1-tir-lat.md) | Zone d'explosifs | Binôme |
 | [C-PHY-1-E1 · Parcours d'obstacles](../certifications/c-phy-1-parcours-d-obstacles/c-phy-1-e1-parcours-d-obstacles.md) | Terrain avec obstacles | Seul |
 | [C-SI-1-E1 · Identification, ROE et feux](../certifications/c-si-1-soldat-individuel/c-si-1-e1-identification-roe-et-feux.md) | Point d'observation, cibles qui apparaissent | Seul, instructeur requis |
-| [C-EF-1-E1 · Travail en binôme](../certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md) | Terrain ouvert avec couverts | Binôme (fireteam idéal), instructeur ou TL |
-| [C-EF-1-E2 · Drills de binôme](../certifications/c-ef-1-binome/c-ef-1-e2-drills-de-binome.md) | Terrain ouvert avec couverts | Binôme, instructeur requis |
+| [C-STT-1-E1 · Travail en binôme](../certifications/c-stt-1-small-team-tactics-i/c-stt-1-e1-travail-en-binome.md) | Terrain ouvert avec couverts | Binôme (fireteam idéal), instructeur ou TL |
+| [C-STT-1-E2 · Drills de binôme](../certifications/c-stt-1-small-team-tactics-i/c-stt-1-e2-drills-de-binome.md) | Terrain ouvert avec couverts | Binôme, instructeur requis |
 
 ## Pratique libre
 

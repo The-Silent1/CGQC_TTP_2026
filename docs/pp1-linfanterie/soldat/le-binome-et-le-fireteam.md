@@ -6,7 +6,7 @@ icon: '6'
 
 Sur le terrain, tu ne seras (pratiquement) jamais seul. Il y aura toujours quelqu'un pour te couvrir et s'occuper de toi si tu es blessé, et vice-versa.
 
-Pratique avec ton binôme sur la map de training. C'est évalué à la [C-EF-1 · E1 Travail en binôme](certifications/c-ef-1-binome/c-ef-1-e1-travail-en-binome.md). Ce que tu fais seul (te déplacer, réagir au contact) est sur la page [Mouvement et réaction au contact](mouvement-et-reaction-au-contact.md).
+Pratique avec ton binôme sur la map de training. C'est évalué à la [C-STT-1 · E1 Travail en binôme](certifications/c-stt-1-small-team-tactics-i/c-stt-1-e1-travail-en-binome.md). Ce que tu fais seul (te déplacer, réagir au contact) est sur la page [Mouvement et réaction au contact](mouvement-et-reaction-au-contact.md).
 
 ## Le binôme
 
