@@ -6,3 +6,10 @@ Des manuels d'autres unités qui ont servi de point de départ à certaines page
 
 * [Infantry Battle Drills](https://joint-task-force-fatal.readthedocs.io/en/latest/infantry/battle_drills.html) : drills d'infanterie, base de Small-Team Tactics.
 * [MOUT](https://joint-task-force-fatal.readthedocs.io/en/latest/infantry/mout.html) : combat en zone bâtie, base de Combat en milieu clos (CQB).
+
+## Drones
+
+* [React to a Drone](https://warfighterforged.com/react-to-drone) (WarfighterForged) : le battle drill de l'US Army « React to UAS While Dismounted » (07-PLT-D8015) expliqué étape par étape. Base de la page Drones.
+* [Defeating the Drone – From JMRC's « Skynet Platoon »](https://juniorofficer.army.mil/defeating-the-drone-from-jmrcs-skynet-platoon/) (Center for Junior Officers) : l'équipe de drones ennemie de Hohenfels; se cacher vu d'en haut, discipline thermique, dispersion.
+* [Learning the Right Lessons in the UAS Fight](https://juniorofficer.army.mil/learning-the-right-lessons-in-the-uas-fight/) (Center for Junior Officers).
+* [Small Drones, Big Problems](https://media.defense.gov/2026/Jul/08/2003958884/-1/-1/1/SMALL-DRONES-BIG-PROBLEMS-A-FIRST-PRINCIPLES-APPROACH-TO-COUNTER-UAS.PDF) (JIATF 401, 2026) : le manuel américain de lutte anti-drone.
