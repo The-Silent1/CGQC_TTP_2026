@@ -179,4 +179,5 @@
   * [Commandement](references/commandement.md)
   * [Divers](references/divers.md)
   * [PACE et Confirmations](references/pace-et-confirmations.md)
+  * [Sources externes](references/sources-externes.md)
 * [Mises à jour](mises-a-jour.md)

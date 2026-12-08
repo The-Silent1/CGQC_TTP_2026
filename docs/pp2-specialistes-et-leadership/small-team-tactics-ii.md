@@ -95,7 +95,3 @@ Quand l'ennemi est trop fort, le fireteam se replie par bonds, sous le couvert d
 * Le TL les désigne **avant** le mouvement et les met à jour en route.
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Drills et terminologie standard du groupe (numérotation, calls exacts). Voir aussi [Objectifs Typiques](../references/objectifs-typiques.md).
-
-## Plus d'information
-
-* [1st RRF - Infantry Battle Drills](https://joint-task-force-fatal.readthedocs.io/en/latest/infantry/battle_drills.html)

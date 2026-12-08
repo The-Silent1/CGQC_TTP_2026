@@ -111,5 +111,3 @@ On utilise rarement des formations complexes : on s'en tient aux bases, adaptée
 {% content-ref url="certifications/c-ef-2-small-team-tactics-ii/c-ef-2-e1-small-team-tactics.md" %}
 [c-ef-2-e1-small-team-tactics.md](certifications/c-ef-2-small-team-tactics-ii/c-ef-2-e1-small-team-tactics.md)
 {% endcontent-ref %}
-
-* [1st RRF - Infantry Battle Drills](https://joint-task-force-fatal.readthedocs.io/en/latest/infantry/battle_drills.html)
