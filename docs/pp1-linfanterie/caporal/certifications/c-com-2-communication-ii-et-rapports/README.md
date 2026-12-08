@@ -28,7 +28,7 @@ Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'
 
 * t'identifier sur la radio, confirmer et répéter les ordres;
 * faire un MicCheck et répondre à un RadioCheck;
-* faire un rapport de contact complet et distinguer un soft contact d'un hard contact;
+* faire un rapport de contact complet et distinguer un contact léger (soft) d'un contact lourd (hard);
 * donner un ACE report concis.
 
 ## Requise pour

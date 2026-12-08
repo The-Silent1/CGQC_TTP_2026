@@ -42,7 +42,7 @@ La vraie question : **parler avant de tirer, ou tirer avant de parler?** Ça dé
 {% columns %}
 {% column %}
 
-### Contact léger : parle d'abord
+### Contact léger (*soft*) : parle d'abord
 
 L'ennemi ne menace pas directement ton équipe. Évalue :
 
@@ -55,7 +55,7 @@ Si tu as le temps : garde-le en joue, annonce le contact sur la 343 avec le plus
 
 {% column %}
 
-### Contact lourd : tire d'abord
+### Contact lourd (*hard*) : tire d'abord
 
 L'ennemi t'engage ou est sur le point de le faire.
 
