@@ -4,134 +4,115 @@ icon: '3'
 
 # Rapports de contact et ACE
 
-Deux rapports standardisés que tout le monde doit connaître par cœur. Ils rendent les réponses uniformes et faciles à traiter pour un leader occupé.
+Comme Soldat, tu signales déjà les contacts. Comme Caporal, tu les donnes dans un format fixe en quatre parties, et tu sais faire le point sur ton état et celui de ton équipe avec l'ACE report. Ces deux rapports rendent les réponses uniformes et faciles à traiter pour un leader occupé.
 
-## Les types de contact
+## Le rapport de contact
 
-{% columns %}
-{% column %}
-
-### Soft Contact
-
-Une rencontre où :
-
-* l'ennemi n'a **pas encore ouvert le feu**
-* l'ennemi **ne nous a pas encore vus**
-* il est encore possible de **manœuvrer** avant un engagement
-
-**Réaction :** n'engage pas immédiatement. Arrête-toi, garde le contact en joue, fais ton rapport et **attends les ordres**. Le leader va évaluer les options : contourner, éviter, attaquer.
-{% endcolumn %}
-
-{% column %}
-
-### Hard Contact
-
-Un engagement soudain, direct et violent :
-
-* l'ennemi **ouvre le feu** sur nous
-* l'ennemi nous a vus et va **engager d'un instant à l'autre**
-
-**Réaction :** <mark style="color:$danger;">**retourne le feu immédiatement**</mark> avec un tir de suppression massif, fais ton rapport, et applique le drill de [réaction au contact](small-team-tactics-i.md).
-{% endcolumn %}
-{% endcolumns %}
-
-***
-
-## Le Rapport de Contact
-
-Par défaut, en vive-voix, ou sur la 343 si ta section est hors de portée de voix. Le rapport contient jusqu'à 4 parties : on donne d'abord l'essentiel, puis on ajoute des détails si le temps le permet.
+Par défaut à la voix, ou sur la 343 si ton fireteam est hors de portée de voix. Le rapport contient jusqu'à quatre parties : on donne d'abord l'essentiel, puis les détails si le temps le permet.
 
 {% stepper %}
 {% step %}
-
 ### Alerte
 
-<mark style="color:$primary;">**« CONTACT! »**</mark>
+<mark style="color:$primary;">**« Contact ! »**</mark>
 {% endstep %}
 
 {% step %}
-
 ### Orientation
 
-Quelques mots pour donner la direction — celle qui sera utile au plus de soldats possible.
+Quelques mots pour donner la direction, celle qui sera utile au plus de soldats possible.
 
-* **Direction relative** — utile en déplacement, quand tout le monde va dans la même direction : *« Contact! Droite! »*
-* **Point cardinal** — utile en position fixe : *« Contact! Nord-ouest! »*
-* **Azimut** — précis, pour ceux qui sont assez proches de toi : *« Contact! Azimut 128! »*
-  {% endstep %}
-
-{% step %}
-
-### Description
-
-Quelques mots pour décrire le contact : *« Patrouille! »*, *« Véhicule blindé! »*, *« Soldat! »*
+* **Direction relative** : utile en déplacement, quand tout le monde va dans la même direction. *« Contact ! Droite ! »*
+* **Point cardinal** : utile en position fixe. *« Contact ! Nord-ouest ! »*
+* **Azimut** : précis, pour ceux qui sont assez proches de toi. *« Contact ! Azimut 128 ! »* Pour lire un azimut, voir [Navigation terrestre](landnav-i-navigation-terrestre.md).
 {% endstep %}
 
 {% step %}
+### Description
 
-### Information (facultatif)
+Quelques mots pour décrire le contact : *« Patrouille ! »*, *« Véhicule blindé ! »*, *« Soldat ! »*
+{% endstep %}
+
+{% step %}
+### Information
 
 Si le temps le permet :
 
-* **Distance** : *« … environ 300 mètres! »*
-* **Azimut précis** : *« … azimut 321! »*
-* **Actions** : *« … il nous engage! »* / *« … ils ne bougent pas. »*
-* **Position précise** : *« … sur le toit de la maison blanche! »*
-  {% endstep %}
-  {% endstepper %}
+* **Distance** : *« … environ 300 mètres ! »*
+* **Azimut précis** : *« … azimut 321 ! »*
+* **Actions** : *« … il nous engage ! »* / *« … ils ne bougent pas. »*
+* **Position précise** : *« … sur le toit de la maison blanche ! »*
+{% endstep %}
+{% endstepper %}
 
-> *« CONTACT! Nord-ouest! Patrouille! … 300 mètres, ils ne nous ont pas vus. »*
+### Contact lourd ou contact léger
 
-{% hint style="info" %}
-**Si le contact t'engage**, fais ça au plus simple et commence à tirer. **Si le contact est passif**, prends le temps de donner plus de détails et attends les ordres.
-{% endhint %}
+Comme Soldat, tu sais déjà quand tirer d'abord (contact lourd, *hard contact*) et quand parler d'abord (contact léger, *soft contact*). L'appel suit la même logique : sous le feu, tu donnes seulement l'alerte et l'orientation, puis tu tires. Quand tu as le temps, tu prends l'azimut et la distance et tu fais l'appel complet.
 
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Vue à la boussole dans Reforger, montrant comment lire un azimut pour un rapport de contact.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/rapport-contact.svg" alt="Les deux appels de contact. Contact lourd (hard) : l'ennemi t'engage, ou va le faire. Tu cries l'alerte et l'orientation : « Contact ! Nord-ouest ! » Ensuite tu tires tout de suite; description et information viennent quand tu peux, entre deux rafales. Contact léger (soft) : il ne t'a pas vu, il n'y a pas de tir. Tu as le temps, tu donnes les quatre parties : « Contact ! Azimut 321 ! Patrouille de quatre ! 300 mètres, ils ne nous ont pas vus. » Ensuite tu le gardes en joue, tu ne tires pas et tu attends les ordres."><figcaption></figcaption></figure>
+
+{% content-ref url="../soldat/mouvement-et-reaction-au-contact.md" %}
+[mouvement-et-reaction-au-contact.md](../soldat/mouvement-et-reaction-au-contact.md)
+{% endcontent-ref %}
 
 ***
 
-## L'ACE Report
+## L'ACE report
 
 **ACE** = **A**mmo / **C**asualties / **E**quipment.
 
-Une façon rapide de transmettre l'état d'un soldat ou d'une équipe, sans détails complexes et au final peu utiles. Les TL combinent l'information de leur fireteam et donnent un rapport concis au SL.
+Une façon rapide de transmettre l'état d'un soldat ou d'une équipe, sans détails complexes et au final peu utiles. Sur la radio, on dit « médical » pour les casualties.
 
-> **SL** : *« Spartan, donnez-moi un ACE report. »*
+Quand ton TL demande un ACE, chacun répond dans l'ordre d'affichage avec l'ammo et le médical, et ajoute l'équipement seulement si quelque chose a changé. Ton TL combine les réponses et donne un rapport concis au SL.
+
+> **SL**, sur la longue portée : *« Spartan-1, ACE report. »*
 >
-> **TL Spartan-1** : *« 1, standby. »* … *(vérifie son équipe)* … *« 1 : Ammo jaune, Casualties vert, un LAT utilisé. »*
+> **TL** : *« Spartan-1, standby. »*
+>
+> **TL**, sur la 343 : *« ACE. »*
+>
+> **Beaulieu** : *« Ammo vert, médical vert. »*
+>
+> **Tremblay** : *« Ammo jaune, médical vert, LAT utilisé. »*
+>
+> **TL**, sur la longue portée : *« Spartan, ici Spartan-1 : ammo jaune, médical vert, 0 jetables. »*
 
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Tableau visuel du code de couleur de l'ACE report (l'image de la doc A3 peut être réutilisée).
-{% endhint %}
+<figure><img src="../../.gitbook/assets/ace-report.svg" alt="ACE report. A · Ammo : ce qui te reste, 6 chargeurs de réserve plus celui dans l'arme. Vert : 4 à 6 chargeurs, tout va bien. Jaune : 3 chargeurs, correct pour un engagement, pense au ravitaillement. Rouge : 1 ou 2 chargeurs, le ravitaillement devient la priorité. Noir : seulement celui dans l'arme, on redistribue dans l'équipe. C · Casualties, sur la radio on dit « médical ». Vert : tout le monde va bien et bouge. Jaune : blessés légers, encore mobiles. Rouge : au moins un blessé immobile, on le soigne ou on le porte avant de bouger. Noir : des morts, ou l'équipe ne peut plus combattre. E · Equipment : pas de couleur, seulement ce qui a changé ou manque, « LAT utilisé », « 0 jetables »."><figcaption></figcaption></figure>
 
-### A — Ammo
+### A : Ammo
 
-Le nombre exact importe peu : c'est un **ratio**. Mentionne la MG séparément si son niveau est très différent.
+Le nombre exact importe peu : c'est un **ratio**. Tu pars avec 6 chargeurs de réserve, plus celui dans l'arme. Mentionne la MG séparément si son niveau est très différent.
 
-| Code      | Niveau                     | Signification                                            |
-| --------- | -------------------------- | -------------------------------------------------------- |
-| 🟢 Vert   | 50 %+ (6 chargeurs et +)   | All good.                                                |
-| 🟡 Jaune  | \~50 % (4-6 chargeurs)     | OK pour un engagement normal. Penser au ravitaillement.  |
-| 🔴 Rouge  | \~25 % (moins de 4)        | Besoin de ravitaillement. Ça devient l'objectif principal. |
-| ⚫ Noir   | Moins de 2 chargeurs       | Répartir les chargeurs dans l'équipe.                    |
+| Code  | Chargeurs de réserve | Signification                                        |
+| ----- | -------------------- | ---------------------------------------------------- |
+| Vert  | 4 à 6                | Tout va bien.                                        |
+| Jaune | 3                    | Correct pour un engagement. Pense au ravitaillement. |
+| Rouge | 1 ou 2               | Le ravitaillement devient la priorité.               |
+| Noir  | 0                    | Seulement celui dans l'arme. On redistribue dans l'équipe. |
 
-### C — Casualties
+### C : Casualties (« médical »)
 
-| Code      | Signification                          |
-| --------- | -------------------------------------- |
-| 🟢 Vert   | Tout le monde va bien et est mobile.   |
-| 🟡 Jaune  | Mobiles, mais blessés légers.          |
-| 🔴 Rouge  | Immobiles. Soldats au sol. Besoin de soutien. |
-| ⚫ Noir   | Pertes massives.                       |
+| Code  | Signification                                                        |
+| ----- | -------------------------------------------------------------------- |
+| Vert  | Tout le monde va bien et bouge.                                      |
+| Jaune | Blessés légers, encore mobiles.                                      |
+| Rouge | Au moins un blessé immobile : on le soigne ou on le porte avant de bouger. |
+| Noir  | Des morts, ou l'équipe ne peut plus combattre.                       |
 
-### E — Equipment
+Un blessé qui a besoin d'un medic tout de suite, tu le dis sans attendre l'ACE.
 
-Pas de code de couleur. Souligne ce qui a changé depuis le dernier engagement ou ce qui manque : *« Il reste un seul LAT sur deux. »* Mentionne aussi si tu as besoin d'un medic immédiatement.
+### E : Equipment
+
+Pas de code de couleur, et seulement si quelque chose a changé depuis le dernier engagement ou manque : *« LAT utilisé »*, *« 0 jetables »*.
 
 ***
 
 ## Plus d'information
 
-* [Comms II - Procédures Radio](comms-ii-procedures-radio.md)
+{% content-ref url="comms-ii-procedures-radio.md" %}
+[comms-ii-procedures-radio.md](comms-ii-procedures-radio.md)
+{% endcontent-ref %}
+
+{% content-ref url="landnav-i-navigation-terrestre.md" %}
+[landnav-i-navigation-terrestre.md](landnav-i-navigation-terrestre.md)
+{% endcontent-ref %}
