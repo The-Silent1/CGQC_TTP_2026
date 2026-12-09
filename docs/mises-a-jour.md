@@ -2,6 +2,10 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261209
+
+* [Maps](encadrement/game-masters/maps.md) : Palo Aspero, Trinca et Coalition Islands ajoutées à la liste, Wisborg Military Training Area aux maps de training.
+
 ## 261207
 
 * [Drones](pp1-linfanterie/soldat/drones.md) : nouvelle page. Les drones ennemis (observation, largueur, FPV) et à quelle distance tu les entends, comment ne pas te faire trouver, le sac brouilleur, et le drill de réaction à un drone : alerte, te figer, lire son vol (en image), couvert et dispersion, engager sur ordre d'un seul côté, environ 50 m devant (en image), puis quitter la position.
