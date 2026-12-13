@@ -2,6 +2,10 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261213
+
+* [Sources externes](references/sources-externes.md) : les manuels d'autres unités milsim (TTP3, UNITAF, 8th SOF) et le Ranger Handbook de l'US Army.
+
 ## 261209
 
 * [Maps](encadrement/game-masters/maps.md) : Palo Aspero, Trinca et Coalition Islands ajoutées à la liste, Wisborg Military Training Area aux maps de training.
