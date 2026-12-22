@@ -28,7 +28,7 @@ tags:
 
 ## Réussite
 
-Entrée de la qualification dans la fiche personnelle. Avec la [Q-EF](q-ef-equipe-de-feu.md) et la Q-INS, elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
+Entrée de la qualification dans la fiche personnelle. Avec la [Q-EF](q-ef-equipe-de-feu.md) et la [Q-INS](q-ins-insertion.md), elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
 
 ## Échec
 

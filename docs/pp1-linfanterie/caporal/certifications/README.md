@@ -37,3 +37,13 @@ Pour la [Q-NT · Navigation et patrouille](../qualifications/q-nt-navigation-ter
 {% content-ref url="c-pat-1-patrouille/" %}
 [c-pat-1-patrouille](c-pat-1-patrouille/)
 {% endcontent-ref %}
+
+Pour la [Q-INS · Insertion](../qualifications/q-ins-insertion.md), par les airs et par la mer :
+
+{% content-ref url="c-air-1-assaut-aerien/" %}
+[c-air-1-assaut-aerien](c-air-1-assaut-aerien/)
+{% endcontent-ref %}
+
+{% content-ref url="c-mar-1-operations-maritimes/" %}
+[c-mar-1-operations-maritimes](c-mar-1-operations-maritimes/)
+{% endcontent-ref %}

@@ -18,10 +18,12 @@ Les exercices du Caporal se font en fireteam, parfois à plusieurs fireteams, la
 | [C-VEH-1-E1 · Convoi](../certifications/c-veh-1-convoi/c-veh-1-e1-convoi.md) | Réseau routier | Deux fireteams et trois véhicules, instructeur requis |
 | [C-PAT-1-E1 · Patrouille et reconnaissance](../certifications/c-pat-1-patrouille/c-pat-1-e1-patrouille-et-reconnaissance.md) | Neptune | Fireteam, instructeur requis |
 | [C-PAT-1-E2 · Embuscade et link-up](../certifications/c-pat-1-patrouille/c-pat-1-e2-embuscade-et-link-up.md) | Neptune | Fireteam, instructeur requis |
+| [C-AIR-1-E1 · Assaut aérien](../certifications/c-air-1-assaut-aerien/c-air-1-e1-assaut-aerien.md) | Everon | Fireteam, pilote et instructeur requis |
+| [C-MAR-1-E1 · Opérations maritimes](../certifications/c-mar-1-operations-maritimes/c-mar-1-e1-operations-maritimes.md) | Everon | Fireteam, instructeur requis |
 
 ## Pratique libre
 
-Le serveur Training est toujours ouvert (voir [Reforger et info serveur](../../cadet/reforger-et-info-serveur.md)). Tu pratiques sur Camp Lacorne, Neptune ou la map de déploiement, comme expliqué aux [Exercices du Soldat](../../soldat/exercices/README.md). Les certifications se passent à Fort Stewart, celle de navigation sur le parcours Land Navigation.
+Le serveur Training est toujours ouvert (voir [Reforger et info serveur](../../cadet/reforger-et-info-serveur.md)). Tu pratiques sur Camp Lacorne, Neptune ou la map de déploiement, comme expliqué aux [Exercices du Soldat](../../soldat/exercices/README.md). Les certifications se passent à Fort Stewart, celle de navigation sur le parcours Land Navigation. Celles de la Q-INS se passent sur Everon, parce qu'il faut un rivage.
 
 {% hint style="info" %}
 Pour un exercice qui demande un fireteam : d'autres Caporaux ou Soldats, ou un instructeur via <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.
