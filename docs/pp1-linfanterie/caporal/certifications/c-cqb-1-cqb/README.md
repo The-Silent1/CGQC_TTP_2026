@@ -28,7 +28,8 @@ Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'
 * prendre n'importe quelle position dans le stack, en single et en split stack;
 * slicer une porte et annoncer ta décision;
 * entrer dans une pièce selon la méthode CGQC en respectant les priorités, sans traverser un seuil inutilement;
-* rester sur ton secteur une fois en place.
+* rester sur ton secteur une fois en place;
+* clearer et marquer un bâtiment, bruyant ou silencieux.
 
 ## Requise pour
 

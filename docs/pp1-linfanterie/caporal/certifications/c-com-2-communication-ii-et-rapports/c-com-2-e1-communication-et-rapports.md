@@ -1,7 +1,7 @@
 ---
 description: >-
-  Le joueur pratique les procédures radio, le rapport de contact et l'ACE
-  report. L'accent est sur la brièveté et la clarté sous pression.
+  Tu pratiques les procédures radio, le rapport de contact et l'ACE report.
+  L'accent est sur la brièveté et la clarté sous pression.
 tags:
   - exercice
   - groupe
@@ -12,15 +12,15 @@ tags:
 
 ## Lieu
 
-* Map de training — n'importe où
+* Map de training, n'importe où
 
 ## Format
 
-* Fireteam (minimum 4 joueurs)
+* Fireteam (quatre joueurs au minimum), avec un instructeur
 
 ## Requis
 
-* 343 configurées sur le même canal
+* 343 réglées sur la fréquence du fireteam
 * Instructeur au GM pour faire apparaître des contacts
 
 ## Déroulement
@@ -28,46 +28,42 @@ tags:
 {% stepper %}
 {% step %}
 
-#### RadioCheck
+#### MicCheck et RadioCheck
 
-Le TL lance un RadioCheck. Chacun répond dans l'ordre d'affichage. Répéter avec un MicCheck individuel.
+Tu fais un MicCheck en nommant ta fréquence. Ensuite, ton TL lance un RadioCheck : chacun répond dans l'ordre d'affichage, et si quelqu'un ne répond pas, le suivant continue.
 {% endstep %}
 
 {% step %}
 
 #### Confirmations
 
-L'instructeur donne une série d'ordres au joueur, au binôme, puis au fireteam. Chaque ordre doit être confirmé dans le bon format.
+L'instructeur te donne une série d'ordres, à toi, à ton binôme, puis au fireteam. Chaque ordre est confirmé dans le bon format.
 {% endstep %}
 
 {% step %}
 
 #### Rapports de contact
 
-L'instructeur fait apparaître des contacts (soft et hard). Le joueur qui les voit fait le rapport : alerte, orientation, description, information.
+L'instructeur fait apparaître des contacts légers et lourds. Si tu en vois un, tu fais le rapport : alerte, orientation, description, information. Contact lourd : alerte et direction, puis tu tires. Contact léger : l'appel complet, puis tu attends les ordres.
 {% endstep %}
 
 {% step %}
 
 #### ACE report
 
-Après un engagement, le SL demande un ACE report. Chaque TL combine l'information de son équipe et répond.
+Après un engagement, ton TL demande un ACE. Tu réponds à ton tour avec l'ammo et le médical, et l'équipement seulement s'il a changé. Ton TL combine les réponses en un seul rapport.
 {% endstep %}
 {% endstepper %}
 
 ## Objectifs pédagogiques
 
-* Utiliser le format d'identification sur la radio
+* T'identifier sur la radio
 * Confirmer et répéter les ordres
 * Faire un MicCheck et répondre à un RadioCheck
 * Faire un rapport de contact complet
-* Distinguer un soft contact d'un hard contact
+* Distinguer un contact léger (*soft*) d'un contact lourd (*hard*)
 * Donner un ACE report concis
 
-{% hint style="info" %}
-**Note générale** — La radio, c'est une conversation constante. Si tu ne réponds rien, ton leader ne sait pas si tu as entendu.
-{% endhint %}
-
 {% hint style="warning" %}
-**Note instructeur** — Mettre de la pression : multiplier les contacts en même temps et faire parler plusieurs joueurs à la fois. C'est là que la discipline radio se voit.
+**Note instructeur** : Mettre de la pression : multiplier les contacts en même temps et faire parler plusieurs joueurs à la fois. C'est là que la discipline radio se voit.
 {% endhint %}
