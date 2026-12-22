@@ -2,7 +2,7 @@
 description: >-
   La Q-EF confirme que tu travailles avec ton fireteam : manœuvrer en
   formation, communiquer sur la radio et entrer dans un bâtiment. Avec la
-  Q-NT, elle mène au rang de Caporal-Chef.
+  Q-NT et la Q-INS, elle mène au rang de Caporal-Chef.
 tags:
   - qualification
   - caporal
@@ -28,7 +28,7 @@ tags:
 
 ## Réussite
 
-Entrée de la qualification dans la fiche personnelle. Avec la [Q-NT](q-nt-navigation-terrestre.md), elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
+Entrée de la qualification dans la fiche personnelle. Avec la [Q-NT](q-nt-navigation-terrestre.md) et la Q-INS, elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
 
 ## Échec
 

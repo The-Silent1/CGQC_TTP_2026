@@ -1,8 +1,8 @@
 ---
 description: >-
   La Q-NT confirme que tu te diriges sur la carte et à la boussole, et que tu
-  tiens ton poste dans un convoi. Avec la Q-EF, elle mène au rang de
-  Caporal-Chef.
+  tiens ton poste dans un convoi. Avec la Q-EF et la Q-INS, elle mène au rang
+  de Caporal-Chef.
 tags:
   - qualification
   - caporal
@@ -24,7 +24,7 @@ tags:
 
 ## Réussite
 
-Entrée de la qualification dans la fiche personnelle. Avec la [Q-EF](q-ef-equipe-de-feu.md), elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
+Entrée de la qualification dans la fiche personnelle. Avec la [Q-EF](q-ef-equipe-de-feu.md) et la Q-INS, elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
 
 ## Échec
 
