@@ -4,250 +4,193 @@ icon: '6'
 
 # Véhicules et convois
 
-Les convois sont un élément clé de nos opérations : transport des troupes, logistique, mobilité. Chaque rôle demande une coordination précise.
+En convoi, chaque personne à bord a un travail, même comme passager. Comme Caporal, tu dois être capable de remplir <mark style="color:$primary;">**n'importe quel poste d'équipage**</mark> : conducteur, navigateur ou gunner. Cette matière est évaluée à la [C-VEH-1 · Convoi](certifications/c-veh-1-convoi/README.md).
 
-<mark style="color:$primary;">**Tous les joueurs doivent être capables de remplir n'importe quel rôle d'équipage.**</mark>
+## Embarquer
 
-## Embarquement
+Ton leader te dirige vers le véhicule, supervise l'embarquement et **monte en dernier**. Quand tu es à bord, annonce-le sur la 343 : *« Tremblay, in! »*
 
-Les **leaders montent toujours en dernier**. Après avoir reçu leur véhicule, ils y dirigent leurs membres, supervisent l'embarquement, puis montent.
+### Qui va où
 
-Quand tu embarques, annonce-le sur la 343 : *« Tremblay, in! »*
-
-### Positions typiques
-
-* **Leader** — Navigateur, en position passager, pour diriger le conducteur.
-* **MG** — Ne prend **pas** le poste de gunner : ça retire son arme du combat.
-* **Riflemen et autres** — Se partagent les postes de conducteur et de gunner.
-
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Un fireteam qui embarque dans un véhicule du kit Moderne, avec le leader qui attend à l'extérieur.
-{% endhint %}
+* **Le TL** est souvent le navigateur, à côté du conducteur. **Le SL ne l'est jamais** : il commande.
+* **Les Riflemen** se partagent les postes de conducteur et de gunner.
+* **La MG** reste idéalement passagère : si un Rifleman prend la tourelle, elle peut débarquer et tirer elle aussi.
 
 ***
 
-## Les rôles de l'équipage
+## Les postes d'équipage
 
 Idéalement, trois joueurs font fonctionner un véhicule.
 
 {% tabs %}
 {% tab title="Conducteur" %}
-
 ### Conducteur
 
-* Conduit en suivant les directions du navigateur.
-* Connaît l'ordre de marche et la vitesse de croisière du convoi.
-* Surveille la route pour les mines et les IED.
-* Garde au moins **20-30 m** avec le véhicule devant.
+* Suis les directions de ton navigateur.
+* Connais l'ordre de marche et la vitesse du convoi.
+* Surveille la route : mines et IED.
+* Garde ta distance avec le véhicule devant toi (voir [Espacement](#espacement)).
 * Marque la position du véhicule sur la carte avant de le quitter.
 
 #### Bail out!
 
-En cas de problème, c'est le conducteur qui sort le véhicule de la zone de tir, le met à l'abri si possible, et donne l'ordre : <mark style="color:$danger;">**« BAIL OUT! »**</mark> / **« ÉVACUEZ! »**
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Régulateur de vitesse / limiteur dans Reforger (la doc A3 utilisait Insert/Delete + Ctrl+molette)?
+Si le véhicule est en danger, c'est toi qui le sors de la zone de tir et le mets à l'abri si possible, puis qui donnes l'ordre d'évacuer : <mark style="color:$danger;">**« BAIL OUT! »**</mark> ou <mark style="color:$danger;">**« ÉVACUEZ! »**</mark>
 {% endtab %}
 
 {% tab title="Navigateur" %}
+### Navigateur
 
-### Navigateur / Commandant
+Tu lis la carte, tu annonces la route au conducteur et tu donnes les cibles au gunner. C'est assez exigeant pour ne rien faire d'autre.
 
-Assiste le conducteur en lisant la carte et en annonçant la route. C'est souvent le joueur en position de leadership. Il donne aussi les cibles au gunner.
-
-Ses tâches sont assez exigeantes pour qu'il n'en ait pas d'autres. **Le SL ne devrait jamais être navigateur.**
-
-* **Avant de partir** — Comprendre la route : point de départ, point d'arrivée, azimut, distance, points de repère. Poser des questions si le plan n'est pas clair.
-* **En route** — Informer le commandant quand un point de contrôle est atteint, quand un changement de direction est nécessaire, et de la distance parcourue.
-* **Terrain** — Tenir compte des capacités du véhicule : pentes, marais, forêts denses, cours d'eau.
-
-{% hint style="info" %}
-**Estimer une pente sur la carte** — Une ligne de contour sur 100 m de route = environ 10 % de pente. Deux lignes = 20 %. Quatre lignes sur 100 m : cherche une autre route.
-{% endhint %}
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Intervalle des lignes de contour sur nos maps Reforger (le calcul ci-dessus suppose 10 m).
+* **Avant de partir** : comprends la route (départ, arrivée, azimuts, distances, points de repère). Pose tes questions si le plan n'est pas clair.
+* **En route** : annonce au commandant du convoi chaque point de contrôle atteint, les changements de direction et la distance parcourue.
+* **Le terrain** : tiens compte de ce que ton véhicule peut traverser (pentes, marais, forêts denses, cours d'eau). Si les lignes de contour sont serrées sur ta route, cherches-en une autre (voir [Navigation terrestre](landnav-i-navigation-terrestre.md)).
 {% endtab %}
 
 {% tab title="Gunner" %}
-
 ### Gunner
 
-Responsable de la sécurité immédiate du véhicule, et parfois utilisé comme base de feu dans les assauts. Il reste à son poste à moins d'un ordre contraire.
+Tu protèges le véhicule, et tu sers parfois de base de feu dans un assaut. Tu restes à ton poste à moins d'un ordre contraire.
 
-* Maîtrise les systèmes d'armes du véhicule et leur réarmement.
-* Garde une observation à **360°**, même quand le contact semble venir d'une direction.
-* Communique en continu avec le commandant : reçoit les ordres de tir, donne des mises à jour.
-* Choisit et engage ses cibles selon la menace qu'elles représentent.
-
-#### Secteurs dans un convoi
-
-| Position dans le convoi | Secteur                  |
-| ----------------------- | ------------------------ |
-| Premier véhicule        | L'avant                  |
-| Véhicules du milieu     | Alternent droite / gauche |
-| Dernier véhicule        | L'arrière                |
-
-Adapte selon le terrain : si c'est l'océan à droite, inutile de le surveiller.
+* Connais l'arme du véhicule et comment la réarmer.
+* Observe à **360°**, même quand le contact semble venir d'une seule direction.
+* Parle en continu avec ton navigateur : il te donne les cibles, tu lui dis ce que tu vois.
+* Engage d'abord la cible la plus menaçante.
 {% endtab %}
 {% endtabs %}
 
-***
+### Les secteurs dans le convoi
 
-## Communication dans le véhicule
+Le secteur du gunner dépend de la place du véhicule. Adapte-le au terrain : s'il y a l'océan à droite, inutile de le surveiller.
 
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Toute cette section doit être réécrite pour Reforger. La doc A3 décrivait l'intercom ACRE (Crew / PAX, knob WORK, racks AN/VRC-110), qui n'existe plus. À documenter :
-
-* Est-ce que nos véhicules ont un intercom d'équipage (vanilla ou mod)?
-* Comment l'équipage accède à la radio longue portée du véhicule (rack)?
-* Comment un passager parle à l'équipage?
-
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Interface radio / intercom d'un véhicule du kit Moderne.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/convoi-secteurs.svg" alt="Les secteurs des gunners dans un convoi de quatre véhicules, vu du dessus. Le premier couvre l'avant, le deuxième la droite, le troisième la gauche, le dernier l'arrière. 20 à 100 m entre les véhicules."><figcaption></figcaption></figure>
 
 ***
 
-## Vigilance, Vitesse et Espacement
+## Les radios du véhicule
+
+{% columns %}
+{% column %}
+À bord, trois radios s'ajoutent aux tiennes dans ton menu radio (<mark style="color:$primary;">**G**</mark>) et s'utilisent comme elles (voir [Comms I](../cadet/comms-i-direct-et-radio-de-base.md)) :
+
+* **Crew Comms** : la radio interne. Tout le monde à bord peut y parler, passagers compris. C'est elle qui est sélectionnée par défaut.
+* **Vehicle Radio 1** : le réseau du peloton.
+* **Vehicle Radio 2** : le réseau du convoi, entre les véhicules (70.0).
+
+Tout le monde à bord entend les deux radios du véhicule, mais seuls le conducteur, le commandant et les gunners peuvent y transmettre. Aux autres places, elles sont marquées **(RX)** : écoute seulement.
+
+Avant de transmettre, vérifie laquelle est sélectionnée. Avant de partir, vérifie que les fréquences des deux radios du véhicule sont celles du briefing.
+{% endcolumn %}
+
+{% column %}
+<figure><img src="../../.gitbook/assets/vehicule-radios.webp" alt="Le menu radio à bord d'un véhicule : Crew Comms sélectionnée, Vehicle Radio 1, Vehicle Radio 2, et tes deux radios personnelles"><figcaption><p>Crew Comms, Vehicle Radio 1 et 2, et tes propres radios. Les fréquences sont un exemple.</p></figcaption></figure>
+{% endcolumn %}
+{% endcolumns %}
+
+***
+
+## En route
 
 ### Vigilance
 
-Tout le monde à bord surveille son secteur pour une couverture à **360°**. La vigilance permet de repérer une embuscade et de lui enlever l'effet de surprise. Un relâchement laisse l'ennemi exploiter les angles morts.
-
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Vue du dessus d'un véhicule avec les secteurs de chaque passager (la figure MRAP de la doc A3 peut être refaite avec un véhicule Reforger).
-{% endhint %}
+Tout le monde à bord surveille son côté, passagers compris, pour couvrir **360°**. C'est ce qui permet de repérer une embuscade avant d'être dedans.
 
 ### Vitesse
 
-La vitesse contribue à la sécurité : un convoi rapide est plus difficile à engager. Mais un convoi trop étalé perd le soutien mutuel de ses armes. Le **véhicule de tête** surveille sa vitesse et la proximité des véhicules qui le suivent.
+Un convoi rapide est plus difficile à toucher, mais un convoi trop étalé ne peut plus s'entraider. Le véhicule de tête surveille sa vitesse et ceux qui le suivent.
 
-Si le véhicule de tête doit freiner brusquement, son conducteur annonce : <mark style="color:$danger;">**« BRAKE! BRAKE! BRAKE! »**</mark> / **« FREINAGE! FREINAGE! FREINAGE! »**
+S'il doit freiner brusquement, son conducteur annonce : <mark style="color:$danger;">**« BRAKE! BRAKE! BRAKE! »**</mark> ou <mark style="color:$danger;">**« FREINAGE! FREINAGE! FREINAGE! »**</mark>
 
 ### Espacement
 
-Selon le terrain, garde **20 à 100 m** entre les véhicules. Ça réduit l'effet des explosifs et empêche l'ennemi de concentrer ses tirs sur plusieurs véhicules. C'est particulièrement important aux arrêts, dans les virages et aux changements de direction.
+Garde **20 à 100 m** entre les véhicules selon le terrain, **jamais moins de 20 m**, surtout aux arrêts, dans les virages et aux changements de direction. Une explosion ou une rafale ne doit pas toucher deux véhicules à la fois.
 
-La vitesse et l'espacement sont fixés par le **commandant du convoi**. Tous les conducteurs suivent ses instructions.
+Le **commandant du convoi** fixe la vitesse et l'espacement; tous les conducteurs suivent.
 
 ***
 
-## Haltes et Débarquements
+## Haltes et débarquement
 
-Les véhicules de transport sont vulnérables. Un seul RPG peut anéantir tout un véhicule et ses passagers. Évite de rester embarqué comme passager quand ce n'est pas nécessaire.
+Un seul RPG peut détruire un véhicule et tous ses passagers : ne reste pas à bord sans raison.
 
-### Quand débarquer?
+* **Courte halte (30 secondes et moins)** : reste à bord et continue d'observer.
+* **Longue halte** : sur l'ordre de ton leader, débarque et exécute le **dismount drill**.
 
-* **Courte halte (30 s et moins)** — Les troupes restent à bord, mais continuent d'observer.
-* **Longue halte** — Les leaders ordonnent le débarquement et on exécute le **dismount drill**.
-
-Au départ, les leaders donnent l'ordre *« On embarque! »*, et chaque TL **compte ses hommes** à chaque débarquement et rembarquement.
-
-{% hint style="info" %}
-Quelle que soit la durée de la halte, **le gunner reste à bord** et sert de base de feu, à moins d'un ordre spécifique.
-{% endhint %}
+**Le gunner reste à bord** dans les deux cas et sert de base de feu, à moins d'un ordre contraire. Au départ, ton leader ordonne *« On embarque! »*. Ton TL **compte ses hommes** à chaque débarquement et à chaque rembarquement.
 
 ### Dismount drill
 
 {% tabs %}
-{% tab title="Sous le feu" %}
-1. **Débarque** — Dès que le véhicule est arrêté ou roule assez lentement.
-2. **Tire et va à couvert** — Ouvre le feu vers les positions ennemies connues ou suspectées en te dirigeant vers le couvert le plus proche. Sinon, utilise le véhicule ou couche-toi.
-3. **Réaction au contact** — Applique le drill de [réaction au contact](small-team-tactics-i.md) jusqu'à nouvel ordre.
-4. **Vérifie le sol** — Si la situation le permet, observe le sol jusqu'à 25 m autour du véhicule. Les embuscades impliquent souvent des mines.
+{% tab title="Sans contact" %}
+1. **Vérifie le sol à tes pieds** une fois le véhicule arrêté, puis débarque.
+2. **Éloigne-toi** d'au moins **15 m**, vers un couvert. Sinon, à genoux ou couché.
+3. **Vérifie le sol** jusqu'à **25 m** autour du véhicule : mines et explosifs.
+4. **Couvre ton secteur** jusqu'à l'ordre de rembarquer ou de continuer.
+
+<figure><img src="../../.gitbook/assets/convoi-dismount.svg" alt="Dismount drill sans contact, vu du dessus. 1 : vérifie le sol à tes pieds avant de descendre. 2 : éloigne-toi d'au moins 15 m du véhicule. 3 : vérifie le sol jusqu'à 25 m autour du véhicule. 4 : couvre ton secteur vers l'extérieur. Le gunner reste à bord et sert de base de feu."><figcaption></figcaption></figure>
 {% endtab %}
 
-{% tab title="Sans contact" %}
-1. **Débarque** — Une fois le véhicule arrêté.
-2. **Éloigne-toi** — Au moins **15 m** du véhicule, vers un couvert. Sinon, à genoux ou couché.
-3. **Vérifie le sol** — Contrôle visuel sur 25 m autour du véhicule pour les mines et les explosifs.
-4. **Sécurité** — Couvre ton secteur jusqu'à l'ordre de rembarquer ou de continuer.
+{% tab title="Sous le feu" %}
+1. **Débarque** dès que le véhicule est arrêté ou roule assez lentement.
+2. **Tire et va à couvert** : ouvre le feu vers les positions ennemies connues ou suspectées en allant vers le couvert le plus proche. Sinon, utilise le véhicule ou couche-toi.
+3. **Réagis au contact** comme à pied (voir [Mouvement et réaction au contact](../soldat/mouvement-et-reaction-au-contact.md)), jusqu'à nouvel ordre.
+4. **Vérifie le sol** autour du véhicule dès que la situation le permet : une embuscade cache souvent des mines.
 {% endtab %}
 {% endtabs %}
 
 ### Secteurs par défaut
 
-Les leaders peuvent assigner les secteurs à chaque halte, mais c'est une bonne habitude de donner des **secteurs par défaut avant de partir**. Par exemple : Bleu couvre toujours l'est, Jaune l'ouest. Tout le monde sait quoi faire en débarquant.
+Ton leader peut donner des secteurs à chaque halte, mais le mieux est d'en avoir **par défaut avant de partir**. Par exemple : Bleu couvre toujours l'est, Jaune l'ouest. Tout le monde sait quoi faire en débarquant.
 
-* La **MG** couvre idéalement le secteur opposé à celui du gunner.
-* Les autres se répartissent les secteurs selon la position de leur véhicule dans le convoi : le premier vers l'avant, le dernier vers l'arrière, ceux du centre sur les côtés.
+* **La MG** couvre idéalement le secteur opposé à celui du gunner.
+* **Les autres** se placent selon leur véhicule : le premier couvre l'avant, le dernier l'arrière, ceux du centre les côtés.
 
 ### Formations d'arrêt
 
-{% columns %}
-{% column %}
+* **Arête de poisson (*herringbone*)** : l'arrêt standard. Chaque véhicule se déporte d'un côté de la route, en alternance, à environ **45°**. Rapide à former, et mieux protégé qu'une file. En terrain ouvert, suis la direction de déplacement plutôt que la route.
+* **Coil** : pour les blindés, en arrêt prolongé. Chaque véhicule tourne l'avant, son blindage le plus épais, vers sa direction de menace.
 
-#### Arête de poisson (Herringbone)
-
-La formation d'arrêt standard. Les véhicules se déportent en alternance de chaque côté de la route — 1er à droite, 2e à gauche, 3e à droite… — orientés à environ **45°**.
-
-* Rapide à mettre en place
-* Meilleure sécurité qu'une file indienne
-* Bon espacement contre les IED et les RPG
-
-En terrain ouvert, la direction de déplacement remplace la route comme référence.
-{% endcolumn %}
-
-{% column %}
-
-#### Coil
-
-Pour les véhicules **blindés** en arrêt prolongé. Sécurité à 360°.
-
-1. Le véhicule de tête reste orienté vers l'avant.
-2. Le 2e se place à gauche, blindage frontal vers la gauche.
-3. Le 3e se place à droite, blindage frontal vers la droite.
-4. Le dernier pivote pour faire face à l'arrière.
-
-Chaque véhicule présente son blindage le plus résistant à sa direction de menace.
-{% endcolumn %}
-{% endcolumns %}
-
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Vue du dessus (caméra GM) d'un convoi de 4 véhicules en arête de poisson, puis en coil.
-{% endhint %}
+<figure><img src="../../.gitbook/assets/convoi-arret.svg" alt="Les formations d'arrêt, vues du dessus, l'avant vers le haut. Arête de poisson : les véhicules se déportent en alternance, le premier à droite de la route, le deuxième à gauche, orientés à 45° vers l'extérieur. Coil : le premier véhicule fait face à l'avant, le deuxième à gauche, le troisième à droite, le dernier à l'arrière."><figcaption></figcaption></figure>
 
 ***
 
-## Actions au Contact
+## Actions au contact
+
+<figure><img src="../../.gitbook/assets/convoi-contact.svg" alt="Réagir à une embuscade en convoi, vu du dessus. Push through, la réaction par défaut : le convoi ne s'arrête pas, les gunners ripostent en roulant jusqu'à la sortie de la zone de danger. Assault through, sur ordre : les véhicules s'arrêtent, les gunners couvrent et l'infanterie débarque et manœuvre vers l'ennemi."><figcaption></figcaption></figure>
 
 {% tabs %}
-{% tab title="Push" %}
+{% tab title="Push through" %}
+### « Push through! »
 
-### Passage en force — « Push through! »
+<mark style="color:$primary;">**La réaction par défaut à une embuscade**</mark> : force le passage, sans t'arrêter, jusqu'à la sortie de la zone de danger.
 
-**La réaction par défaut à une embuscade** : forcer le passage sans s'arrêter jusqu'à être sorti de la zone de danger.
-
-* Les gunners **ripostent immédiatement** avec un feu nourri vers l'origine des tirs, même sans voir l'ennemi.
-* Le conducteur de tête **surveille la route** pour les IED.
-  {% endtab %}
-
-{% tab title="Assaut" %}
-
-### Débarquement et assaut — « Assault through! »
-
-* Les troupes **débarquent** pendant que les gunners couvrent.
-* L'infanterie et les véhicules **manœuvrent** vers l'ennemi pour le neutraliser.
-* Une fois l'ennemi éliminé, on **rembarque** et on continue.
-
-La manœuvre doit être rapide pour ne pas trop dévier le convoi de sa route.
+* **Gunners** : ripostez immédiatement vers l'origine des tirs, même sans voir l'ennemi.
+* **Conducteur de tête** : surveille la route pour les IED.
 {% endtab %}
 
-{% tab title="Véhicule down" %}
+{% tab title="Assault through" %}
+### « Assault through! »
 
+Sur ordre seulement.
+
+1. Débarque pendant que les gunners couvrent.
+2. L'infanterie et les véhicules manœuvrent vers l'ennemi pour le neutraliser.
+3. Une fois l'ennemi éliminé, rembarque : le convoi repart.
+{% endtab %}
+
+{% tab title="Véhicule immobilisé" %}
 ### Véhicule immobilisé
 
-* Quiconque voit un véhicule hors service annonce <mark style="color:$danger;">**« Véhicule down! »**</mark>
-* Les autres véhicules **le contournent** et se repositionnent hors de la zone de danger.
-* L'équipage immobilisé **rejoint les forces alliées**, sans attirer d'autres véhicules dans l'embuscade.
-* Une fois la zone sécurisée seulement : remorquer, pousser ou réparer le véhicule.
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Réparation sur le terrain dans Reforger avec notre setup : qui peut réparer, avec quel outil, et quelles pannes sont réparables? Est-ce que le remorquage existe?
+* Si tu vois un véhicule hors service, annonce : <mark style="color:$danger;">**« Véhicule down! »**</mark>
+* Les autres véhicules **le contournent** et sortent de la zone de danger.
+* Si tu es à bord, **rejoins les forces alliées**. N'attire pas d'autres véhicules dans l'embuscade.
+* On répare seulement **une fois la zone sécurisée**. Il faut une clé (*wrench*) : c'est habituellement le travail de l'ingénieur.
 {% endtab %}
 
 {% tab title="Terrain contraignant" %}
-
 ### Terrain contraignant
 
-Quand le terrain limite fortement les véhicules (passage étroit, encaissé, obligé) : **l'infanterie débarque** et fait un sweep en avant pour sécuriser la zone, en restant à portée de tir des véhicules.
+Dans un passage étroit ou encaissé, le convoi ne peut plus manœuvrer. L'infanterie **débarque et sécurise la zone en avant**, en restant à portée de tir des véhicules.
 {% endtab %}
 {% endtabs %}
 
@@ -255,21 +198,23 @@ Quand le terrain limite fortement les véhicules (passage étroit, encaissé, ob
 
 ## Identifier les véhicules
 
+Les véhicules ennemis que tu croises sont surtout russes.
+
+| Type     | Comment le reconnaître                             | Menace                                                  |
+| -------- | -------------------------------------------------- | ------------------------------------------------------- |
+| **Char** | Canon énorme qui dépasse largement du véhicule     | Très élevée                                             |
+| **BMP**  | Chenilles, petit autocanon                         | Dévastateur contre l'infanterie et les véhicules légers |
+| **BTR**  | 8 roues, petit canon, blindage léger               | Moins dangereux qu'un BMP                               |
+| **BRDM** | 4 roues, encore moins de blindage                  | Léger                                                   |
+
+**R pour roues** : BMP, pas de R, pas de roues. BTR et BRDM ont un R, donc des roues : 8 pour le BTR, 4 pour le BRDM.
+
 {% hint style="info" %}
-Si tu ne connais pas le modèle exact, mais que ça a du blindage et un gros canon : annonce <mark style="color:$primary;">**« Blindé! »**</mark>. C'est plus général — et plus juste — que « tank ».
+Tu ne connais pas le modèle, mais il a du blindage et un gros canon? Annonce <mark style="color:$primary;">**« Blindé! »**</mark>. C'est plus général, et plus juste, que « tank ».
 {% endhint %}
 
-| Type      | Comment le reconnaître                                                  | Menace                                          |
-| --------- | ----------------------------------------------------------------------- | ----------------------------------------------- |
-| **Char**  | Canon énorme qui dépasse largement du véhicule.                          | Très élevée.                                    |
-| **BMP**   | Chenilles, petit autocanon (\~30 mm).                                    | Dévastateur contre l'infanterie et les véhicules légers. |
-| **BTR**   | 8 roues, petit canon, blindage léger.                                    | Moins dangereux qu'un BMP.                      |
-| **BRDM**  | 4 roues, encore moins de blindage.                                       | Léger.                                          |
+## Plus d'information
 
-**Truc pour s'en souvenir — R pour Roue :** BMP, pas de R, pas de roues. BTR, un R, beaucoup de roues. BRDM, un R, peu de roues.
-
-<mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — Quels véhicules ennemis sont présents dans nos factions OPFOR actuelles? Ajuster la liste.
-
-{% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Une image de chaque véhicule ennemi courant (char, BMP, BTR, BRDM ou équivalents Reforger) et des véhicules alliés du kit Moderne.
-{% endhint %}
+{% content-ref url="certifications/c-veh-1-convoi/README.md" %}
+[README.md](certifications/c-veh-1-convoi/README.md)
+{% endcontent-ref %}
