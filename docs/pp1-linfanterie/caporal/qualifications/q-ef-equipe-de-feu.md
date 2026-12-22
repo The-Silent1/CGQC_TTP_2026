@@ -1,8 +1,8 @@
 ---
 description: >-
   La Q-EF confirme que tu travailles avec ton fireteam : manœuvrer en
-  formation, communiquer sur la radio et entrer dans un bâtiment. Avec la
-  Q-NT et la Q-INS, elle mène au rang de Caporal-Chef.
+  formation, communiquer sur la radio, entrer dans un bâtiment et tenir une
+  position. Avec la Q-NT et la Q-INS, elle mène au rang de Caporal-Chef.
 tags:
   - qualification
   - caporal
@@ -24,6 +24,10 @@ tags:
 
 {% content-ref url="../certifications/c-cqb-1-cqb/" %}
 [c-cqb-1-cqb](../certifications/c-cqb-1-cqb/)
+{% endcontent-ref %}
+
+{% content-ref url="../certifications/c-def-1-defense/" %}
+[c-def-1-defense](../certifications/c-def-1-defense/)
 {% endcontent-ref %}
 
 ## Réussite

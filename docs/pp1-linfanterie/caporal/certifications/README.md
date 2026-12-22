@@ -20,6 +20,10 @@ Pour la [Q-EF · Équipe de feu](../qualifications/q-ef-equipe-de-feu.md), avec 
 [c-cqb-1-cqb](c-cqb-1-cqb/)
 {% endcontent-ref %}
 
+{% content-ref url="c-def-1-defense/" %}
+[c-def-1-defense](c-def-1-defense/)
+{% endcontent-ref %}
+
 Pour la [Q-NT · Navigation et patrouille](../qualifications/q-nt-navigation-terrestre.md), sur la carte et sur la route :
 
 {% content-ref url="c-nav-1-navigation-terrestre-i/" %}
