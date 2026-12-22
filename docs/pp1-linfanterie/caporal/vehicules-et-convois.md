@@ -1,5 +1,5 @@
 ---
-icon: '6'
+icon: '8'
 ---
 
 # Véhicules et convois

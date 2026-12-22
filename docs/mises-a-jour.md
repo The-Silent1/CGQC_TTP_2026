@@ -2,6 +2,10 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261222
+
+* [Caporal](pp1-linfanterie/caporal/README.md) : les icônes des pages suivent de nouveau l'ordre de lecture.
+
 ## 261221
 
 * [Grenadier](pp1-linfanterie/caporal/grenadier.md) : nouvelle page. Le lance-grenades et ses trois munitions, le tir en cloche en image, corriger après l'impact, les vérifications avant de tirer, les annonces (*« Forty out! »*) et l'appui à ton fireteam.

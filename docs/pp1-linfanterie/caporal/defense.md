@@ -1,5 +1,5 @@
 ---
-icon: shield
+icon: '5'
 ---
 
 # Défense

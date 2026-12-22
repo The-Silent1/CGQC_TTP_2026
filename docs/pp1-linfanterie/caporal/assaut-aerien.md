@@ -1,5 +1,5 @@
 ---
-icon: helicopter
+icon: '9'
 ---
 
 # Assaut aérien
