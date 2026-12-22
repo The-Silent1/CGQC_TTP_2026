@@ -24,7 +24,7 @@ Pour la [Q-EF · Équipe de feu](../qualifications/q-ef-equipe-de-feu.md), avec 
 [c-def-1-defense](c-def-1-defense/)
 {% endcontent-ref %}
 
-Pour la [Q-NT · Navigation et patrouille](../qualifications/q-nt-navigation-terrestre.md), sur la carte et sur la route :
+Pour la [Q-NT · Navigation et patrouille](../qualifications/q-nt-navigation-terrestre.md), sur la carte, sur la route et en patrouille :
 
 {% content-ref url="c-nav-1-navigation-terrestre-i/" %}
 [c-nav-1-navigation-terrestre-i](c-nav-1-navigation-terrestre-i/)
@@ -32,4 +32,8 @@ Pour la [Q-NT · Navigation et patrouille](../qualifications/q-nt-navigation-ter
 
 {% content-ref url="c-veh-1-convoi/" %}
 [c-veh-1-convoi](c-veh-1-convoi/)
+{% endcontent-ref %}
+
+{% content-ref url="c-pat-1-patrouille/" %}
+[c-pat-1-patrouille](c-pat-1-patrouille/)
 {% endcontent-ref %}

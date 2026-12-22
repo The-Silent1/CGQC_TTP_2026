@@ -1,8 +1,8 @@
 ---
 description: >-
-  La Q-NT confirme que tu te diriges sur la carte et à la boussole, et que tu
-  tiens ton poste dans un convoi. Avec la Q-EF et la Q-INS, elle mène au rang
-  de Caporal-Chef.
+  La Q-NT confirme que tu te diriges sur la carte et à la boussole, que tu
+  patrouilles et que tu tiens ton poste dans un convoi. Avec la Q-EF et la
+  Q-INS, elle mène au rang de Caporal-Chef.
 tags:
   - qualification
   - caporal
@@ -20,6 +20,10 @@ tags:
 
 {% content-ref url="../certifications/c-veh-1-convoi/" %}
 [c-veh-1-convoi](../certifications/c-veh-1-convoi/)
+{% endcontent-ref %}
+
+{% content-ref url="../certifications/c-pat-1-patrouille/" %}
+[c-pat-1-patrouille](../certifications/c-pat-1-patrouille/)
 {% endcontent-ref %}
 
 ## Réussite
