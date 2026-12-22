@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261222
 
+* [Défense](pp1-linfanterie/caporal/defense.md) et [Grenadier](pp1-linfanterie/caporal/grenadier.md) : images redessinées, avec de vrais soldats et du terrain.
 * [Caporal](pp1-linfanterie/caporal/README.md) : les icônes des pages suivent de nouveau l'ordre de lecture.
 
 ## 261221
