@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261222
 
+* [Arsenal et loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md), [Med I](pp1-linfanterie/cadet/med-i-les-premiers-soins.md) et [Comms I](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md) : cartes refaites, avec un texte plus gros. L'équipement et les soins sont maintenant dessinés.
 * [Travail d'équipe](pp1-linfanterie/soldat/le-binome-et-le-fireteam.md), [Sécurité et couverture](pp1-linfanterie/soldat/securite-couverture-et-dissimulation.md), [Drones](pp1-linfanterie/soldat/drones.md) et [Navigation terrestre](pp1-linfanterie/caporal/landnav-i-navigation-terrestre.md) : images redessinées dans le même style que le Caporal.
 * [Small-Team Tactics II](pp1-linfanterie/caporal/small-team-tactics-i.md), [CQB](pp1-linfanterie/caporal/cqb-combat-en-milieu-clos.md), [Patrouille](pp1-linfanterie/caporal/patrouille.md), [Véhicules et convois](pp1-linfanterie/caporal/vehicules-et-convois.md), [Assaut aérien](pp1-linfanterie/caporal/assaut-aerien.md) et [Opérations maritimes](pp1-linfanterie/caporal/operations-maritimes.md) : images redessinées dans le même style, avec de vrais véhicules, un hélicoptère et un Zodiac.
 * [Défense](pp1-linfanterie/caporal/defense.md) et [Grenadier](pp1-linfanterie/caporal/grenadier.md) : images redessinées, avec de vrais soldats et du terrain.
