@@ -20,6 +20,7 @@ Les exercices du Caporal se font en fireteam, parfois à plusieurs fireteams, la
 | [C-PAT-1-E2 · Embuscade et link-up](../certifications/c-pat-1-patrouille/c-pat-1-e2-embuscade-et-link-up.md) | Neptune | Fireteam, instructeur requis |
 | [C-AIR-1-E1 · Assaut aérien](../certifications/c-air-1-assaut-aerien/c-air-1-e1-assaut-aerien.md) | Everon | Fireteam, pilote et instructeur requis |
 | [C-MAR-1-E1 · Opérations maritimes](../certifications/c-mar-1-operations-maritimes/c-mar-1-e1-operations-maritimes.md) | Everon | Fireteam, instructeur requis |
+| [C-WEP-GL-E1 · Lance-grenades](../certifications/c-wep-gl-lance-grenades/c-wep-gl-e1-lance-grenades.md) | Neptune | Fireteam, instructeur requis |
 
 ## Pratique libre
 

@@ -5,7 +5,7 @@ tags:
   - caporal
 ---
 
-# Caporal [WIP]
+# Caporal
 
 ## Ton rôle dans l'équipe
 
@@ -15,7 +15,7 @@ Comme Caporal, tu as accès à de nouveaux rôles : Grenadier, Gunner et Driver 
 
 Ton objectif en tant que Caporal : lire ce chapitre et obtenir ses trois qualifications : la <mark style="color:$primary;">**Q-EF · Équipe de feu**</mark>, la <mark style="color:$primary;">**Q-NT · Navigation et patrouille**</mark> et la <mark style="color:$primary;">**Q-INS · Insertion**</mark>.
 
-<figure><img src="../../.gitbook/assets/progression-caporal.svg" alt="Progression de Caporal à Caporal-Chef : critères, Q-EF (Small-Team Tactics II, Communication II et rapports, CQB, Défense), Q-NT (Navigation terrestre I, Convoi, Patrouille) et Q-INS (Assaut aérien, Opérations maritimes)"><figcaption></figcaption></figure>
+<figure><img src="../../.gitbook/assets/progression-caporal.svg" alt="Progression de Caporal à Caporal-Chef : critères, Q-EF (Small-Team Tactics II, Communication II et rapports, CQB, Défense), Q-NT (Navigation terrestre I, Convoi, Patrouille) et Q-INS (Assaut aérien, Opérations maritimes), plus la certification facultative Lance-grenades"><figcaption></figcaption></figure>
 
 Les critères pour devenir Caporal-Chef sont sur la page [Promotion : Caporal-Chef](promotion-caporal-chef.md).
 
@@ -33,10 +33,11 @@ Lis les pages dans l'ordre :
 8. [Véhicules et convois](vehicules-et-convois.md)
 9. [Assaut aérien](assaut-aerien.md)
 10. [Opérations maritimes](operations-maritimes.md)
-11. [Exercices](exercices/README.md)
-12. [Certifications](certifications/README.md), avec leurs exercices
-13. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md), [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md) et [Q-INS · Insertion](qualifications/q-ins-insertion.md)
-14. [Promotion : Caporal-Chef](promotion-caporal-chef.md)
+11. [Grenadier](grenadier.md), si le rôle t'intéresse
+12. [Exercices](exercices/README.md)
+13. [Certifications](certifications/README.md), avec leurs exercices
+14. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md), [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md) et [Q-INS · Insertion](qualifications/q-ins-insertion.md)
+15. [Promotion : Caporal-Chef](promotion-caporal-chef.md)
 
 ## Seul ou avec ton fireteam
 
