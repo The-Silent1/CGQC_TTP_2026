@@ -15,3 +15,7 @@ Le Caporal en a trois. La Q-EF confirme que tu manœuvres, entres dans un bâtim
 {% content-ref url="q-nt-navigation-terrestre.md" %}
 [q-nt-navigation-terrestre.md](q-nt-navigation-terrestre.md)
 {% endcontent-ref %}
+
+{% content-ref url="q-ins-insertion.md" %}
+[q-ins-insertion.md](q-ins-insertion.md)
+{% endcontent-ref %}

@@ -31,10 +31,12 @@ Lis les pages dans l'ordre :
 6. [Navigation terrestre](landnav-i-navigation-terrestre.md)
 7. [Patrouille](patrouille.md)
 8. [Véhicules et convois](vehicules-et-convois.md)
-9. [Exercices](exercices/README.md)
-10. [Certifications](certifications/README.md), avec leurs exercices
-11. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md) et [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md)
-12. [Promotion : Caporal-Chef](promotion-caporal-chef.md)
+9. [Assaut aérien](assaut-aerien.md)
+10. [Opérations maritimes](operations-maritimes.md)
+11. [Exercices](exercices/README.md)
+12. [Certifications](certifications/README.md), avec leurs exercices
+13. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md), [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md) et [Q-INS · Insertion](qualifications/q-ins-insertion.md)
+14. [Promotion : Caporal-Chef](promotion-caporal-chef.md)
 
 ## Seul ou avec ton fireteam
 

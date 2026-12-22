@@ -32,7 +32,7 @@ tags:
 
 ## Réussite
 
-Entrée de la qualification dans la fiche personnelle. Avec la [Q-NT](q-nt-navigation-terrestre.md) et la Q-INS, elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
+Entrée de la qualification dans la fiche personnelle. Avec la [Q-NT](q-nt-navigation-terrestre.md) et la [Q-INS](q-ins-insertion.md), elle te rend admissible à la [Promotion : Caporal-Chef](../promotion-caporal-chef.md).
 
 ## Échec
 
