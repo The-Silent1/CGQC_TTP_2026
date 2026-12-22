@@ -4,6 +4,8 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261221
 
+* [Grenadier](pp1-linfanterie/caporal/grenadier.md) : nouvelle page. Le lance-grenades et ses trois munitions, le tir en cloche en image, corriger après l'impact, les vérifications avant de tirer, les annonces (*« Forty out! »*) et l'appui à ton fireteam.
+* [C-WEP-GL · Lance-grenades](pp1-linfanterie/caporal/certifications/c-wep-gl-lance-grenades/README.md) : nouvelle certification facultative, recommandée pour le Grenadier, le Team Leader et le Squad Leader, avec son exercice, [C-WEP-GL-E1 · Lance-grenades](pp1-linfanterie/caporal/certifications/c-wep-gl-lance-grenades/c-wep-gl-e1-lance-grenades.md).
 * [Assaut aérien](pp1-linfanterie/caporal/assaut-aerien.md) : nouvelle page. Monter et descendre d'un hélicoptère en image, les annonces du pilote, la LZ chaude, et l'extraction avec la couleur de fumée à confirmer.
 * [Opérations maritimes](pp1-linfanterie/caporal/operations-maritimes.md) : nouvelle page. Les secteurs dans le Zodiac en image, l'approche, le contact sur l'eau, débarquer sur la plage et repartir.
 * [Q-INS · Insertion](pp1-linfanterie/caporal/qualifications/q-ins-insertion.md) : nouvelle qualification, la troisième vers Caporal-Chef. Elle demande la [C-AIR-1 · Assaut aérien](pp1-linfanterie/caporal/certifications/c-air-1-assaut-aerien/README.md) et la [C-MAR-1 · Opérations maritimes](pp1-linfanterie/caporal/certifications/c-mar-1-operations-maritimes/README.md), chacune avec son exercice, sur Everon.

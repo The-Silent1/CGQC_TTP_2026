@@ -47,3 +47,9 @@ Pour la [Q-INS · Insertion](../qualifications/q-ins-insertion.md), par les airs
 {% content-ref url="c-mar-1-operations-maritimes/" %}
 [c-mar-1-operations-maritimes](c-mar-1-operations-maritimes/)
 {% endcontent-ref %}
+
+Facultative, pour le rôle de Grenadier :
+
+{% content-ref url="c-wep-gl-lance-grenades/" %}
+[c-wep-gl-lance-grenades](c-wep-gl-lance-grenades/)
+{% endcontent-ref %}
