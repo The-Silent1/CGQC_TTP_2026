@@ -16,6 +16,8 @@ Les exercices du Caporal se font en fireteam, parfois à plusieurs fireteams, la
 | [C-DEF-1-E1 · Défense](../certifications/c-def-1-defense/c-def-1-e1-defense.md) | Neptune | Fireteam, instructeur requis |
 | [C-NAV-1-E1 · Navigation terrestre](../certifications/c-nav-1-navigation-terrestre-i/c-nav-1-e1-navigation-terrestre.md) | Terrain varié | Seul ou en binôme, instructeur requis |
 | [C-VEH-1-E1 · Convoi](../certifications/c-veh-1-convoi/c-veh-1-e1-convoi.md) | Réseau routier | Deux fireteams et trois véhicules, instructeur requis |
+| [C-PAT-1-E1 · Patrouille et reconnaissance](../certifications/c-pat-1-patrouille/c-pat-1-e1-patrouille-et-reconnaissance.md) | Neptune | Fireteam, instructeur requis |
+| [C-PAT-1-E2 · Embuscade et link-up](../certifications/c-pat-1-patrouille/c-pat-1-e2-embuscade-et-link-up.md) | Neptune | Fireteam, instructeur requis |
 
 ## Pratique libre
 

@@ -4,6 +4,8 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261221
 
+* [Patrouille](pp1-linfanterie/caporal/patrouille.md) : nouvelle page. La halte d'écoute, les points de ralliement à ajuster sur place et l'ORP où déposer les sacs, la reconnaissance de zone et le rapport SALUTE, l'embuscade linéaire, en L, hâtive et contre un véhicule, et le link-up avec une équipe alliée. Trajet, embuscades et link-up en image.
+* [C-PAT-1 · Patrouille](pp1-linfanterie/caporal/certifications/c-pat-1-patrouille/README.md) : nouvelle certification de la [Q-NT · Navigation et patrouille](pp1-linfanterie/caporal/qualifications/q-nt-navigation-terrestre.md), avec deux exercices, [C-PAT-1-E1 · Patrouille et reconnaissance](pp1-linfanterie/caporal/certifications/c-pat-1-patrouille/c-pat-1-e1-patrouille-et-reconnaissance.md) et [C-PAT-1-E2 · Embuscade et link-up](pp1-linfanterie/caporal/certifications/c-pat-1-patrouille/c-pat-1-e2-embuscade-et-link-up.md).
 * [Défense](pp1-linfanterie/caporal/defense.md) : nouvelle page. Les priorités de travail, ta position de combat et le fireteam en défense en image, les repères que ton TL te montre, les mines et claymores, attendre l'ordre d'ouvrir le feu, et te replier sur ordre.
 * [C-DEF-1 · Défense](pp1-linfanterie/caporal/certifications/c-def-1-defense/README.md) : nouvelle certification de la [Q-EF · Équipe de feu](pp1-linfanterie/caporal/qualifications/q-ef-equipe-de-feu.md), avec son exercice, [C-DEF-1-E1 · Défense](pp1-linfanterie/caporal/certifications/c-def-1-defense/c-def-1-e1-defense.md).
 * [Exercices du Caporal](pp1-linfanterie/caporal/exercices/README.md) : les certifications se passent à Fort Stewart.
