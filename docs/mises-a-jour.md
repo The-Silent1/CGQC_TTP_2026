@@ -2,6 +2,13 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261221
+
+* [Véhicules et convois](pp1-linfanterie/caporal/vehicules-et-convois.md) : écrit pour toi, à chaque poste d'équipage. Les secteurs des gunners, le dismount drill, les formations d'arrêt et la réaction à une embuscade en image; les trois radios du véhicule dans ton menu G (Crew Comms pour tout le monde à bord, Vehicle Radio 1 pour le peloton, Vehicle Radio 2 pour le convoi); 20 à 100 m entre les véhicules, jamais moins de 20 m; vérifier le sol à tes pieds avant de débarquer; une clé pour réparer, habituellement l'ingénieur.
+* Exercices du Caporal, écrits pour toi et alignés sur la matière : [C-STT-2-E1 · Small-Team Tactics](pp1-linfanterie/caporal/certifications/c-stt-2-small-team-tactics-ii/c-stt-2-e1-small-team-tactics.md) (secteurs et traversée d'une route ajoutés), [C-COM-2-E1 · Communication et rapports](pp1-linfanterie/caporal/certifications/c-com-2-communication-ii-et-rapports/c-com-2-e1-communication-et-rapports.md), [C-CQB-1-E1 · CQB](pp1-linfanterie/caporal/certifications/c-cqb-1-cqb/c-cqb-1-e1-cqb.md) (bruyant puis silencieux, marquage), [C-NAV-1-E1 · Navigation terrestre](pp1-linfanterie/caporal/certifications/c-nav-1-navigation-terrestre-i/c-nav-1-e1-navigation-terrestre.md) (résection et ranger beads, sans ATAK ni DAGR) et [C-VEH-1-E1 · Convoi](pp1-linfanterie/caporal/certifications/c-veh-1-convoi/c-veh-1-e1-convoi.md) (freinage d'urgence et assault through). Leurs certifications évaluent aussi ces ajouts.
+* [C-NAV-1 · Navigation terrestre I](pp1-linfanterie/caporal/certifications/c-nav-1-navigation-terrestre-i/README.md) : la certification se passe sur le parcours Land Navigation de Fort Stewart, de jour.
+* [Q-EF · Équipe de feu](pp1-linfanterie/caporal/qualifications/q-ef-equipe-de-feu.md) et [Q-NT · Navigation et patrouille](pp1-linfanterie/caporal/qualifications/q-nt-navigation-terrestre.md) : avec la Q-INS, trois qualifications mènent à Caporal-Chef.
+
 ## 261213
 
 * [Sources externes](references/sources-externes.md) : les manuels d'autres unités milsim (TTP3, UNITAF, 8th SOF) et le Ranger Handbook de l'US Army.

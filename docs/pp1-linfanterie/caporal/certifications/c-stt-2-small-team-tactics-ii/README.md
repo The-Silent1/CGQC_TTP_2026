@@ -26,6 +26,7 @@ Pour pratiquer, avec ton fireteam et un instructeur :
 Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'a préparé à faire :
 
 * prendre et garder une formation adaptée au terrain (colonne, colonne décalée, wedge, ligne);
+* tenir un secteur assigné et traverser une route;
 * bouger de couvert en couvert et annoncer chaque mouvement;
 * exécuter le bounding successif et en alternance entre binômes;
 * rompre le contact avec un peel.

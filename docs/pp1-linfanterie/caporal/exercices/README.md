@@ -18,7 +18,7 @@ Les exercices du Caporal se font en fireteam, parfois à plusieurs fireteams, la
 
 ## Pratique libre
 
-Le serveur Training est toujours ouvert (voir [Reforger et info serveur](../../cadet/reforger-et-info-serveur.md)). Tu pratiques sur Camp Lacorne, Neptune ou la map de déploiement, comme expliqué aux [Exercices du Soldat](../../soldat/exercices/README.md).
+Le serveur Training est toujours ouvert (voir [Reforger et info serveur](../../cadet/reforger-et-info-serveur.md)). Tu pratiques sur Camp Lacorne, Neptune ou la map de déploiement, comme expliqué aux [Exercices du Soldat](../../soldat/exercices/README.md). La certification de navigation se passe sur le parcours Land Navigation de Fort Stewart.
 
 {% hint style="info" %}
 Pour un exercice qui demande un fireteam : d'autres Caporaux ou Soldats, ou un instructeur via <mark style="color:$primary;">**@Instructeurs**</mark> sur Discord.

@@ -28,7 +28,7 @@ Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'
 * embarquer et débarquer de façon ordonnée;
 * tenir le poste de conducteur, de gunner et de navigateur;
 * garder l'espacement et la vigilance, former une arête de poisson et exécuter un dismount drill;
-* réagir à une embuscade et à un véhicule immobilisé.
+* réagir à une embuscade (push through et assault through) et à un véhicule immobilisé.
 
 ## Requise pour
 

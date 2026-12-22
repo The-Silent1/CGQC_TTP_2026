@@ -23,11 +23,11 @@ Pour pratiquer, seul ou en binôme, avec un instructeur :
 
 ## Évaluation
 
-Avec un instructeur : réussie ou échouée. Elle porte sur ce que l'exercice t'a préparé à faire :
+Sur le parcours Land Navigation de Fort Stewart, version de jour, avec un instructeur : tu trouves une série de panneaux numérotés dans la forêt, dans un temps limité, sans ATAK ni DAGR. Réussie ou échouée. L'instructeur vérifie aussi ce que l'exercice t'a préparé à faire :
 
 * lire et donner une coordonnée à 6 chiffres, et lire le relief;
 * prendre un azimut et calculer l'azimut inverse;
-* te localiser sans aide;
+* te localiser sans aide, par association et par résection;
 * naviguer d'un point à un autre et localiser un point par intersection.
 
 ## Requise pour

@@ -1,8 +1,7 @@
 ---
 description: >-
-  Le joueur pratique la lecture de la carte, les coordonnées, l'azimut et la
-  navigation d'un point à un autre sans position affichée. L'accent est sur
-  l'association carte-terrain.
+  Tu pratiques la carte, les coordonnées, l'azimut et la navigation d'un point à
+  un autre, sans ATAK ni DAGR. L'accent est sur l'association carte-terrain.
 tags:
   - exercice
   - solo
@@ -14,16 +13,17 @@ tags:
 
 ## Lieu
 
-* Map de training — terrain varié
+* Map de training, terrain varié, de jour
 
 ## Format
 
-* Solo / Binôme
+* Seul ou en binôme, avec un instructeur
 
 ## Requis
 
-* Carte et boussole
-* Instructeur qui donne des coordonnées et vérifie au GM
+* Carte, boussole et ranger beads
+* Ni ATAK ni DAGR
+* Instructeur au GM pour donner les coordonnées et vérifier ta position
 
 ## Déroulement
 
@@ -32,35 +32,35 @@ tags:
 
 #### Coordonnées
 
-L'instructeur donne des coordonnées à 6 chiffres. Le joueur les trouve et les marque sur la carte.
+L'instructeur te donne des coordonnées à 6 chiffres. Tu les trouves sur la carte, puis tu lui donnes celles des points qu'il te montre.
 {% endstep %}
 
 {% step %}
 
 #### Azimut
 
-Le joueur prend l'azimut de plusieurs repères visibles et calcule leurs azimuts inverses.
+Tu prends l'azimut de plusieurs repères visibles et tu calcules leurs azimuts inverses.
 {% endstep %}
 
 {% step %}
 
 #### Se localiser
 
-L'instructeur téléporte le joueur à un endroit inconnu. Le joueur trouve sa position par association avec le terrain et la confirme.
+L'instructeur te téléporte à un endroit inconnu. Tu trouves ta position en associant la carte au terrain, puis tu la confirmes par une résection sur deux repères.
 {% endstep %}
 
 {% step %}
 
-#### Navigation
+#### Aller d'un point à un autre
 
-Le joueur navigue vers une coordonnée en suivant un azimut et en comptant la distance.
+Tu mesures l'azimut et la distance au rapporteur, tu démarres tes ranger beads et tu marches à l'azimut, de repère en repère, jusqu'à la coordonnée donnée.
 {% endstep %}
 
 {% step %}
 
 #### Intersection
 
-Deux joueurs à deux positions connues localisent un point éloigné par intersection.
+De deux positions connues, seul ou avec ton binôme, tu localises un point éloigné et tu donnes sa coordonnée.
 {% endstep %}
 {% endstepper %}
 
@@ -69,14 +69,10 @@ Deux joueurs à deux positions connues localisent un point éloigné par interse
 * Lire et donner une coordonnée à 6 chiffres
 * Lire le relief
 * Prendre un azimut et calculer l'azimut inverse
-* Se localiser sans aide
-* Naviguer d'un point à un autre
+* Se localiser sans aide, par association et par résection
+* Se rendre d'un point à un autre avec la boussole et les ranger beads
 * Localiser un point par intersection
 
-{% hint style="info" %}
-**Note générale** — Sur une vraie mission, tu n'as pas de point bleu sur ta carte. Pratique avant d'en avoir besoin.
-{% endhint %}
-
 {% hint style="warning" %}
-**Note instructeur** — Vérifier la position réelle du joueur au GM après chaque étape et lui montrer l'écart.
+**Note instructeur** : Vérifier la position réelle au GM après chaque étape et montrer l'écart.
 {% endhint %}

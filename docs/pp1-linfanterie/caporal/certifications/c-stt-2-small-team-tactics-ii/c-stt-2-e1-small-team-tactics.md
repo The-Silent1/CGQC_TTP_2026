@@ -1,7 +1,8 @@
 ---
 description: >-
-  Le fireteam pratique le shoot-move-communicate, le bounding, les formations et
-  la rupture de contact. L'accent est sur la communication entre les binômes.
+  Tu pratiques les secteurs, les formations, la traversée d'une route, le
+  bounding et la rupture de contact avec ton fireteam. L'accent est sur la
+  communication entre les deux binômes.
 tags:
   - exercice
   - groupe
@@ -12,15 +13,15 @@ tags:
 
 ## Lieu
 
-* Map de training — terrain ouvert avec couverts
+* Map de training, terrain ouvert avec couverts et une route à traverser
 
 ## Format
 
-* Fireteam, idéalement 2
+* Fireteam, avec un instructeur
 
 ## Requis
 
-* Instructeur au GM pour simuler un contact (AI ou cibles)
+* Instructeur au GM pour simuler un contact (IA ou cibles)
 
 ## Déroulement
 
@@ -29,50 +30,54 @@ tags:
 
 #### Formations
 
-Le TL fait passer le fireteam en colonne, colonne décalée, wedge et en ligne selon le terrain.
+Ton TL fait passer le fireteam en colonne, colonne décalée, wedge et en ligne selon le terrain. Tu prends ta place sans qu'on te la dise.
 {% endstep %}
 
 {% step %}
 
-#### Shoot-move-communicate
+#### Halte et secteurs
 
-Contact simulé. Les binômes avancent par bonds avec les calls « Je bouge! » / « SET! ».
+Le fireteam s'arrête en sécurité 360, puis ton TL assigne des secteurs. Tu confirmes que ta ligne de mire est dégagée et tu chevauches un peu ceux de tes voisins.
+{% endstep %}
+
+{% step %}
+
+#### Traverser une route
+
+Traversée délibérée : les deux premiers couvrent la route, les suivants passent un à la fois entre les deux armes, puis les deux premiers traversent.
 {% endstep %}
 
 {% step %}
 
 #### Bounding
 
-Bounding successif, puis en alternance, entre deux binômes puis entre deux fireteams.
+Contact simulé. Les deux binômes avancent par bonds, en successif puis en alternance. Le binôme qui bouge l'annonce, l'autre confirme qu'il couvre, et *« SET! »* une fois en place.
 {% endstep %}
 
 {% step %}
 
 #### Talking the guns
 
-Les deux MG alternent leurs rafales pour garder une pression constante.
+Les deux binômes gardent l'ennemi sous une pression constante : quand un tire, l'autre ralentit sa cadence, et prend le relais quand le premier recharge.
 {% endstep %}
 
 {% step %}
 
-#### Rupture de contact
+#### Rompre le contact
 
-Center peel et side peel sous un feu simulé.
+Center peel, puis side peel, sous un feu simulé.
 {% endstep %}
 {% endstepper %}
 
 ## Objectifs pédagogiques
 
-* Se déplacer de couvert en couvert
-* Communiquer chaque mouvement
-* Exécuter le bounding successif et en alternance
-* Maintenir une formation adaptée au terrain
+* Prendre et garder sa place dans chaque formation
+* Tenir un secteur assigné
+* Traverser une zone dangereuse
+* Exécuter le bounding successif et en alternance, et annoncer chaque mouvement
+* Garder une pression constante entre les deux binômes
 * Rompre le contact avec un peel
 
-{% hint style="info" %}
-**Note générale** — Si tu ne manœuvres pas sur l'ennemi, c'est l'ennemi qui manœuvre sur toi.
-{% endhint %}
-
 {% hint style="warning" %}
-**Note instructeur** — Commencer sans ennemi pour que les calls deviennent naturels, puis ajouter le contact.
+**Note instructeur** : Commencer sans ennemi pour que les annonces deviennent naturelles, puis ajouter le contact.
 {% endhint %}
