@@ -27,12 +27,13 @@ Lis les pages dans l'ordre :
 2. [Procédures radio](comms-ii-procedures-radio.md)
 3. [Rapports de contact et ACE](rapports-contact-et-ace.md)
 4. [Combat en milieu clos (CQB)](cqb-combat-en-milieu-clos.md)
-5. [Navigation terrestre](landnav-i-navigation-terrestre.md)
-6. [Véhicules et convois](vehicules-et-convois.md)
-7. [Exercices](exercices/README.md)
-8. [Certifications](certifications/README.md), avec leurs exercices
-9. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md) et [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md)
-10. [Promotion : Caporal-Chef](promotion-caporal-chef.md)
+5. [Défense](defense.md)
+6. [Navigation terrestre](landnav-i-navigation-terrestre.md)
+7. [Véhicules et convois](vehicules-et-convois.md)
+8. [Exercices](exercices/README.md)
+9. [Certifications](certifications/README.md), avec leurs exercices
+10. Qualifications : [Q-EF · Équipe de feu](qualifications/q-ef-equipe-de-feu.md) et [Q-NT · Navigation et patrouille](qualifications/q-nt-navigation-terrestre.md)
+11. [Promotion : Caporal-Chef](promotion-caporal-chef.md)
 
 ## Seul ou avec ton fireteam
 
