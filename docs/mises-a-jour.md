@@ -4,6 +4,7 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261222
 
+* [Small-Team Tactics II](pp1-linfanterie/caporal/small-team-tactics-i.md), [CQB](pp1-linfanterie/caporal/cqb-combat-en-milieu-clos.md), [Patrouille](pp1-linfanterie/caporal/patrouille.md), [Véhicules et convois](pp1-linfanterie/caporal/vehicules-et-convois.md), [Assaut aérien](pp1-linfanterie/caporal/assaut-aerien.md) et [Opérations maritimes](pp1-linfanterie/caporal/operations-maritimes.md) : images redessinées dans le même style, avec de vrais véhicules, un hélicoptère et un Zodiac.
 * [Défense](pp1-linfanterie/caporal/defense.md) et [Grenadier](pp1-linfanterie/caporal/grenadier.md) : images redessinées, avec de vrais soldats et du terrain.
 * [Caporal](pp1-linfanterie/caporal/README.md) : les icônes des pages suivent de nouveau l'ordre de lecture.
 
