@@ -2,6 +2,10 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261224
+
+* [Maps](encadrement/game-masters/maps.md) : Chivay Province (Afghanistan, 14x14 km) ajoutée à la liste.
+
 ## 261222
 
 * [Arsenal et loadouts](pp1-linfanterie/cadet/arsenal-et-loadouts.md), [Med I](pp1-linfanterie/cadet/med-i-les-premiers-soins.md) et [Comms I](pp1-linfanterie/cadet/comms-i-direct-et-radio-de-base.md) : cartes refaites, avec un texte plus gros. L'équipement et les soins sont maintenant dessinés.
