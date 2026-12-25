@@ -27,7 +27,7 @@ Insertion avancée, les deux sont requises :
 [c-par-1-parachute](c-par-1-parachute/)
 {% endcontent-ref %}
 
-Spécialiste avancé, au moins une au choix, avec la C-MED-3 · Squad Medic et la C-PTH-1 · Pathfinder :
+Spécialiste avancé, au moins une au choix, avec la C-MED-3 · Squad Medic, la C-MOR-1 · Mortier et la C-PTH-1 · Pathfinder :
 
 {% content-ref url="c-eng-2-squad-engineer/" %}
 [c-eng-2-squad-engineer](c-eng-2-squad-engineer/)

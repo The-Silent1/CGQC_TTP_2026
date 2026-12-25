@@ -5,7 +5,7 @@ hidden: true
 
 # Anti-char MAT/HAT
 
-Comme Caporal-Chef, tu as accès aux lanceurs antichar de **moyenne** et **haute** portée. Ils demandent plus de préparation que le LAT jetable, mais ils règlent des problèmes que le LAT ne peut pas régler.
+Tu as accès aux lanceurs antichar de **moyenne** portée (MAT) comme Caporal-Chef, et de **haute** portée (HAT) comme Sergent. Ils demandent plus de préparation que le LAT jetable, mais ils règlent des problèmes que le LAT ne peut pas régler.
 
 ## Les catégories de lanceurs
 

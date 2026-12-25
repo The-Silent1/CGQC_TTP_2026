@@ -12,7 +12,7 @@ hidden: true
 
 Le Sergent travaille sans supervision directe. Il apprend à commander un fireteam comme Team Leader, et peut prendre une spécialité avancée, souvent loin du reste de la section.
 
-Comme Sergent, tu as accès à de nouveaux rôles : 2iC, Squad Medic, Squad Engineer, Sniper, Spotter, Drone Operator, équipage de char, équipage IFV et mortier (voir [Rangs](../../informations-generales/rangs.md)).
+Comme Sergent, tu as accès à de nouveaux rôles : 2iC, Squad Medic, Squad Engineer, Anti-Tank HAT, Sniper, Spotter, Drone Operator, équipage de char, équipage IFV et mortier (voir [Rangs](../../informations-generales/rangs.md)).
 
 Ton objectif : obtenir la <mark style="color:$primary;">**QL-TL · Team Leader**</mark>, les deux certifications d'insertion avancée et au moins une certification de spécialiste avancé.
 

@@ -19,7 +19,7 @@ Quand tu penses être prêt pour une certification, écris à <mark style="color
 
 Tu passes chez les sous-officiers. Tu maîtrises une spécialité, tu secondes ton Team Leader et ton fireteam continue la mission quand il tombe.
 
-Comme Sergent, tu as accès à de nouveaux rôles : 2iC, Squad Medic, Squad Engineer, Sniper, Spotter, Drone Operator, équipage de char, équipage IFV et mortier (voir [Rangs](../../informations-generales/rangs.md)).
+Comme Sergent, tu as accès à de nouveaux rôles : 2iC, Squad Medic, Squad Engineer, Anti-Tank HAT, Sniper, Spotter, Drone Operator, équipage de char, équipage IFV et mortier (voir [Rangs](../../informations-generales/rangs.md)).
 
 Renomme-toi in-game au format standard : <mark style="color:$primary;">**Sgt. TonNom**</mark>. Ton nom Discord est changé pour toi.
 

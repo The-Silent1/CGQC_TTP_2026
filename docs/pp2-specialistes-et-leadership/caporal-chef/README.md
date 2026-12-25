@@ -12,7 +12,7 @@ hidden: true
 
 Le Caporal-Chef apporte au fireteam une capacité que les autres n'ont pas : la mitrailleuse, les soins, la précision, la réparation ou l'antichar. Il apprend aussi à seconder son Team Leader, et à prendre sa place s'il tombe.
 
-Comme Caporal-Chef, tu as accès à de nouveaux rôles : Light/Heavy Machine Gunner, Marksman, Anti-Tank MAT/HAT, Combat Lifesaver et Combat Engineer (voir [Rangs](../../informations-generales/rangs.md)).
+Comme Caporal-Chef, tu as accès à de nouveaux rôles : Light/Heavy Machine Gunner, Marksman, Anti-Tank MAT, Combat Lifesaver et Combat Engineer (voir [Rangs](../../informations-generales/rangs.md)).
 
 Ton objectif : obtenir la <mark style="color:$primary;">**QL-2iC · Leader junior**</mark> et au moins une certification de spécialiste.
 
