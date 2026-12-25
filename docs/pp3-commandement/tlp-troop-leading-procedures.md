@@ -35,7 +35,7 @@ Avec METT-TC : les options possibles, puis choisis la meilleure. Implique tes TL
 
 ### 4. Lancer le mouvement
 
-Ce qui peut commencer avant que le plan soit fini : préparer les véhicules, mettre le convoi en formation, distribuer les munitions. C'est souvent le travail des [2iC](../pp2-specialistes-et-leadership/2ic-second-en-commandement.md).
+Ce qui peut commencer avant que le plan soit fini : préparer les véhicules, mettre le convoi en formation, distribuer les munitions. C'est souvent le travail des [2iC](../pp2-specialistes-et-leadership/caporal-chef/2ic-second-en-commandement.md).
 {% endstep %}
 
 {% step %}
@@ -75,7 +75,7 @@ L'étape 8 est celle qu'on saute le plus souvent — et celle qui évite le plus
 
 ### Vérifications pré-combat (PCC)
 
-Des vérifications finales, faites par chaque équipe **juste avant** le départ. Au CGQC, c'est surtout le travail des [2iC](../pp2-specialistes-et-leadership/2ic-second-en-commandement.md#checklist-pre-mission) :
+Des vérifications finales, faites par chaque équipe **juste avant** le départ. Au CGQC, c'est surtout le travail des [2iC](../pp2-specialistes-et-leadership/caporal-chef/2ic-second-en-commandement.md#checklist-pre-mission) :
 
 * [ ] Radios réglées sur les bons canaux, MicCheck fait
 * [ ] Médical et munitions complets
