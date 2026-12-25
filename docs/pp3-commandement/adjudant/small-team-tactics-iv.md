@@ -5,11 +5,11 @@ hidden: true
 
 # Small-Team Tactics IV
 
-La manœuvre au niveau de l'**escouade** : deux fireteams ou plus, un HQ, et parfois des éléments de soutien. Les principes sont les mêmes qu'en [Small-Team Tactics III](../pp2-specialistes-et-leadership/sergent/small-team-tactics-iii.md) — base de feu et manœuvre — mais à plus grande échelle, avec plus de coordination.
+La manœuvre au niveau de la **section** : deux fireteams ou plus, un HQ, et parfois des éléments de soutien. Les principes sont les mêmes qu'en [Small-Team Tactics III](../../pp2-specialistes-et-leadership/sergent/small-team-tactics-iii.md) — base de feu et manœuvre — mais à plus grande échelle, avec plus de coordination.
 
 <mark style="color:$danger;">**⚠️ À CONFIRMER**</mark> — La section 5.3 de la doc OneNote n'a pas pu être extraite. Brouillon basé sur la doctrine générale.
 
-## Les formations de l'escouade
+## Les formations de la section
 
 | Formation          | Usage                                                                                   |
 | ------------------ | --------------------------------------------------------------------------------------- |
@@ -20,12 +20,12 @@ La manœuvre au niveau de l'**escouade** : deux fireteams ou plus, un HQ, et par
 Le SL se place là où il peut **voir** et **contrôler** : généralement derrière le fireteam de tête.
 
 {% hint style="danger" %}
-📸 **SCREENSHOT REQUIS** — Vue du dessus d'une escouade en colonne, en ligne et en wedge.
+📸 **SCREENSHOT REQUIS** — Vue du dessus d'une section en colonne, en ligne et en wedge.
 {% endhint %}
 
 ***
 
-## L'attaque de l'escouade
+## L'attaque de la section
 
 {% stepper %}
 {% step %}
@@ -60,7 +60,7 @@ L'élément d'assaut traverse l'objectif. La base de feu protège les flancs.
 
 ### Consolider
 
-On sécurise l'objectif : sécurité 360, secteurs, [ACE reports](../pp1-linfanterie/caporal/rapports-contact-et-ace.md#lace-report), soins des blessés, préparation à une contre-attaque.
+On sécurise l'objectif : sécurité 360, secteurs, [ACE reports](../../pp1-linfanterie/caporal/rapports-contact-et-ace.md), soins des blessés, préparation à une contre-attaque.
 {% endstep %}
 {% endstepper %}
 
@@ -76,9 +76,9 @@ On sécurise l'objectif : sécurité 360, secteurs, [ACE reports](../pp1-linfant
 * Couvre les **espaces morts** (lance-grenades, mortiers).
 * Garde une **réserve** si possible, et prépare une route de repli.
 
-Voir aussi [Objectifs Typiques - Défense](../references/objectifs-typiques.md).
+Voir aussi [Objectifs Typiques - Défense](../../references/objectifs-typiques.md).
 
 ## Plus d'information
 
-* [Objectifs Typiques](../references/objectifs-typiques.md)
-* [Small-Team Tactics III](../pp2-specialistes-et-leadership/sergent/small-team-tactics-iii.md)
+* [Objectifs Typiques](../../references/objectifs-typiques.md)
+* [Small-Team Tactics III](../../pp2-specialistes-et-leadership/sergent/small-team-tactics-iii.md)

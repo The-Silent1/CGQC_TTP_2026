@@ -5,7 +5,7 @@ hidden: true
 
 # Planifier un Convoi
 
-[Véhicules et Convois](../pp1-linfanterie/caporal/vehicules-et-convois.md) explique comment chaque membre d'un convoi fait son travail. Ici, c'est le point de vue du **commandant du convoi** : comment le planifier et le briefer.
+[Véhicules et Convois](../../pp1-linfanterie/caporal/vehicules-et-convois.md) explique comment chaque membre d'un convoi fait son travail. Ici, c'est le point de vue du **commandant du convoi** : comment le planifier et le briefer.
 
 ## Avant le départ
 
@@ -92,5 +92,5 @@ Court, sur la carte, avec tous les conducteurs et les TL :
 
 ## Plus d'information
 
-* [Véhicules et Convois](../pp1-linfanterie/caporal/vehicules-et-convois.md)
+* [Véhicules et Convois](../../pp1-linfanterie/caporal/vehicules-et-convois.md)
 * [METT-TC - Terrain](mett-tc.md#t-terrain-et-meteo)

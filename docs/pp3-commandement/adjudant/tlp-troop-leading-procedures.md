@@ -35,7 +35,7 @@ Avec METT-TC : les options possibles, puis choisis la meilleure. Implique tes TL
 
 ### 4. Lancer le mouvement
 
-Ce qui peut commencer avant que le plan soit fini : préparer les véhicules, mettre le convoi en formation, distribuer les munitions. C'est souvent le travail des [2iC](../pp2-specialistes-et-leadership/caporal-chef/2ic-second-en-commandement.md).
+Ce qui peut commencer avant que le plan soit fini : préparer les véhicules, mettre le convoi en formation, distribuer les munitions. C'est souvent le travail des [2iC](../../pp2-specialistes-et-leadership/caporal-chef/2ic-second-en-commandement.md).
 {% endstep %}
 
 {% step %}
@@ -56,7 +56,7 @@ Ajuste selon la reconnaissance. Prévois les **actions au contact**, les **point
 
 ### 7. Émettre l'ordre
 
-L'ordre d'opération du SL, aux TL et à l'escouade. Utilise le format [OPORD](../encadrement/game-masters/briefing/README.md), en version courte. Vérifie la compréhension : demande à un TL de répéter le plan.
+L'ordre d'opération du SL, aux TL et à la section. Utilise le format [OPORD](../../encadrement/game-masters/briefing/README.md), en version courte. Vérifie la compréhension : demande à un TL de répéter le plan.
 {% endstep %}
 
 {% step %}
@@ -75,7 +75,7 @@ L'étape 8 est celle qu'on saute le plus souvent — et celle qui évite le plus
 
 ### Vérifications pré-combat (PCC)
 
-Des vérifications finales, faites par chaque équipe **juste avant** le départ. Au CGQC, c'est surtout le travail des [2iC](../pp2-specialistes-et-leadership/caporal-chef/2ic-second-en-commandement.md#checklist-pre-mission) :
+Des vérifications finales, faites par chaque équipe **juste avant** le départ. Au CGQC, c'est surtout le travail des [2iC](../../pp2-specialistes-et-leadership/caporal-chef/2ic-second-en-commandement.md#checklist-pre-mission) :
 
 * [ ] Radios réglées sur les bons canaux, MicCheck fait
 * [ ] Médical et munitions complets
@@ -113,7 +113,7 @@ Quand le temps manque (contact imprévu, changement de mission en cours de route
 ## Plus d'information
 
 * [METT-TC](mett-tc.md)
-* [Commandement - Troop Leading Procedures](../references/commandement.md) (vidéo)
-* [Template OPORD](../encadrement/game-masters/briefing/template-opord.md)
+* [Commandement - Troop Leading Procedures](../../references/commandement.md) (vidéo)
+* [Template OPORD](../../encadrement/game-masters/briefing/template-opord.md)
 * [Army Study Guide - Troop Leading Procedures (étape 8 : Supervise)](https://www.armystudyguide.com/content/army_board_study_guide_topics/leadership/troop-leading-procedures-nco.shtml)
 * [US Army - The First 100 Days of Platoon Leadership](https://api.army.mil/e2/c/downloads/2023/01/19/135a0dad/18-24-the-first-100-days-of-platoon-leadership-handbook-may-18-public.pdf)

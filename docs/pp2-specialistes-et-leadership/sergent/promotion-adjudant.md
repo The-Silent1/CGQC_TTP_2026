@@ -27,5 +27,5 @@ Renomme-toi in-game au format standard : <mark style="color:$primary;">**Adju. T
 {% hint style="info" %}
 ## La suite?
 
-La prochaine étape, c'est le commandement d'une section, dans [PP3](../../pp3-commandement/README.md).
+La prochaine étape, c'est le commandement d'une section, dans le chapitre [Adjudant](../../pp3-commandement/adjudant/README.md).
 {% endhint %}
