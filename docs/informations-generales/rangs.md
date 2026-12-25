@@ -90,8 +90,8 @@ Indique une compréhension solide de l'infanterie de base et une bonne intégrat
 
 Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste et commence à développer des réflexes de leadership naturel.
 
-* **Rôles débloqués :** Light/Heavy Machine Gunner, Marksman, Anti-Tank MAT/HAT, Combat Lifesaver, Combat Engineer
-* **Skills :** Capacités spécifiques aux spécialités, médical avancé, déminage, leadership de base
+* **Rôles débloqués :** Light/Heavy Machine Gunner, Marksman, Anti-Tank MAT, Combat Lifesaver, Combat Engineer
+* **Skills :** Capacités spécifiques aux spécialités, médical avancé, réparations et fortifications, leadership de base
 
 {% hint style="info" %}
 À partir du Cpl., les promotions dépendent de toi : maîtrise des principes documentés, implication sur le terrain, training in-game et hors-game, et évaluation des officiers. Tu peux poser des questions sur la progression, mais quêter des rangs est inutile.
@@ -105,8 +105,8 @@ Infanterie fiable et polyvalente. Le CplC maîtrise les rôles de spécialiste e
 
 Les rôles associés au Sgt. impliquent souvent une autonomie importante. Ce grade exige une attitude sérieuse même sans supervision directe, un leadership solide, et la maîtrise complète des systèmes liés au rôle.
 
-* **Rôles débloqués :** 2iC, Squad Medic, Squad Engineer, Sniper, Spotter, Drone Operator, Équipage de char, Équipage IFV, Mortier
-* **Skills :** Radios longue-portée, junior leadership, small-team tactics, sniping, véhicules blindés, opération de drone
+* **Rôles débloqués :** 2iC, Squad Medic, Squad Engineer, Anti-Tank HAT, Sniper, Spotter, Drone Operator, Équipage de char, Équipage IFV, Mortier
+* **Skills :** Radios longue-portée, junior leadership, small-team tactics, mines et explosifs, sniping, véhicules blindés, opération de drone
 
 ### Adjudant - Adju.
 

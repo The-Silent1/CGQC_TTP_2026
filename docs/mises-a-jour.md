@@ -2,6 +2,12 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261225
+
+* [Rangs](informations-generales/rangs.md) : l'Anti-Tank HAT, les mines et les explosifs passent au Sergent; le Caporal-Chef garde l'Anti-Tank MAT, les réparations et les fortifications.
+* [Promotion : Caporal-Chef](pp1-linfanterie/caporal/promotion-caporal-chef.md) : Anti-Tank MAT seulement parmi tes nouveaux rôles.
+* [Progression](informations-generales/progression.md) : diagramme mis à jour, avec une certification de mortier (C-MOR-1) parmi les spécialités avancées du Sergent.
+
 ## 261224
 
 * [Maps](encadrement/game-masters/maps.md) : Chivay Province (Afghanistan, 14x14 km) ajoutée à la liste.

@@ -22,6 +22,8 @@ Avec un instructeur : réussie ou échouée. Elle vérifie que tu sais :
 * adapter ton approche à la menace;
 * embarquer et débarquer des passagers en sécurité.
 
+Tu la passes comme Sergent; le rôle de Pilote se débloque au rang d'Adjudant.
+
 ## Au choix pour
 
 * [Promotion : Adjudant](../../promotion-adjudant.md), qui demande au moins une certification de spécialiste avancé
