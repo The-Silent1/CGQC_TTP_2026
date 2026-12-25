@@ -4,7 +4,8 @@ Les changements récents au TTP, du plus récent au plus ancien.
 
 ## 261224
 
-* [Plongeur de Combat](pp2-specialistes-et-leadership/sergent/plongeur-de-combat.md) et [Parachute](pp2-specialistes-et-leadership/sergent/parachute.md) : déplacées dans le chapitre Sergent; les anciens liens ne fonctionnent plus.
+* [Maps](encadrement/game-masters/maps.md) : Chivay Province (Afghanistan, 14x14 km) ajoutée à la liste.
+* [Plongeur de Combat](pp2-specialistes-et-leadership/sergent/plongeur-de-combat.md) et [Parachute](pp2-specialistes-et-leadership/sergent/parachute.md) : déplacées dans le chapitre Sergent.
 
 ## 261222
 
