@@ -63,7 +63,7 @@ Confirme que l'ennemi est neutralisé, prends les meilleures positions, et étab
 
 ### Rapports
 
-Demande un SITREP, puis des [ACE reports](../pp1-linfanterie/caporal/rapports-contact-et-ace.md#lace-report) à tous les éléments.
+Demande un SITREP, puis des [ACE reports](../../pp1-linfanterie/caporal/rapports-contact-et-ace.md) à tous les éléments.
 {% endstep %}
 
 {% step %}
