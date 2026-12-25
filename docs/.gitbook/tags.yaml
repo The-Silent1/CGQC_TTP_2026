@@ -20,3 +20,7 @@
   color: yellow
 - tag: caporal
   label: Caporal
+- tag: caporal-chef
+  label: Caporal-Chef
+- tag: sergent
+  label: Sergent

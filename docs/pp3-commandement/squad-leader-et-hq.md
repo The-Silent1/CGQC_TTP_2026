@@ -96,7 +96,7 @@ Le Squad Leader **mène de l'avant** : juste derrière la ligne de front, là o�
 * Le commandant commande **à travers** ses leaders subordonnés. Il ne dirige pas directement les soldats ou les fireteams quand un leader est disponible.
 * On peut **sauter un niveau** seulement en cas d'urgence, de comms coupées, ou si un leader est hors de combat.
 * Quand on saute un niveau, le leader contourné **est informé dès que possible**.
-* Voir aussi [Principes de Leadership](../pp2-specialistes-et-leadership/principes-de-leadership.md) et [Succession du Commandement](succession-du-commandement.md).
+* Voir aussi [Principes de Leadership](../pp2-specialistes-et-leadership/caporal-chef/principes-de-leadership.md) et [Succession du Commandement](succession-du-commandement.md).
 
 ## Les communications du commandant
 

@@ -102,4 +102,4 @@ Déplace-toi vers sa position, en tenant compte de la situation ([METT-TC](mett-
 ## Plus d'information
 
 * [ShackTac TTP2 - Common Leadership Concerns](https://wikiwiki.jp/arma2/ShackTac%20ArmA2%20TTP2%20Guide/Leadership/Common%20Leadership%20Concerns)
-* [2iC - Prendre le commandement](../pp2-specialistes-et-leadership/2ic-second-en-commandement.md#prendre-le-commandement)
+* [2iC - Prendre le commandement](../pp2-specialistes-et-leadership/caporal-chef/2ic-second-en-commandement.md#prendre-le-commandement)
