@@ -24,7 +24,13 @@ Pour pratiquer, avec ton fireteam et un instructeur :
 
 ## Évaluation
 
-Sur le parcours de lance-grenades de Fort Stewart, avec un instructeur : 10 projectiles. Ton résultat sur le parcours devient le niveau de ta certification. L'instructeur vérifie aussi tes annonces et ta zone d'impact avant chaque tir.
+Sur le parcours de lance-grenades de Fort Stewart, avec un instructeur : 5 projectiles. Ton résultat devient le niveau de ta certification :
+
+| Niveau | Touches sur 5 |
+| --- | --- |
+| Qualified | 3+ |
+
+L'instructeur vérifie aussi tes annonces et ta zone d'impact avant chaque tir.
 
 ## Recommandée pour
 

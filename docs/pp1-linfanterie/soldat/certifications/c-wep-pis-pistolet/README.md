@@ -27,7 +27,7 @@ Sur le parcours de qualification de Fort Stewart, avec un instructeur. Ton résu
 
 | Niveau | Total sur 45 |
 | --- | --- |
-| Marksman | 28+ |
+| Marksman | 27+ |
 | Sharpshooter | 35+ |
 | Expert | 41+ |
 

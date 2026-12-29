@@ -27,8 +27,7 @@ Sur le parcours de qualification de Fort Stewart, avec un instructeur. Ton résu
 
 | Niveau | Touches sur 5 |
 | --- | --- |
-| Qualified | 4 |
-| Expert | 5 |
+| Qualified | 3+ |
 
 5 roquettes sur des cibles en forme de véhicule. L'instructeur vérifie aussi la procédure de backblast à chaque tir : une procédure manquée fait échouer le parcours. La Q-SDT demande **Qualified**.
 

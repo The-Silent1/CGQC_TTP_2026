@@ -2,6 +2,10 @@
 
 Les changements récents au TTP, du plus récent au plus ancien.
 
+## 261228
+
+* [C-WEP-PIS · Pistolet](pp1-linfanterie/soldat/certifications/c-wep-pis-pistolet/README.md), [C-WEP-LAT · Lance-roquettes léger](pp1-linfanterie/soldat/certifications/c-wep-lat-lance-roquettes-leger/README.md) et [C-WEP-GL · Lance-grenades](pp1-linfanterie/caporal/certifications/c-wep-gl-lance-grenades/README.md) : niveaux alignés sur les parcours de Fort Stewart. Marksman à 27 au pistolet; Qualified à 3 touches sur 5 au LAT et au lance-grenades, sans niveau Expert.
+
 ## 261225
 
 * [Rangs](informations-generales/rangs.md) : l'Anti-Tank HAT, les mines et les explosifs passent au Sergent; le Caporal-Chef garde l'Anti-Tank MAT, les réparations et les fortifications.
